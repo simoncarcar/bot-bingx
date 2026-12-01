@@ -167,7 +167,7 @@ def escanear(modo):
         "options": {"defaultType": "swap" if es_futuros else "spot"},
     })
 
-    print(f"Iniciando escaneo {modo.upper()} ({timeframe}) en BingX Top 50...")
+    print(f"Iniciando escaneo {modo.upper()} ({timeframe}) en BingX Top 100...")
     top50 = obtener_top50(exchange, es_futuros)
     historial = cargar_historial()
     alertas_enviadas = 0

@@ -1,0 +1,46 @@
+name: BingX Crypto Scanner
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar codigo
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar librerias
+        run: pip install -r requirements.txt
+
+      - name: Ejecutar Escaner Futuros 5m
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python bot.py futuros
+
+      - name: Ejecutar Escaner Spot 4h
+        if: github.event_name == 'workflow_dispatch' || endsWith(github.event.schedule, '0 * * * *')
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python bot.py spot
+
+      - name: Guardar memoria anti-spam
+        run: |
+          git config user.name "Bot Scanner"
+          git config user.email "bot@://github.com"
+          git add historial_alertas.json || true
+          git commit -m "Actualizar historial" || exit 0
+          git push

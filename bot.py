@@ -187,16 +187,15 @@ def escanear(modo):
             precio = v["close"]
             par_limpio = symbol.replace(":USDT", "")
 
-            adx_ok = v["adx"] > 20 and v["adx"] > prev["adx"]
-            vol_ok = v["rvol"] >= 1.2
-
+            # Filtros relajados para ver señales en vivo:
+            # 1) Tendencia alineada con tus EMAs 10 > 30 > 55 y arriba de EMA 200
             emas_bull = precio > v["ema200"] and v["ema10"] > v["ema30"] > v["ema55"]
-            sqz_bull = (prev["sqz_on"] and v["sqz_off"] and v["sqz_val"] > 0) or (
-                v["sqz_val"] > 0 and v["sqz_val"] > prev["sqz_val"] and prev["sqz_val"] <= 0
-            )
-            rsi_bull = 45 <= v["rsi"] <= 70
+            # 2) Squeeze Momentum en verde subiendo (impulso alcista activo)
+            sqz_bull = v["sqz_val"] > 0 and v["sqz_val"] > prev["sqz_val"]
+            # 3) RSI con margen amplio (sin estar en extremo extremo)
+            rsi_bull = 40 <= v["rsi"] <= 78
 
-            if emas_bull and sqz_bull and adx_ok and vol_ok and rsi_bull:
+            if emas_bull and sqz_bull and rsi_bull:
                 clave = f"{modo}_{par_limpio}_LONG"
                 if not ya_alertado(historial, clave, cooldown_min):
                     sl = precio - (v["atr"] * 1.5)
@@ -206,7 +205,7 @@ def escanear(modo):
                         f"<b>{titulo}</b>\n"
                         f"🪙 <b>Par:</b> {par_limpio}\n"
                         f"💵 <b>Precio:</b> {precio:.6g}\n"
-                        f"📊 <b>Squeeze:</b> Disparo Alcista | <b>ADX:</b> {v['adx']:.1f}\n"
+                        f"📊 <b>Squeeze:</b> Impulso Alcista | <b>ADX:</b> {v['adx']:.1f}\n"
                         f"📈 <b>RSI:</b> {v['rsi']:.1f} | <b>Volumen:</b> {v['rvol']:.1f}x\n"
                         f"🛑 <b>SL ref (1.5 ATR):</b> {sl:.6g}\n"
                         f"🎯 <b>TP ref (3.0 ATR):</b> {tp:.6g}"
@@ -218,12 +217,10 @@ def escanear(modo):
 
             if es_futuros:
                 emas_bear = precio < v["ema200"] and v["ema10"] < v["ema30"] < v["ema55"]
-                sqz_bear = (prev["sqz_on"] and v["sqz_off"] and v["sqz_val"] < 0) or (
-                    v["sqz_val"] < 0 and v["sqz_val"] < prev["sqz_val"] and prev["sqz_val"] >= 0
-                )
-                rsi_bear = 30 <= v["rsi"] <= 55
+                sqz_bear = v["sqz_val"] < 0 and v["sqz_val"] < prev["sqz_val"]
+                rsi_bear = 22 <= v["rsi"] <= 60
 
-                if emas_bear and sqz_bear and adx_ok and vol_ok and rsi_bear:
+                if emas_bear and sqz_bear and rsi_bear:
                     clave = f"{modo}_{par_limpio}_SHORT"
                     if not ya_alertado(historial, clave, cooldown_min):
                         sl = precio + (v["atr"] * 1.5)
@@ -232,7 +229,7 @@ def escanear(modo):
                             f"🔴 <b>POSIBLE SHORT (FUTUROS 5m)</b>\n"
                             f"🪙 <b>Par:</b> {par_limpio}\n"
                             f"💵 <b>Precio:</b> {precio:.6g}\n"
-                            f"📊 <b>Squeeze:</b> Disparo Bajista | <b>ADX:</b> {v['adx']:.1f}\n"
+                            f"📊 <b>Squeeze:</b> Impulso Bajista | <b>ADX:</b> {v['adx']:.1f}\n"
                             f"📉 <b>RSI:</b> {v['rsi']:.1f} | <b>Volumen:</b> {v['rvol']:.1f}x\n"
                             f"🛑 <b>SL ref (1.5 ATR):</b> {sl:.6g}\n"
                             f"🎯 <b>TP ref (3.0 ATR):</b> {tp:.6g}"

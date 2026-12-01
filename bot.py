@@ -245,6 +245,8 @@ def escanear(modo):
 
     guardar_historial(historial)
     print(f"Escaneo finalizado. Alertas enviadas: {alertas_enviadas}")
+    if alertas_enviadas == 0:
+        enviar_telegram(f"ℹ️ <b>Escaneo {modo.upper()} ({timeframe}):</b> 0 monedas disponibles de entrada.")
 
 
 if __name__ == "__main__":

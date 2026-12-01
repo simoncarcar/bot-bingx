@@ -154,7 +154,7 @@ def obtener_top50(exchange, es_futuros):
             pares.append((symbol, float(vol)))
 
     pares.sort(key=lambda item: item.__getitem__(1), reverse=True)
-    return [p.__getitem__(0) for p in pares[:50]]
+    return [p.__getitem__(0) for p in pares[:100]]
 
 
 def escanear(modo):

@@ -1,8 +1,8 @@
-name: BingX Crypto Scanner
+name: BingX Pionex Scanner
 
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '*/15 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -23,17 +23,11 @@ jobs:
       - name: Instalar librerias
         run: pip install -r requirements.txt
 
-      - name: Ejecutar Escaner Futuros 5m
+      - name: Ejecutar Escaner BINGX y PIONEX
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python bot.py futuros
-
-      - name: Ejecutar Escaner Spot 4h
-        env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python bot.py spot
+        run: python bot.py todos
 
       - name: Guardar memoria anti-spam
         run: |
@@ -42,3 +36,4 @@ jobs:
           git add historial_alertas.json || true
           git commit -m "Actualizar historial" || exit 0
           git push
+          

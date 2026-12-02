@@ -141,10 +141,17 @@ def calcular_indicadores(df):
     return df
 
 
+MIS_MONEDAS = ["BTC", "ETH", "NEO", "ADA", "DOT", "XRP", "SOL", "LINK"]
+
+
 def obtener_top50(exchange, es_futuros):
     tickers = exchange.fetch_tickers()
     pares = []
+    prefijos_excluir = ("NCSK", "NCCO", "NCFX", "NCID")
+
     for symbol, data in tickers.items():
+        if symbol.startswith(prefijos_excluir):
+            continue
         vol = data.get("quoteVolume")
         if not vol:
             continue
@@ -154,25 +161,32 @@ def obtener_top50(exchange, es_futuros):
             pares.append((symbol, float(vol)))
 
     pares.sort(key=lambda item: item.__getitem__(1), reverse=True)
-    return [p.__getitem__(0) for p in pares[:100]]
+    lista_final = [p.__getitem__(0) for p in pares[:100]]
+
+    for moneda in MIS_MONEDAS:
+        simbolo_obj = f"{moneda}/USDT:USDT" if es_futuros else f"{moneda}/USDT"
+        if simbolo_obj in tickers and simbolo_obj not in lista_final:
+            lista_final.append(simbolo_obj)
+
+    return lista_final
 
 
 def escanear(modo):
     es_futuros = modo == "futuros"
-    timeframe = "5m" if es_futuros else "4h"
-    cooldown_min = 35 if es_futuros else 240
+    timeframe = "15m" if es_futuros else "4h"
+    cooldown_min = 60 if es_futuros else 240
 
     exchange = ccxt.bingx({
         "enableRateLimit": True,
         "options": {"defaultType": "swap" if es_futuros else "spot"},
     })
 
-    print(f"Iniciando escaneo {modo.upper()} ({timeframe}) en BingX Top 100...")
-    top50 = obtener_top50(exchange, es_futuros)
+    print(f"Iniciando escaneo {modo.upper()} ({timeframe}) en Top 100 Cripto + Lista Fija...")
+    top100 = obtener_top50(exchange, es_futuros)
     historial = cargar_historial()
     alertas_enviadas = 0
 
-    for symbol in top50:
+    for symbol in top100:
         try:
             ohlcv = obtener_velas_seguro(exchange, symbol, timeframe=timeframe, limit=230)
             if not ohlcv or len(ohlcv) < 210:
@@ -183,29 +197,34 @@ def escanear(modo):
 
             v = df.iloc[-2]
             prev = df.iloc[-3]
+            prev2 = df.iloc[-4]
 
             precio = v["close"]
             par_limpio = symbol.replace(":USDT", "")
 
-            # Filtros relajados para ver señales en vivo:
-            # 1) Tendencia alineada con tus EMAs 10 > 30 > 55 y arriba de EMA 200
-            emas_bull = precio > v["ema200"] and v["ema10"] > v["ema30"] > v["ema55"]
-            # 2) Squeeze Momentum en verde subiendo (impulso alcista activo)
-            sqz_bull = v["sqz_val"] > 0 and v["sqz_val"] > prev["sqz_val"]
-            # 3) RSI con margen amplio (sin estar en extremo extremo)
-            rsi_bull = 40 <= v["rsi"] <= 78
+            adx_ok = v["adx"] > 18
+            vol_ok = v["rvol"] >= 1.0
 
-            if emas_bull and sqz_bull and rsi_bull:
+            # --- ESTRATEGIA ALCISTA (LONG / COMPRA SPOT) ---
+            emas_bull = precio > v["ema200"] and v["ema10"] > v["ema30"] > v["ema55"]
+            sqz_bull = (
+                v["sqz_val"] > 0
+                and v["sqz_val"] > prev["sqz_val"]
+                and (prev["sqz_on"] or prev["sqz_val"] <= 0 or prev2["sqz_val"] <= 0)
+            )
+            rsi_bull = 45 <= v["rsi"] <= 72
+
+            if emas_bull and sqz_bull and adx_ok and vol_ok and rsi_bull:
                 clave = f"{modo}_{par_limpio}_LONG"
                 if not ya_alertado(historial, clave, cooldown_min):
                     sl = precio - (v["atr"] * 1.5)
                     tp = precio + (v["atr"] * 3.0)
-                    titulo = "🟢 POSIBLE LONG (FUTUROS 5m)" if es_futuros else "🟢 POSIBLE COMPRA (SPOT 4H)"
+                    titulo = "🟢 POSIBLE LONG (FUTUROS 15m)" if es_futuros else "🟢 POSIBLE COMPRA (SPOT 4H)"
                     msg = (
                         f"<b>{titulo}</b>\n"
                         f"🪙 <b>Par:</b> {par_limpio}\n"
                         f"💵 <b>Precio:</b> {precio:.6g}\n"
-                        f"📊 <b>Squeeze:</b> Impulso Alcista | <b>ADX:</b> {v['adx']:.1f}\n"
+                        f"📊 <b>Squeeze:</b> Arranque Alcista | <b>ADX:</b> {v['adx']:.1f}\n"
                         f"📈 <b>RSI:</b> {v['rsi']:.1f} | <b>Volumen:</b> {v['rvol']:.1f}x\n"
                         f"🛑 <b>SL ref (1.5 ATR):</b> {sl:.6g}\n"
                         f"🎯 <b>TP ref (3.0 ATR):</b> {tp:.6g}"
@@ -215,21 +234,26 @@ def escanear(modo):
                     alertas_enviadas += 1
                     print(f"Alerta enviada: {par_limpio} LONG")
 
+            # --- ESTRATEGIA BAJISTA (SOLO SHORT EN FUTUROS) ---
             if es_futuros:
                 emas_bear = precio < v["ema200"] and v["ema10"] < v["ema30"] < v["ema55"]
-                sqz_bear = v["sqz_val"] < 0 and v["sqz_val"] < prev["sqz_val"]
-                rsi_bear = 22 <= v["rsi"] <= 60
+                sqz_bear = (
+                    v["sqz_val"] < 0
+                    and v["sqz_val"] < prev["sqz_val"]
+                    and (prev["sqz_on"] or prev["sqz_val"] >= 0 or prev2["sqz_val"] >= 0)
+                )
+                rsi_bear = 28 <= v["rsi"] <= 55
 
-                if emas_bear and sqz_bear and rsi_bear:
+                if emas_bear and sqz_bear and adx_ok and vol_ok and rsi_bear:
                     clave = f"{modo}_{par_limpio}_SHORT"
                     if not ya_alertado(historial, clave, cooldown_min):
                         sl = precio + (v["atr"] * 1.5)
                         tp = precio - (v["atr"] * 3.0)
                         msg = (
-                            f"🔴 <b>POSIBLE SHORT (FUTUROS 5m)</b>\n"
+                            f"🔴 <b>POSIBLE SHORT (FUTUROS 15m)</b>\n"
                             f"🪙 <b>Par:</b> {par_limpio}\n"
                             f"💵 <b>Precio:</b> {precio:.6g}\n"
-                            f"📊 <b>Squeeze:</b> Impulso Bajista | <b>ADX:</b> {v['adx']:.1f}\n"
+                            f"📊 <b>Squeeze:</b> Arranque Bajista | <b>ADX:</b> {v['adx']:.1f}\n"
                             f"📉 <b>RSI:</b> {v['rsi']:.1f} | <b>Volumen:</b> {v['rvol']:.1f}x\n"
                             f"🛑 <b>SL ref (1.5 ATR):</b> {sl:.6g}\n"
                             f"🎯 <b>TP ref (3.0 ATR):</b> {tp:.6g}"
@@ -247,6 +271,11 @@ def escanear(modo):
     print(f"Escaneo finalizado. Alertas enviadas: {alertas_enviadas}")
     if alertas_enviadas == 0:
         enviar_telegram(f"ℹ️ <b>Escaneo {modo.upper()} ({timeframe}):</b> 0 monedas disponibles de entrada.")
+
+
+if __name__ == "__main__":
+    modo_arg = sys.argv.__getitem__(1).lower() if len(sys.argv) > 1 else "futuros"
+    escanear(modo_arg)
 
 
 if __name__ == "__main__":

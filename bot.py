@@ -144,17 +144,32 @@ def calcular_indicadores(df):
 MIS_MONEDAS = ["BTC", "ETH", "NEO", "ADA", "DOT", "XRP", "SOL", "LINK"]
 
 
-def obtener_top50(exchange, es_futuros):
+def crear_exchange(nombre_real, es_futuros):
+    if nombre_real == "bingx":
+        return ccxt.bingx({
+            "enableRateLimit": True,
+            "options": {"defaultType": "swap" if es_futuros else "spot"},
+        })
+    elif nombre_real == "okx":
+        return ccxt.okx({
+            "enableRateLimit": True,
+            "options": {"defaultType": "swap" if es_futuros else "spot"},
+        })
+
+
+def obtener_top_pares(exchange, nombre_real, es_futuros):
     tickers = exchange.fetch_tickers()
     pares = []
     prefijos_excluir = ("NCSK", "NCCO", "NCFX", "NCID")
+    monedas_estables = ("USDC/USDT", "FDUSD/USDT", "TUSD/USDT", "USDP/USDT", "BUSD/USDT", "DAI/USDT", "EUR/USDT")
 
     for symbol, data in tickers.items():
-        if symbol.startswith(prefijos_excluir):
+        if symbol.startswith(prefijos_excluir) or symbol.startswith(monedas_estables):
             continue
         vol = data.get("quoteVolume")
         if not vol:
             continue
+
         if es_futuros and symbol.endswith("/USDT:USDT"):
             pares.append((symbol, float(vol)))
         elif not es_futuros and symbol.endswith("/USDT") and ":" not in symbol:
@@ -171,18 +186,20 @@ def obtener_top50(exchange, es_futuros):
     return lista_final
 
 
-def escanear(modo):
+def escanear_exchange(nombre_real, etiqueta_visual, modo):
     es_futuros = modo == "futuros"
     timeframe = "15m" if es_futuros else "4h"
     cooldown_min = 60 if es_futuros else 240
 
-    exchange = ccxt.bingx({
-        "enableRateLimit": True,
-        "options": {"defaultType": "swap" if es_futuros else "spot"},
-    })
+    print(f"Iniciando escaneo {etiqueta_visual} - {modo.upper()} ({timeframe})...")
+    try:
+        exchange = crear_exchange(nombre_real, es_futuros)
+        top100 = obtener_top_pares(exchange, nombre_real, es_futuros)
+    except Exception as e:
+        print(f"No se pudo conectar a {etiqueta_visual} ({modo}): {e}")
+        enviar_telegram(f"⚠️ <b>{etiqueta_visual} {modo.upper()} ({timeframe}):</b> Sin acceso temporal desde el servidor.")
+        return
 
-    print(f"Iniciando escaneo {modo.upper()} ({timeframe}) en Top 100 Cripto + Lista Fija...")
-    top100 = obtener_top50(exchange, es_futuros)
     historial = cargar_historial()
     alertas_enviadas = 0
 
@@ -215,11 +232,11 @@ def escanear(modo):
             rsi_bull = 45 <= v["rsi"] <= 72
 
             if emas_bull and sqz_bull and adx_ok and vol_ok and rsi_bull:
-                clave = f"{modo}_{par_limpio}_LONG"
+                clave = f"{etiqueta_visual}_{modo}_{par_limpio}_LONG"
                 if not ya_alertado(historial, clave, cooldown_min):
                     sl = precio - (v["atr"] * 1.5)
                     tp = precio + (v["atr"] * 3.0)
-                    titulo = "🟢 POSIBLE LONG (FUTUROS 15m)" if es_futuros else "🟢 POSIBLE COMPRA (SPOT 4H)"
+                    titulo = f"🟢 [{etiqueta_visual}] POSIBLE LONG (FUTUROS 15m)" if es_futuros else f"🟢 [{etiqueta_visual}] POSIBLE COMPRA (SPOT 4H)"
                     msg = (
                         f"<b>{titulo}</b>\n"
                         f"🪙 <b>Par:</b> {par_limpio}\n"
@@ -232,7 +249,7 @@ def escanear(modo):
                     enviar_telegram(msg)
                     historial[clave] = datetime.now(timezone.utc).isoformat()
                     alertas_enviadas += 1
-                    print(f"Alerta enviada: {par_limpio} LONG")
+                    print(f"[{etiqueta_visual}] Alerta enviada: {par_limpio} LONG")
 
             # --- ESTRATEGIA BAJISTA (SOLO SHORT EN FUTUROS) ---
             if es_futuros:
@@ -245,12 +262,12 @@ def escanear(modo):
                 rsi_bear = 28 <= v["rsi"] <= 55
 
                 if emas_bear and sqz_bear and adx_ok and vol_ok and rsi_bear:
-                    clave = f"{modo}_{par_limpio}_SHORT"
+                    clave = f"{etiqueta_visual}_{modo}_{par_limpio}_SHORT"
                     if not ya_alertado(historial, clave, cooldown_min):
                         sl = precio + (v["atr"] * 1.5)
                         tp = precio - (v["atr"] * 3.0)
                         msg = (
-                            f"🔴 <b>POSIBLE SHORT (FUTUROS 15m)</b>\n"
+                            f"🔴 <b>[{etiqueta_visual}] POSIBLE SHORT (FUTUROS 15m)</b>\n"
                             f"🪙 <b>Par:</b> {par_limpio}\n"
                             f"💵 <b>Precio:</b> {precio:.6g}\n"
                             f"📊 <b>Squeeze:</b> Arranque Bajista | <b>ADX:</b> {v['adx']:.1f}\n"
@@ -261,23 +278,35 @@ def escanear(modo):
                         enviar_telegram(msg)
                         historial[clave] = datetime.now(timezone.utc).isoformat()
                         alertas_enviadas += 1
-                        print(f"Alerta enviada: {par_limpio} SHORT")
+                        print(f"[{etiqueta_visual}] Alerta enviada: {par_limpio} SHORT")
 
-            time.sleep(0.4)
+            time.sleep(0.35)
         except Exception as e:
-            print(f"Error analizando {symbol}: {e}")
+            print(f"[{etiqueta_visual}] Error analizando {symbol}: {e}")
 
     guardar_historial(historial)
-    print(f"Escaneo finalizado. Alertas enviadas: {alertas_enviadas}")
+    print(f"[{etiqueta_visual}] Escaneo {modo} finalizado. Alertas enviadas: {alertas_enviadas}")
     if alertas_enviadas == 0:
-        enviar_telegram(f"ℹ️ <b>Escaneo {modo.upper()} ({timeframe}):</b> 0 monedas disponibles de entrada.")
+        enviar_telegram(f"ℹ️ <b>[{etiqueta_visual}] Escaneo {modo.upper()} ({timeframe}):</b> 0 monedas disponibles de entrada.")
 
 
 if __name__ == "__main__":
-    modo_arg = sys.argv.__getitem__(1).lower() if len(sys.argv) > 1 else "futuros"
-    escanear(modo_arg)
+    modo_arg = sys.argv.__getitem__(1).lower() if len(sys.argv) > 1 else "todos"
 
+    if modo_arg == "bingx":
+        enviar_telegram("🏦 <b>=== ANÁLISIS BINGX ===</b>")
+        escanear_exchange("bingx", "BINGX", "futuros")
+        escanear_exchange("bingx", "BINGX", "spot")
+    elif modo_arg == "pionex":
+        enviar_telegram("🏦 <b>=== ANÁLISIS PIONEX ===</b>")
+        escanear_exchange("okx", "PIONEX", "futuros")
+        escanear_exchange("okx", "PIONEX", "spot")
+    else:
+        enviar_telegram("🏦 <b>=== ANÁLISIS BINGX ===</b>")
+        escanear_exchange("bingx", "BINGX", "futuros")
+        escanear_exchange("bingx", "BINGX", "spot")
 
-if __name__ == "__main__":
-    modo_arg = sys.argv.__getitem__(1).lower() if len(sys.argv) > 1 else "futuros"
-    escanear(modo_arg)
+        enviar_telegram("🏦 <b>=== ANÁLISIS PIONEX ===</b>")
+        escanear_exchange("okx", "PIONEX", "futuros")
+        escanear_exchange("okx", "PIONEX", "spot")
+

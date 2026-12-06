@@ -222,7 +222,7 @@ def escanear_exchange(nombre_real, etiqueta_visual, modo, timeframe):
             adx_ok = v["adx"] > 18
             vol_ok = v["rvol"] >= 1.0
 
-            # --- ESTRATEGIA ALCISTA (LONG / COMPRA SPOT) ---
+            # --- 1. ESTRATEGIA ALCISTA DE TENDENCIA (LONG / COMPRA SPOT) ---
             emas_bull = precio > v["ema200"] and v["ema10"] > v["ema30"] > v["ema55"]
             sqz_bull = (
                 v["sqz_val"] > 0
@@ -255,7 +255,37 @@ def escanear_exchange(nombre_real, etiqueta_visual, modo, timeframe):
                     alertas_enviadas += 1
                     print(f"[{etiqueta_visual}] Alerta enviada: {par_limpio} ({timeframe}) LONG")
 
-            # --- ESTRATEGIA BAJISTA (SOLO SHORT EN FUTUROS) ---
+            # --- 2. CAZA DE REBOTES CONTRATENDENCIA (EXCLUSIVO SPOT 1H) ---
+            elif (not es_futuros) and timeframe == "1h":
+                rebote_ema = precio > v["ema10"] and precio < v["ema200"]
+                rebote_sqz = (
+                    v["sqz_val"] > prev["sqz_val"]
+                    and prev["sqz_val"] > prev2["sqz_val"]
+                    and prev2["sqz_val"] < 0
+                )
+                rebote_rsi = 30 <= v["rsi"] <= 55
+                rebote_vol = v["rvol"] >= 1.2
+
+                if rebote_ema and rebote_sqz and rebote_rsi and rebote_vol:
+                    clave = f"{etiqueta_visual}_spot_1h_{par_limpio}_REBOTE"
+                    if not ya_alertado(historial, clave, cooldown_min):
+                        sl = precio - (v["atr"] * 1.2)
+                        tp = precio + (v["atr"] * 2.0)
+                        msg = (
+                            f"🟡 <b>[{etiqueta_visual}] POSIBLE REBOTE (SPOT 1H)</b>\n"
+                            f"🪙 <b>Par:</b> {par_limpio}\n"
+                            f"💵 <b>Precio:</b> {precio:.6g}\n"
+                            f"📊 <b>Squeeze:</b> Giro Alcista | <b>EMA10:</b> Superada\n"
+                            f"📈 <b>RSI:</b> {v['rsi']:.1f} | <b>Volumen:</b> {v['rvol']:.1f}x\n"
+                            f"🛑 <b>SL corto (1.2 ATR):</b> {sl:.6g}\n"
+                            f"🎯 <b>TP corto (2.0 ATR):</b> {tp:.6g}"
+                        )
+                        enviar_telegram(msg)
+                        historial[clave] = datetime.now(timezone.utc).isoformat()
+                        alertas_enviadas += 1
+                        print(f"[{etiqueta_visual}] Alerta REBOTE enviada: {par_limpio} (1H)")
+
+            # --- 3. ESTRATEGIA BAJISTA (SOLO SHORT EN FUTUROS) ---
             if es_futuros:
                 emas_bear = precio < v["ema200"] and v["ema10"] < v["ema30"] < v["ema55"]
                 sqz_bear = (

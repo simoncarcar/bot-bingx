@@ -186,17 +186,17 @@ def obtener_top_pares(exchange, nombre_real, es_futuros):
     return lista_final
 
 
-def escanear_exchange(nombre_real, etiqueta_visual, modo):
+def escanear_exchange(nombre_real, etiqueta_visual, modo, timeframe):
     es_futuros = modo == "futuros"
-    timeframe = "15m" if es_futuros else "4h"
-    cooldown_min = 60 if es_futuros else 240
+    cooldown_map = {"15m": 60, "1h": 120, "4h": 240}
+    cooldown_min = cooldown_map.get(timeframe, 60)
 
     print(f"Iniciando escaneo {etiqueta_visual} - {modo.upper()} ({timeframe})...")
     try:
         exchange = crear_exchange(nombre_real, es_futuros)
         top100 = obtener_top_pares(exchange, nombre_real, es_futuros)
     except Exception as e:
-        print(f"No se pudo conectar a {etiqueta_visual} ({modo}): {e}")
+        print(f"No se pudo conectar a {etiqueta_visual} ({modo} {timeframe}): {e}")
         enviar_telegram(f"⚠️ <b>{etiqueta_visual} {modo.upper()} ({timeframe}):</b> Sin acceso temporal desde el servidor.")
         return
 
@@ -232,11 +232,15 @@ def escanear_exchange(nombre_real, etiqueta_visual, modo):
             rsi_bull = 45 <= v["rsi"] <= 72
 
             if emas_bull and sqz_bull and adx_ok and vol_ok and rsi_bull:
-                clave = f"{etiqueta_visual}_{modo}_{par_limpio}_LONG"
+                clave = f"{etiqueta_visual}_{modo}_{timeframe}_{par_limpio}_LONG"
                 if not ya_alertado(historial, clave, cooldown_min):
                     sl = precio - (v["atr"] * 1.5)
                     tp = precio + (v["atr"] * 3.0)
-                    titulo = f"🟢 [{etiqueta_visual}] POSIBLE LONG (FUTUROS 15m)" if es_futuros else f"🟢 [{etiqueta_visual}] POSIBLE COMPRA (SPOT 4H)"
+                    titulo = (
+                        f"🟢 [{etiqueta_visual}] POSIBLE LONG (FUTUROS {timeframe})"
+                        if es_futuros
+                        else f"🟢 [{etiqueta_visual}] POSIBLE COMPRA (SPOT {timeframe.upper()})"
+                    )
                     msg = (
                         f"<b>{titulo}</b>\n"
                         f"🪙 <b>Par:</b> {par_limpio}\n"
@@ -249,7 +253,7 @@ def escanear_exchange(nombre_real, etiqueta_visual, modo):
                     enviar_telegram(msg)
                     historial[clave] = datetime.now(timezone.utc).isoformat()
                     alertas_enviadas += 1
-                    print(f"[{etiqueta_visual}] Alerta enviada: {par_limpio} LONG")
+                    print(f"[{etiqueta_visual}] Alerta enviada: {par_limpio} ({timeframe}) LONG")
 
             # --- ESTRATEGIA BAJISTA (SOLO SHORT EN FUTUROS) ---
             if es_futuros:
@@ -262,12 +266,12 @@ def escanear_exchange(nombre_real, etiqueta_visual, modo):
                 rsi_bear = 28 <= v["rsi"] <= 55
 
                 if emas_bear and sqz_bear and adx_ok and vol_ok and rsi_bear:
-                    clave = f"{etiqueta_visual}_{modo}_{par_limpio}_SHORT"
+                    clave = f"{etiqueta_visual}_{modo}_{timeframe}_{par_limpio}_SHORT"
                     if not ya_alertado(historial, clave, cooldown_min):
                         sl = precio + (v["atr"] * 1.5)
                         tp = precio - (v["atr"] * 3.0)
                         msg = (
-                            f"🔴 <b>[{etiqueta_visual}] POSIBLE SHORT (FUTUROS 15m)</b>\n"
+                            f"🔴 <b>[{etiqueta_visual}] POSIBLE SHORT (FUTUROS {timeframe})</b>\n"
                             f"🪙 <b>Par:</b> {par_limpio}\n"
                             f"💵 <b>Precio:</b> {precio:.6g}\n"
                             f"📊 <b>Squeeze:</b> Arranque Bajista | <b>ADX:</b> {v['adx']:.1f}\n"
@@ -278,16 +282,16 @@ def escanear_exchange(nombre_real, etiqueta_visual, modo):
                         enviar_telegram(msg)
                         historial[clave] = datetime.now(timezone.utc).isoformat()
                         alertas_enviadas += 1
-                        print(f"[{etiqueta_visual}] Alerta enviada: {par_limpio} SHORT")
+                        print(f"[{etiqueta_visual}] Alerta enviada: {par_limpio} ({timeframe}) SHORT")
 
             time.sleep(0.35)
         except Exception as e:
             print(f"[{etiqueta_visual}] Error analizando {symbol}: {e}")
 
     guardar_historial(historial)
-    print(f"[{etiqueta_visual}] Escaneo {modo} finalizado. Alertas enviadas: {alertas_enviadas}")
+    print(f"[{etiqueta_visual}] Escaneo {modo} ({timeframe}) finalizado. Alertas enviadas: {alertas_enviadas}")
     if alertas_enviadas == 0:
-        enviar_telegram(f"ℹ️ <b>[{etiqueta_visual}] Escaneo {modo.upper()} ({timeframe}):</b> 0 monedas disponibles de entrada.")
+        enviar_telegram(f"ℹ️ <b>[{etiqueta_visual}] Escaneo {modo.upper()} ({timeframe.upper()}):</b> 0 monedas disponibles de entrada.")
 
 
 if __name__ == "__main__":
@@ -295,18 +299,22 @@ if __name__ == "__main__":
 
     if modo_arg == "bingx":
         enviar_telegram("🏦 <b>=== ANÁLISIS BINGX ===</b>")
-        escanear_exchange("bingx", "BINGX", "futuros")
-        escanear_exchange("bingx", "BINGX", "spot")
+        escanear_exchange("bingx", "BINGX", "futuros", "15m")
+        escanear_exchange("bingx", "BINGX", "spot", "1h")
+        escanear_exchange("bingx", "BINGX", "spot", "4h")
     elif modo_arg == "pionex":
         enviar_telegram("🏦 <b>=== ANÁLISIS PIONEX ===</b>")
-        escanear_exchange("okx", "PIONEX", "futuros")
-        escanear_exchange("okx", "PIONEX", "spot")
+        escanear_exchange("okx", "PIONEX", "futuros", "15m")
+        escanear_exchange("okx", "PIONEX", "spot", "1h")
+        escanear_exchange("okx", "PIONEX", "spot", "4h")
     else:
         enviar_telegram("🏦 <b>=== ANÁLISIS BINGX ===</b>")
-        escanear_exchange("bingx", "BINGX", "futuros")
-        escanear_exchange("bingx", "BINGX", "spot")
+        escanear_exchange("bingx", "BINGX", "futuros", "15m")
+        escanear_exchange("bingx", "BINGX", "spot", "1h")
+        escanear_exchange("bingx", "BINGX", "spot", "4h")
 
         enviar_telegram("🏦 <b>=== ANÁLISIS PIONEX ===</b>")
-        escanear_exchange("okx", "PIONEX", "futuros")
-        escanear_exchange("okx", "PIONEX", "spot")
+        escanear_exchange("okx", "PIONEX", "futuros", "15m")
+        escanear_exchange("okx", "PIONEX", "spot", "1h")
+        escanear_exchange("okx", "PIONEX", "spot", "4h")
 

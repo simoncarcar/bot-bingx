@@ -225,6 +225,36 @@ def escanear_exchange(nombre_real, etiqueta_visual, modo, timeframe):
 
             adx_ok = v["adx"] > 18
             vol_ok = v["rvol"] >= 1.0
+                        # --- 0. RADAR DE VELA EXPLOSIVA EN VIVO (PUMP) ---
+            vela_actual = df.iloc[-1]
+            cuerpo_pct = ((vela_actual["close"] - vela_actual["open"]) / vela_actual["open"]) * 100
+            rango_vela = vela_actual["high"] - vela_actual["low"]
+            cierre_arriba = ((vela_actual["close"] - vela_actual["low"]) / rango_vela) >= 0.70 if rango_vela > 0 else False
+            umbral_pump = 3.0 if timeframe == "15m" else 5.0
+
+            if (
+                timeframe in ("15m", "1h")
+                and cuerpo_pct >= umbral_pump
+                and cierre_arriba
+                and vela_actual["rvol"] >= 2.2
+            ):
+                clave = f"{etiqueta_visual}_{modo}_{timeframe}_{par_limpio}_PUMP"
+                if not ya_alertado(historial, clave, 90):
+                    precio_vivo = vela_actual["close"]
+                    sl_pump = vela_actual["open"]
+                    tp_pump = precio_vivo + (precio_vivo - sl_pump) * 1.5
+                    msg = (
+                        f"🚀 <b>[{etiqueta_visual}] VELA EXPLOSIVA ({modo.upper()} {timeframe.upper()})</b>\n"
+                        f"🪙 <b>Par:</b> {par_limpio}\n"
+                        f"💵 <b>Precio vivo:</b> {precio_vivo:.6g} (<b>+{cuerpo_pct:.1f}%</b>)\n"
+                        f"🔥 <b>Volumen:</b> {vela_actual['rvol']:.1f}x | <b>RSI:</b> {vela_actual['rsi']:.1f}\n"
+                        f"🛑 <b>SL base vela:</b> {sl_pump:.6g}\n"
+                        f"🎯 <b>TP impulso:</b> {tp_pump:.6g}"
+                    )
+                    enviar_telegram(msg)
+                    historial[clave] = datetime.now(timezone.utc).isoformat()
+                    alertas_enviadas += 1
+                    print(f"[{etiqueta_visual}] Alerta PUMP enviada: {par_limpio} ({timeframe})")
 
             # --- 1. ESTRATEGIA ALCISTA DE TENDENCIA (LONG / COMPRA SPOT) ---
             emas_bull = precio > v["ema200"] and v["ema10"] > v["ema30"] > v["ema55"]

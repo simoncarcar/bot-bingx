@@ -145,7 +145,7 @@ def calcular_indicadores(df):
     return df
 
 
-MIS_MONEDAS = ["BTC", "ETH", "NEO", "ADA", "DOT", "XRP", "SOL", "LINK"]
+MIS_MONEDAS = ["BTC", "ETH", "NEO", "ADA", "DOT", "XRP", "SOL", "LINK", "EDEN"]
 
 
 def crear_exchange(nombre_real, es_futuros):
@@ -163,7 +163,8 @@ def crear_exchange(nombre_real, es_futuros):
 
 def obtener_top_pares(exchange, nombre_real, es_futuros):
     tickers = exchange.fetch_tickers()
-    pares = []
+    pares_vol = []
+    pares_gainers = []
     prefijos_excluir = ("NCSK", "NCCO", "NCFX", "NCID")
     monedas_estables = ("USDC/USDT", "FDUSD/USDT", "TUSD/USDT", "USDP/USDT", "BUSD/USDT", "DAI/USDT", "EUR/USDT")
 
@@ -171,17 +172,31 @@ def obtener_top_pares(exchange, nombre_real, es_futuros):
         if symbol.startswith(prefijos_excluir) or symbol.startswith(monedas_estables):
             continue
         vol = data.get("quoteVolume")
-        if not vol:
+        if not vol or float(vol) <= 0:
             continue
 
-        if es_futuros and symbol.endswith("/USDT:USDT"):
-            pares.append((symbol, float(vol)))
-        elif not es_futuros and symbol.endswith("/USDT") and ":" not in symbol:
-            pares.append((symbol, float(vol)))
+        es_valido = (es_futuros and symbol.endswith("/USDT:USDT")) or (not es_futuros and symbol.endswith("/USDT") and ":" not in symbol)
+        if not es_valido:
+            continue
 
-    pares.sort(key=lambda item: item.__getitem__(1), reverse=True)
-    lista_final = [p.__getitem__(0) for p in pares[:100]]
+        pares_vol.append((symbol, float(vol)))
 
+        # Capturar porcentaje de subida 24h (Top Gainers de la portada)
+        pct = data.get("percentage")
+        if pct is not None and float(pct) > 5.0:
+            pares_gainers.append((symbol, float(pct)))
+
+    # 1. Top 150 por volumen
+    pares_vol.sort(key=lambda item: item.__getitem__(1), reverse=True)
+    lista_final = [p.__getitem__(0) for p in pares_vol[:150]]
+
+    # 2. Sumar Top 25 mayores ganadoras (Top Gainers) aunque tengan bajo volumen
+    pares_gainers.sort(key=lambda item: item.__getitem__(1), reverse=True)
+    for sym_g, _ in pares_gainers[:25]:
+        if sym_g not in lista_final:
+            lista_final.append(sym_g)
+
+    # 3. Sumar lista fija
     for moneda in MIS_MONEDAS:
         simbolo_obj = f"{moneda}/USDT:USDT" if es_futuros else f"{moneda}/USDT"
         if simbolo_obj in tickers and simbolo_obj not in lista_final:

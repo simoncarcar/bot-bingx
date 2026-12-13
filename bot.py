@@ -31,14 +31,18 @@ def enviar_telegram(mensaje):
         "parse_mode": "HTML",
         "disable_web_page_preview": True,
     }
-    try:
-        r = requests.post(url, json=payload, timeout=10)
-        if r.status_code == 200:
-            print("Mensaje enviado a Telegram correctamente.")
-        else:
-            print(f"Error Telegram ({r.status_code}): {r.text}")
-    except Exception as e:
-        print(f"Error enviando a Telegram: {e}")
+    for intento in range(3):
+        try:
+            r = requests.post(url, json=payload, timeout=25)
+            if r.status_code == 200:
+                print("Mensaje enviado a Telegram correctamente.")
+                return
+            else:
+                print(f"Error Telegram ({r.status_code}): {r.text}")
+        except Exception as e:
+            print(f"Intento {intento + 1}/3 fallido enviando a Telegram: {e}")
+        time.sleep(2)
+        
 
 def cargar_historial():
     if os.path.exists(HISTORIAL_FILE):

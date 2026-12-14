@@ -145,7 +145,7 @@ def calcular_indicadores(df):
     return df
 
 
-MIS_MONEDAS = ["BTC", "ETH", "NEO", "ADA", "DOT", "XRP", "SOL", "LINK", "EDEN"]
+MIS_MONEDAS = ["BTC", "ETH", "NEO", "ADA", "DOT", "XRP", "SOL", "LINK", "OPENEDEN"]
 
 
 def crear_exchange(nombre_real, es_futuros):
@@ -181,22 +181,21 @@ def obtener_top_pares(exchange, nombre_real, es_futuros):
 
         pares_vol.append((symbol, float(vol)))
 
-        # Capturar porcentaje de subida 24h (Top Gainers de la portada)
+        # Calcular subida 24h real aunque BingX deje 'percentage' vacio
         pct = data.get("percentage")
+        if pct is None and data.get("open") and data.get("last") and float(data["open"]) > 0:
+            pct = ((float(data["last"]) - float(data["open"])) / float(data["open"])) * 100
         if pct is not None and float(pct) > 5.0:
             pares_gainers.append((symbol, float(pct)))
 
-    # 1. Top 150 por volumen
     pares_vol.sort(key=lambda item: item.__getitem__(1), reverse=True)
     lista_final = [p.__getitem__(0) for p in pares_vol[:150]]
 
-    # 2. Sumar Top 25 mayores ganadoras (Top Gainers) aunque tengan bajo volumen
     pares_gainers.sort(key=lambda item: item.__getitem__(1), reverse=True)
     for sym_g, _ in pares_gainers[:25]:
         if sym_g not in lista_final:
             lista_final.append(sym_g)
 
-    # 3. Sumar lista fija
     for moneda in MIS_MONEDAS:
         simbolo_obj = f"{moneda}/USDT:USDT" if es_futuros else f"{moneda}/USDT"
         if simbolo_obj in tickers and simbolo_obj not in lista_final:
@@ -244,14 +243,14 @@ def escanear_exchange(nombre_real, etiqueta_visual, modo, timeframe):
             vela_actual = df.iloc[-1]
             cuerpo_pct = ((vela_actual["close"] - vela_actual["open"]) / vela_actual["open"]) * 100
             rango_vela = vela_actual["high"] - vela_actual["low"]
-            cierre_arriba = ((vela_actual["close"] - vela_actual["low"]) / rango_vela) >= 0.70 if rango_vela > 0 else False
-            umbral_pump = 3.0 if timeframe == "15m" else 5.0
+            cierre_arriba = ((vela_actual["close"] - vela_actual["low"]) / rango_vela) >= 0.65 if rango_vela > 0 else False
+            umbral_pump = 2.5 if timeframe == "15m" else 4.0
 
             if (
                 timeframe in ("15m", "1h")
                 and cuerpo_pct >= umbral_pump
                 and cierre_arriba
-                and vela_actual["rvol"] >= 2.2
+                and vela_actual["rvol"] >= 1.3
             ):
                 clave = f"{etiqueta_visual}_{modo}_{timeframe}_{par_limpio}_PUMP"
                 if not ya_alertado(historial, clave, 90):

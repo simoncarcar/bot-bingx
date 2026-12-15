@@ -424,16 +424,8 @@ if __name__ == "__main__":
         alertas_exch.extend(escanear_exchange(exch, "spot", "1h"))
 
         if alertas_exch:
-            mensaje_actual = ""
             for bloque in alertas_exch:
-                separador = "\n──────────────\n" if mensaje_actual else ""
-                if len(mensaje_actual) + len(separador) + len(bloque) <= 3900:
-                    mensaje_actual += separador + bloque
-                else:
-                    enviar_telegram(mensaje_actual)
-                    mensaje_actual = bloque
-
-            if mensaje_actual:
-                enviar_telegram(mensaje_actual)
+                enviar_telegram(bloque)
+                time.sleep(0.5)
         else:
             print(f"[{exch.upper()}] Escaneo finalizado sin alertas nuevas.")

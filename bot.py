@@ -417,25 +417,23 @@ def escanear_exchange(nombre_real, modo, timeframe):
     return alertas_bloque
 
 if __name__ == "__main__":
-    todas_las_alertas = []
-
     for exch in ("bingx", "okx"):
-        todas_las_alertas.extend(escanear_exchange(exch, "futuros", "15m"))
-        todas_las_alertas.extend(escanear_exchange(exch, "futuros", "1h"))
-        todas_las_alertas.extend(escanear_exchange(exch, "spot", "1h"))
+        alertas_exch = []
+        alertas_exch.extend(escanear_exchange(exch, "futuros", "15m"))
+        alertas_exch.extend(escanear_exchange(exch, "futuros", "1h"))
+        alertas_exch.extend(escanear_exchange(exch, "spot", "1h"))
 
-    if todas_las_alertas:
-        mensaje_actual = ""
-        for bloque in todas_las_alertas:
-            separador = "\n──────────────\n" if mensaje_actual else ""
-            if len(mensaje_actual) + len(separador) + len(bloque) <= 3900:
-                mensaje_actual += separador + bloque
-            else:
+        if alertas_exch:
+            mensaje_actual = ""
+            for bloque in alertas_exch:
+                separador = "\n──────────────\n" if mensaje_actual else ""
+                if len(mensaje_actual) + len(separador) + len(bloque) <= 3900:
+                    mensaje_actual += separador + bloque
+                else:
+                    enviar_telegram(mensaje_actual)
+                    mensaje_actual = bloque
+
+            if mensaje_actual:
                 enviar_telegram(mensaje_actual)
-                mensaje_actual = bloque
-
-        if mensaje_actual:
-            enviar_telegram(mensaje_actual)
-    else:
-        print("Escaneo completo finalizado sin alertas nuevas.")
-
+        else:
+            print(f"[{exch.upper()}] Escaneo finalizado sin alertas nuevas.")

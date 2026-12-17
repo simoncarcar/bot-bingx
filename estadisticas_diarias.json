@@ -660,7 +660,7 @@
       "sl": 0.11527417189071178,
       "estado": "EN_CURSO",
       "max_pct": 8.48261700771792,
-      "actual_pct": -9.112794731997447
+      "actual_pct": -7.986971606599154
     },
     {
       "fecha": "2026-12-17",
@@ -1515,7 +1515,7 @@
       "sl": 0.3960067973509257,
       "estado": "EN_CURSO",
       "max_pct": 0.8016032064128207,
-      "actual_pct": 0.6513026052104186
+      "actual_pct": 0.5010020040080164
     },
     {
       "fecha": "2026-12-17",
@@ -1530,7 +1530,7 @@
       "sl": 0.031748975458099106,
       "estado": "EN_CURSO",
       "max_pct": 1.5267175572519098,
-      "actual_pct": 0.4274809160305381
+      "actual_pct": 0.0
     },
     {
       "fecha": "2026-12-17",
@@ -1725,7 +1725,7 @@
       "sl": 183.35128414040673,
       "estado": "EN_CURSO",
       "max_pct": 0.7407807937709552,
-      "actual_pct": -0.06488590894344358
+      "actual_pct": -0.07570022710067392
     },
     {
       "fecha": "2026-12-17",
@@ -1740,7 +1740,7 @@
       "sl": 0.1771384051246628,
       "estado": "EN_CURSO",
       "max_pct": 0.9454949944382687,
-      "actual_pct": -0.7786429365962095
+      "actual_pct": -1.2235817575083314
     },
     {
       "fecha": "2026-12-17",
@@ -1799,8 +1799,8 @@
       "tp": 0.4808224982225246,
       "sl": 0.4272387508887377,
       "estado": "EN_CURSO",
-      "max_pct": 3.325095484160858,
-      "actual_pct": 0.8537407324196867
+      "max_pct": 4.807908335205579,
+      "actual_pct": 3.437429791058185
     },
     {
       "fecha": "2026-12-17",
@@ -1844,8 +1844,8 @@
       "tp": 0.003991676649640692,
       "sl": 0.003824011675179654,
       "estado": "EN_CURSO",
-      "max_pct": 0.5257867470811175,
-      "actual_pct": 0.23454212737442115
+      "max_pct": 0.7603288744555388,
+      "actual_pct": 0.32217325188793333
     },
     {
       "fecha": "2026-12-17",
@@ -1891,6 +1891,96 @@
       "estado": "FALLIDA",
       "max_pct": 0.8736559139784978,
       "actual_pct": -5.488351254480288
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "BLESS/USDT:USDT",
+      "par": "BLESS/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.007382,
+      "tp": 0.007013088522807637,
+      "sl": 0.007566455738596181,
+      "estado": "FALLIDA",
+      "max_pct": 0.21674342996477275,
+      "actual_pct": -2.4987230912514447
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "NCCOXAG2USD/USDT:USDT",
+      "par": "NCCOXAG2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 43.45,
+      "tp": 43.97316219568782,
+      "sl": 43.188418902156094,
+      "estado": "EN_CURSO",
+      "max_pct": 0.6444188722669598,
+      "actual_pct": 0.23014959723819173
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "NULLMASK/USDT:USDT",
+      "par": "NULLMASK/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.01058,
+      "tp": 0.010976078691715711,
+      "sl": 0.010381960654142146,
+      "estado": "FALLIDA",
+      "max_pct": 2.0793950850661593,
+      "actual_pct": -1.8718274655751894
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "ARX/USDT:USDT",
+      "par": "ARX/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.1844,
+      "tp": 0.1973,
+      "sl": 0.1758,
+      "estado": "FALLIDA",
+      "max_pct": 0.48806941431669426,
+      "actual_pct": -4.663774403470714
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "TAKE/USDT:USDT",
+      "par": "TAKE/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.05905,
+      "tp": 0.07003,
+      "sl": 0.05173,
+      "estado": "FALLIDA",
+      "max_pct": 2.184589331075359,
+      "actual_pct": -12.396274343776462
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "TAKE/USDT:USDT",
+      "par": "TAKE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.05173,
+      "tp": 0.056211838375865276,
+      "sl": 0.04948908081206736,
+      "estado": "ACIERTO",
+      "max_pct": 16.644113667117725,
+      "actual_pct": 8.66390561736957
     }
   ]
 }

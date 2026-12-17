@@ -29,13 +29,14 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python bot.py todos
 
-      - name: Guardar memoria anti-spam
+      - name: Guardar memoria anti-spam y estadisticas
         run: |
           git config user.name "Bot Scanner"
           git config user.email "actions@github.com"
-          git add historial_alertas.json || true
-          git commit -m "Actualizar historial" || exit 0
-          git pull --rebase
+          git add historial_alertas.json estadisticas_diarias.json || true
+          git commit -m "Actualizar historial y estadisticas" || exit 0
+          git pull --rebase -X theirs || (git rebase --abort && git pull -X theirs --no-edit)
           git push
+
 
           

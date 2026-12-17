@@ -59,8 +59,8 @@
       "tp": 9.182844886249495e-05,
       "sl": 0.00015058577556875254,
       "estado": "EN_CURSO",
-      "max_pct": 3.816793893129781,
-      "actual_pct": -3.053435114503808
+      "max_pct": 22.13740458015268,
+      "actual_pct": 8.396946564885504
     },
     {
       "fecha": "2026-12-17",
@@ -103,9 +103,9 @@
       "entrada": 0.06099,
       "tp": 0.05797101460746146,
       "sl": 0.062499492696269275,
-      "estado": "EN_CURSO",
-      "max_pct": 1.0329562223315387,
-      "actual_pct": 0.7214297425807557
+      "estado": "FALLIDA",
+      "max_pct": 1.0657484833579354,
+      "actual_pct": -2.4749839256751476
     },
     {
       "fecha": "2026-12-17",
@@ -240,7 +240,7 @@
       "sl": 433.71768320542674,
       "estado": "EN_CURSO",
       "max_pct": 0.30271757825937234,
-      "actual_pct": 0.06421281963077002
+      "actual_pct": 0.1398922141956229
     },
     {
       "fecha": "2026-12-17",
@@ -286,6 +286,66 @@
       "estado": "FALLIDA",
       "max_pct": 0.4392019073911445,
       "actual_pct": -6.261764336805123
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "1000PEPE/USDT:USDT",
+      "par": "1000PEPE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.0038958,
+      "tp": 0.004013290175011161,
+      "sl": 0.0038370549124944198,
+      "estado": "FALLIDA",
+      "max_pct": 0.9394732789157532,
+      "actual_pct": -1.5079081961491934
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "ATOM/USDT:USDT",
+      "par": "ATOM/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.938,
+      "tp": 0.9481181201097187,
+      "sl": 0.9329409399451405,
+      "estado": "FALLIDA",
+      "max_pct": 0.21321961620469104,
+      "actual_pct": -0.5393454216268075
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "ETCHY/USDT:USDT",
+      "par": "ETCHY/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.003992,
+      "tp": 0.003385937333180939,
+      "sl": 0.00429503133340953,
+      "estado": "FALLIDA",
+      "max_pct": 1.8036072144288582,
+      "actual_pct": -7.590965265769803
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "TRIA/USDT:USDT",
+      "par": "TRIA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.002369,
+      "tp": 0.002420940661574063,
+      "sl": 0.002343029669212969,
+      "estado": "FALLIDA",
+      "max_pct": 0.5487547488391723,
+      "actual_pct": -1.0962571037159634
     }
   ]
 }

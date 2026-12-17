@@ -60,7 +60,7 @@
       "sl": 0.00015058577556875254,
       "estado": "EN_CURSO",
       "max_pct": 3.816793893129781,
-      "actual_pct": -1.526717557251904
+      "actual_pct": -3.81679389312976
     },
     {
       "fecha": "2026-12-17",
@@ -73,9 +73,9 @@
       "entrada": 0.3051,
       "tp": 0.30958879095293507,
       "sl": 0.30285560452353244,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 0.7210750573582548,
-      "actual_pct": -0.3605375286791183
+      "actual_pct": -0.7356261804220067
     },
     {
       "fecha": "2026-12-17",
@@ -196,6 +196,36 @@
       "estado": "FALLIDA",
       "max_pct": 0.9085402786190238,
       "actual_pct": -7.268322228952148
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "AEONBSC/USDT:USDT",
+      "par": "AEONBSC/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.01753,
+      "tp": 0.018775,
+      "sl": 0.0167,
+      "estado": "FALLIDA",
+      "max_pct": 0.7986309184255632,
+      "actual_pct": -4.734740444951516
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "NCCO1OILWTI2USD/USDT:USDT",
+      "par": "NCCO1OILWTI2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 79.95,
+      "tp": 80.60388815040808,
+      "sl": 79.62305592479596,
+      "estado": "FALLIDA",
+      "max_pct": 0.18761726078798183,
+      "actual_pct": -0.4089356788043021
     }
   ]
 }

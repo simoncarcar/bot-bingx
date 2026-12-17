@@ -60,7 +60,7 @@
       "sl": 0.00015058577556875254,
       "estado": "EN_CURSO",
       "max_pct": 3.816793893129781,
-      "actual_pct": -3.81679389312976
+      "actual_pct": -3.053435114503808
     },
     {
       "fecha": "2026-12-17",
@@ -105,7 +105,7 @@
       "sl": 0.062499492696269275,
       "estado": "EN_CURSO",
       "max_pct": 1.0329562223315387,
-      "actual_pct": 0.4590916543695728
+      "actual_pct": 0.7214297425807557
     },
     {
       "fecha": "2026-12-17",
@@ -226,6 +226,66 @@
       "estado": "FALLIDA",
       "max_pct": 0.18761726078798183,
       "actual_pct": -0.4089356788043021
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "BNB/USDT:USDT",
+      "par": "BNB/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 436.05,
+      "tp": 440.71463358914656,
+      "sl": 433.71768320542674,
+      "estado": "EN_CURSO",
+      "max_pct": 0.30271757825937234,
+      "actual_pct": 0.06421281963077002
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "AVAX/USDT:USDT",
+      "par": "AVAX/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 5.926,
+      "tp": 5.99632443489148,
+      "sl": 5.890837782554261,
+      "estado": "FALLIDA",
+      "max_pct": 0.15187310158622092,
+      "actual_pct": -0.5933550024593204
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "NCCO1OILBRENT2USD/USDT:USDT",
+      "par": "NCCO1OILBRENT2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 86.66,
+      "tp": 87.37746540459251,
+      "sl": 86.30126729770373,
+      "estado": "FALLIDA",
+      "max_pct": 0.16155088852988758,
+      "actual_pct": -0.41395419143349343
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "ESPORTS/USDT:USDT",
+      "par": "ESPORTS/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.007969,
+      "tp": 0.008717500000000001,
+      "sl": 0.00747,
+      "estado": "FALLIDA",
+      "max_pct": 0.4392019073911445,
+      "actual_pct": -6.261764336805123
     }
   ]
 }

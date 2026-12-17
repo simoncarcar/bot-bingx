@@ -60,7 +60,7 @@
       "sl": 0.00015058577556875254,
       "estado": "EN_CURSO",
       "max_pct": 22.13740458015268,
-      "actual_pct": 9.160305343511455
+      "actual_pct": 5.343511450381685
     },
     {
       "fecha": "2026-12-17",
@@ -239,8 +239,8 @@
       "tp": 440.71463358914656,
       "sl": 433.71768320542674,
       "estado": "EN_CURSO",
-      "max_pct": 0.3279440431143233,
-      "actual_pct": 0.2568512785231062
+      "max_pct": 0.4173833276000443,
+      "actual_pct": 0.3348239880747574
     },
     {
       "fecha": "2026-12-17",
@@ -435,7 +435,7 @@
       "sl": 0.0011142597185439995,
       "estado": "EN_CURSO",
       "max_pct": 0.35523978685611723,
-      "actual_pct": -0.08880994671404376
+      "actual_pct": -0.5328596802842047
     },
     {
       "fecha": "2026-12-17",
@@ -464,8 +464,8 @@
       "tp": 0.4460800802050867,
       "sl": 0.43560995989745666,
       "estado": "EN_CURSO",
-      "max_pct": 0.5237986791163799,
-      "actual_pct": 0.4099294010476028
+      "max_pct": 0.7743110908676871,
+      "actual_pct": 0.7287633796401813
     },
     {
       "fecha": "2026-12-17",
@@ -526,6 +526,111 @@
       "estado": "FALLIDA",
       "max_pct": 0.4270652609101832,
       "actual_pct": -0.7405957215126945
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "ATH/USDT:USDT",
+      "par": "ATH/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.002654,
+      "tp": 0.0027136137023481594,
+      "sl": 0.0026241931488259207,
+      "estado": "EN_CURSO",
+      "max_pct": 0.33911077618688373,
+      "actual_pct": 0.33911077618688373
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "APE/USDT:USDT",
+      "par": "APE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.0494,
+      "tp": 0.050258666808962946,
+      "sl": 0.048970666595518526,
+      "estado": "EN_CURSO",
+      "max_pct": 0.607287449392716,
+      "actual_pct": 0.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "BOME/USDT:USDT",
+      "par": "BOME/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.0004186,
+      "tp": 0.0004242300560041923,
+      "sl": 0.00041578497199790387,
+      "estado": "EN_CURSO",
+      "max_pct": 0.2866698518872502,
+      "actual_pct": 0.07166746297181255
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "JTO/USDT:USDT",
+      "par": "JTO/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.1533,
+      "tp": 0.15626147801431733,
+      "sl": 0.15181926099284132,
+      "estado": "EN_CURSO",
+      "max_pct": 0.5218525766470941,
+      "actual_pct": -0.06523157208087997
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "SENT/USDT:USDT",
+      "par": "SENT/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.02723,
+      "tp": 0.028168998340109264,
+      "sl": 0.02676050082994537,
+      "estado": "EN_CURSO",
+      "max_pct": 0.47741461623209025,
+      "actual_pct": -0.3305178112376048
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "B2/USDT:USDT",
+      "par": "B2/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.4657,
+      "tp": 0.48000134753099016,
+      "sl": 0.45854932623450495,
+      "estado": "FALLIDA",
+      "max_pct": 0.8159759501825145,
+      "actual_pct": -1.535467847432908
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "M/USDT:USDT",
+      "par": "M/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.496,
+      "tp": 0.4853570942925307,
+      "sl": 0.5013214528537346,
+      "estado": "FALLIDA",
+      "max_pct": 0.6854838709677448,
+      "actual_pct": -1.0728735592206942
     }
   ]
 }

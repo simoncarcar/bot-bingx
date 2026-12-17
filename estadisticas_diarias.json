@@ -1,0 +1,36 @@
+{
+  "fecha_activa": "2026-12-17",
+  "ultimo_reporte": "",
+  "operaciones": [
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "FRAX/USDT:USDT",
+      "par": "FRAX/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.3456,
+      "tp": 0.4024500000000001,
+      "sl": 0.3077,
+      "estado": "FALLIDA",
+      "max_pct": 1.0706018518518463,
+      "actual_pct": -10.966435185185198
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "BR/USDT:USDT",
+      "par": "BR/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.3835,
+      "tp": 0.41095,
+      "sl": 0.3652,
+      "estado": "FALLIDA",
+      "max_pct": 0.5997392438070323,
+      "actual_pct": -4.77183833116036
+    }
+  ]
+}

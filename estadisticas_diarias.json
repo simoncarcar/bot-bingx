@@ -60,7 +60,7 @@
       "sl": 0.00015058577556875254,
       "estado": "EN_CURSO",
       "max_pct": 22.13740458015268,
-      "actual_pct": 3.0534351145038285
+      "actual_pct": 4.580152671755733
     },
     {
       "fecha": "2026-12-17",
@@ -660,7 +660,7 @@
       "sl": 0.11527417189071178,
       "estado": "EN_CURSO",
       "max_pct": 8.48261700771792,
-      "actual_pct": -6.25221270268357
+      "actual_pct": -9.247327055158244
     },
     {
       "fecha": "2026-12-17",
@@ -1170,7 +1170,7 @@
       "sl": 0.516425301097402,
       "estado": "EN_CURSO",
       "max_pct": 1.8754688672168058,
-      "actual_pct": -2.325581395348831
+      "actual_pct": -2.0817704426106522
     },
     {
       "fecha": "2026-12-17",
@@ -1515,7 +1515,7 @@
       "sl": 0.3960067973509257,
       "estado": "EN_CURSO",
       "max_pct": 0.8016032064128207,
-      "actual_pct": 0.3507014028056143
+      "actual_pct": 0.45090180360722043
     },
     {
       "fecha": "2026-12-17",
@@ -1529,8 +1529,8 @@
       "tp": 0.03475204908380179,
       "sl": 0.031748975458099106,
       "estado": "EN_CURSO",
-      "max_pct": 1.2824427480915932,
-      "actual_pct": 1.2519083969465667
+      "max_pct": 1.4045801526717618,
+      "actual_pct": 0.6717557251908335
     },
     {
       "fecha": "2026-12-17",
@@ -1621,6 +1621,51 @@
       "estado": "FALLIDA",
       "max_pct": 0.9274594236502118,
       "actual_pct": -1.938842392126436
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "NCCOHEATINGOIL2USD/USDT:USDT",
+      "par": "NCCOHEATINGOIL2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 33535.4,
+      "tp": 33939.80414014005,
+      "sl": 33333.19792992998,
+      "estado": "FALLIDA",
+      "max_pct": 0.2015780339581414,
+      "actual_pct": -0.6029511205174926
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "NCCOXAUZAR2USD/USDT:USDT",
+      "par": "NCCOXAUZAR2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 65403.79,
+      "tp": 65816.01689226003,
+      "sl": 65197.67655386999,
+      "estado": "FALLIDA",
+      "max_pct": 0.1776961243377504,
+      "actual_pct": -0.315139911815523
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "USELESS/USDT:USDT",
+      "par": "USELESS/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.09237,
+      "tp": 0.09862499999999999,
+      "sl": 0.0882,
+      "estado": "FALLIDA",
+      "max_pct": 0.0974342318934792,
+      "actual_pct": -4.514452744397524
     }
   ]
 }

@@ -60,7 +60,7 @@
       "sl": 0.00015058577556875254,
       "estado": "EN_CURSO",
       "max_pct": 22.13740458015268,
-      "actual_pct": 8.396946564885504
+      "actual_pct": 6.870229007633599
     },
     {
       "fecha": "2026-12-17",
@@ -240,7 +240,7 @@
       "sl": 433.71768320542674,
       "estado": "EN_CURSO",
       "max_pct": 0.30271757825937234,
-      "actual_pct": 0.1398922141956229
+      "actual_pct": 0.18117188395825332
     },
     {
       "fecha": "2026-12-17",
@@ -346,6 +346,96 @@
       "estado": "FALLIDA",
       "max_pct": 0.5487547488391723,
       "actual_pct": -1.0962571037159634
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "ZEC/USDT:USDT",
+      "par": "ZEC/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 667.25,
+      "tp": 679.7358409840838,
+      "sl": 661.0070795079581,
+      "estado": "FALLIDA",
+      "max_pct": 0.2218059198201601,
+      "actual_pct": -0.9356194068253113
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "1000BONK/USDT:USDT",
+      "par": "1000BONK/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.001912,
+      "tp": 0.001941316954757219,
+      "sl": 0.0018973415226213905,
+      "estado": "FALLIDA",
+      "max_pct": 0.10460251046024223,
+      "actual_pct": -0.7666567666636815
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "AEONBSC/USDT:USDT",
+      "par": "AEONBSC/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.01699,
+      "tp": 0.01890039760617021,
+      "sl": 0.016034801196914895,
+      "estado": "FALLIDA",
+      "max_pct": 4.237786933490279,
+      "actual_pct": -5.622123620277257
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "BROK/USDT:USDT",
+      "par": "BROK/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.000115,
+      "tp": 7.600389780210252e-05,
+      "sl": 0.00013449805109894873,
+      "estado": "FALLIDA",
+      "max_pct": 11.304347826086959,
+      "actual_pct": -16.954827042564112
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "PENGU/USDT:USDT",
+      "par": "PENGU/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.003251,
+      "tp": 0.0032994494419175432,
+      "sl": 0.0032267752790412284,
+      "estado": "FALLIDA",
+      "max_pct": 0.2768378960319869,
+      "actual_pct": -0.745146753576488
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "FOGO/USDT:USDT",
+      "par": "FOGO/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.001126,
+      "tp": 0.001149480562912001,
+      "sl": 0.0011142597185439995,
+      "estado": "EN_CURSO",
+      "max_pct": 0.35523978685611723,
+      "actual_pct": 0.0
     }
   ]
 }

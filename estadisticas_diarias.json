@@ -60,7 +60,7 @@
       "sl": 0.00015058577556875254,
       "estado": "EN_CURSO",
       "max_pct": 22.13740458015268,
-      "actual_pct": 6.870229007633599
+      "actual_pct": 9.160305343511455
     },
     {
       "fecha": "2026-12-17",
@@ -239,8 +239,8 @@
       "tp": 440.71463358914656,
       "sl": 433.71768320542674,
       "estado": "EN_CURSO",
-      "max_pct": 0.30271757825937234,
-      "actual_pct": 0.18117188395825332
+      "max_pct": 0.3279440431143233,
+      "actual_pct": 0.2568512785231062
     },
     {
       "fecha": "2026-12-17",
@@ -435,7 +435,97 @@
       "sl": 0.0011142597185439995,
       "estado": "EN_CURSO",
       "max_pct": 0.35523978685611723,
-      "actual_pct": 0.0
+      "actual_pct": -0.08880994671404376
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "JOE/USDT:USDT",
+      "par": "JOE/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.02242,
+      "tp": 0.021822883619473467,
+      "sl": 0.022718558190263267,
+      "estado": "FALLIDA",
+      "max_pct": 0.31222123104371374,
+      "actual_pct": -1.3316600814597137
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "RUNE/USDT:USDT",
+      "par": "RUNE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.4391,
+      "tp": 0.4460800802050867,
+      "sl": 0.43560995989745666,
+      "estado": "EN_CURSO",
+      "max_pct": 0.5237986791163799,
+      "actual_pct": 0.4099294010476028
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "TWO/USDT:USDT",
+      "par": "TWO/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.002363,
+      "tp": 0.0020472029439878303,
+      "sl": 0.002520898528006085,
+      "estado": "FALLIDA",
+      "max_pct": 3.427845958527292,
+      "actual_pct": -6.682121371395899
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "NCCOXAG2USD/USDT:USDT",
+      "par": "NCCOXAG2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 43.51,
+      "tp": 43.93498020199053,
+      "sl": 43.29750989900473,
+      "estado": "FALLIDA",
+      "max_pct": 0.1838657779820855,
+      "actual_pct": -0.48837072166230294
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "bingx",
+      "symbol": "OG/USDT:USDT",
+      "par": "OG/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 1.689,
+      "tp": 1.9275000000000002,
+      "sl": 1.53,
+      "estado": "FALLIDA",
+      "max_pct": 0.7104795737122565,
+      "actual_pct": -9.413854351687391
+    },
+    {
+      "fecha": "2026-12-17",
+      "exchange": "okx",
+      "symbol": "LINK/USDT:USDT",
+      "par": "LINK/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 7.493,
+      "tp": 7.603985674825894,
+      "sl": 7.437507162587054,
+      "estado": "FALLIDA",
+      "max_pct": 0.4270652609101832,
+      "actual_pct": -0.7405957215126945
     }
   ]
 }

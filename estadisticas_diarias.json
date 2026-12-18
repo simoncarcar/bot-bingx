@@ -675,7 +675,7 @@
       "sl": 0.20037585610647501,
       "estado": "EN_CURSO",
       "max_pct": 2.4841437632135355,
-      "actual_pct": 1.321353065539113
+      "actual_pct": -1.321353065539113
     },
     {
       "fecha": "2026-12-18",
@@ -824,8 +824,8 @@
       "tp": 0.0027081902095559248,
       "sl": 0.0025549048952220373,
       "estado": "EN_CURSO",
-      "max_pct": 1.343054489639306,
-      "actual_pct": 0.9593246354566494
+      "max_pct": 3.1465848042977766,
+      "actual_pct": 2.3407521105142095
     },
     {
       "fecha": "2026-12-18",
@@ -975,7 +975,7 @@
       "sl": 0.9012260611173873,
       "estado": "EN_CURSO",
       "max_pct": 13.385721896643584,
-      "actual_pct": -3.7959509856153395
+      "actual_pct": -3.755993606819393
     },
     {
       "fecha": "2026-12-18",
@@ -1274,8 +1274,8 @@
       "tp": 0.0027204587784030246,
       "sl": 0.0025697706107984876,
       "estado": "EN_CURSO",
-      "max_pct": 0.8015267175572591,
-      "actual_pct": 0.4198473282442809
+      "max_pct": 2.595419847328241,
+      "actual_pct": 1.7938931297709986
     },
     {
       "fecha": "2026-12-18",
@@ -1289,8 +1289,8 @@
       "tp": 28.005294592089278,
       "sl": 25.897352703955363,
       "estado": "EN_CURSO",
-      "max_pct": 2.9210526315789376,
-      "actual_pct": 1.924812030075176
+      "max_pct": 4.9135338345864605,
+      "actual_pct": 4.308270676691719
     },
     {
       "fecha": "2026-12-18",
@@ -1364,8 +1364,8 @@
       "tp": 1.1680665247839477,
       "sl": 1.0749667376080263,
       "estado": "EN_CURSO",
-      "max_pct": 2.260397830018075,
-      "actual_pct": 2.079566003616628
+      "max_pct": 5.515370705244117,
+      "actual_pct": 4.4303797468354364
     },
     {
       "fecha": "2026-12-18",
@@ -1394,8 +1394,8 @@
       "tp": 2.567982396306629,
       "sl": 2.3685088018466853,
       "estado": "EN_CURSO",
-      "max_pct": 1.1088295687885064,
-      "actual_pct": -1.1909650924024606
+      "max_pct": 1.9712525667351148,
+      "actual_pct": 1.9301848049281378
     },
     {
       "fecha": "2026-12-18",
@@ -1408,9 +1408,9 @@
       "entrada": 0.0008777,
       "tp": 0.0009443609023499557,
       "sl": 0.0008443695488250222,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 2.848353651589376,
-      "actual_pct": -3.68007291785349
+      "actual_pct": -3.797476492534788
     },
     {
       "fecha": "2026-12-18",
@@ -1423,9 +1423,9 @@
       "entrada": 0.04304,
       "tp": 0.04402695132249044,
       "sl": 0.04254652433875478,
-      "estado": "EN_CURSO",
-      "max_pct": 1.0687732342007321,
-      "actual_pct": 0.7202602230483219
+      "estado": "ACIERTO",
+      "max_pct": 2.300185873605943,
+      "actual_pct": 2.2931025150800113
     },
     {
       "fecha": "2026-12-18",
@@ -1469,8 +1469,8 @@
       "tp": 0.08757723258060114,
       "sl": 0.08419138370969942,
       "estado": "EN_CURSO",
-      "max_pct": 0.902484763244265,
-      "actual_pct": 0.5391467416783897
+      "max_pct": 1.6994842944210116,
+      "actual_pct": 1.570557899671833
     },
     {
       "fecha": "2026-12-18",
@@ -1560,7 +1560,7 @@
       "sl": 0.522402541599917,
       "estado": "EN_CURSO",
       "max_pct": 2.082572159298496,
-      "actual_pct": -0.5845816587504531
+      "actual_pct": 0.4384362440628348
     },
     {
       "fecha": "2026-12-18",
@@ -1681,6 +1681,126 @@
       "estado": "FALLIDA",
       "max_pct": 1.7434620174346185,
       "actual_pct": -5.305105853051058
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "NCSINASDAQ1002USD/USDT:USDT",
+      "par": "NCSINASDAQ1002USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 27410.01,
+      "tp": 27585.72946711655,
+      "sl": 27322.150266441724,
+      "estado": "FALLIDA",
+      "max_pct": 0.1248813845744792,
+      "actual_pct": -0.3205388599211546
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "NCSISP5002USD/USDT:USDT",
+      "par": "NCSISP5002USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 7207.8,
+      "tp": 7238.453192469811,
+      "sl": 7192.473403765094,
+      "estado": "FALLIDA",
+      "max_pct": 0.1581619911762207,
+      "actual_pct": -0.21263903319884003
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "PUMP/USDT:USDT",
+      "par": "PUMP/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.002663,
+      "tp": 0.0027190805522730806,
+      "sl": 0.0026349597238634597,
+      "estado": "FALLIDA",
+      "max_pct": 0.9387908374014212,
+      "actual_pct": -1.0529581726075965
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "NCSINIKKEI2252USD/USDT:USDT",
+      "par": "NCSINIKKEI2252USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 61049.2,
+      "tp": 61416.08829069301,
+      "sl": 60865.755854653486,
+      "estado": "FALLIDA",
+      "max_pct": 0.04602844918525685,
+      "actual_pct": -0.3004857481285775
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "PI/USDT:USDT",
+      "par": "PI/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.05439,
+      "tp": 0.056273272882134635,
+      "sl": 0.053448363558932684,
+      "estado": "FALLIDA",
+      "max_pct": 0.900900900900896,
+      "actual_pct": -1.731267587915641
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "NCCOXAUJPY2USD/USDT:USDT",
+      "par": "NCCOXAUJPY2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 587341.79,
+      "tp": 583104.956661768,
+      "sl": 589460.206669116,
+      "estado": "FALLIDA",
+      "max_pct": 0.11326624655807468,
+      "actual_pct": -0.3606786891693857
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "NCCOXAUZAR2USD/USDT:USDT",
+      "par": "NCCOXAUZAR2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 64544.63,
+      "tp": 64153.320303479435,
+      "sl": 64740.28484826028,
+      "estado": "FALLIDA",
+      "max_pct": 0.0817728756056063,
+      "actual_pct": -0.3031311020921201
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "SYN/USDT:USDT",
+      "par": "SYN/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.08608,
+      "tp": 0.08849269668878838,
+      "sl": 0.08487365165560581,
+      "estado": "FALLIDA",
+      "max_pct": 0.8015799256505531,
+      "actual_pct": -1.4014269800118373
     }
   ]
 }

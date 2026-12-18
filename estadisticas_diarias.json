@@ -90,7 +90,7 @@
       "sl": 0.05170860254327846,
       "estado": "EN_CURSO",
       "max_pct": 1.0863124629666243,
-      "actual_pct": 0.7110408848508774
+      "actual_pct": 0.9085522417539049
     },
     {
       "fecha": "2026-12-18",
@@ -166,6 +166,36 @@
       "estado": "FALLIDA",
       "max_pct": 1.4886418559690668,
       "actual_pct": -1.3731977485204927
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "NCCOXAUXPT2USD/USDT:USDT",
+      "par": "NCCOXAUXPT2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 2.78,
+      "tp": 2.7646304508299737,
+      "sl": 2.787684774585013,
+      "estado": "FALLIDA",
+      "max_pct": 0.0,
+      "actual_pct": -0.2764307404681031
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "LISTA/USDT:USDT",
+      "par": "LISTA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.09543,
+      "tp": 0.09794419446586458,
+      "sl": 0.0941729027670677,
+      "estado": "FALLIDA",
+      "max_pct": 0.6182542177512242,
+      "actual_pct": -1.3172977396335503
     }
   ]
 }

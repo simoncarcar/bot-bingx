@@ -88,9 +88,9 @@
       "entrada": 0.05063,
       "tp": 0.04847279491344307,
       "sl": 0.05170860254327846,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 1.185068141418138,
-      "actual_pct": -1.4813351767726657
+      "actual_pct": -2.130362518819794
     },
     {
       "fecha": "2026-12-18",
@@ -225,7 +225,7 @@
       "sl": 0.13338829954154527,
       "estado": "EN_CURSO",
       "max_pct": 3.221083455344061,
-      "actual_pct": 0.36603221083455373
+      "actual_pct": -0.585651537335282
     },
     {
       "fecha": "2026-12-18",
@@ -345,7 +345,7 @@
       "sl": 0.010578703419764355,
       "estado": "EN_CURSO",
       "max_pct": 8.549867078295184,
-      "actual_pct": -0.7375010719492263
+      "actual_pct": -2.066718120229825
     },
     {
       "fecha": "2026-12-18",
@@ -435,7 +435,7 @@
       "sl": 26.118282741655,
       "estado": "EN_CURSO",
       "max_pct": 0.7181735712125843,
-      "actual_pct": 0.26837012397944326
+      "actual_pct": 0.5254006652555161
     },
     {
       "fecha": "2026-12-18",
@@ -465,7 +465,7 @@
       "sl": 0.07323980135752983,
       "estado": "EN_CURSO",
       "max_pct": 0.725904019357439,
-      "actual_pct": 0.2150826724022145
+      "actual_pct": -0.282296007527896
     },
     {
       "fecha": "2026-12-18",
@@ -526,6 +526,51 @@
       "estado": "FALLIDA",
       "max_pct": 0.5142857142857082,
       "actual_pct": -3.7211888296485016
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "RIVER/USDT:USDT",
+      "par": "RIVER/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 1.0472,
+      "tp": 1.114371009272236,
+      "sl": 1.013614495363882,
+      "estado": "EN_CURSO",
+      "max_pct": 2.5974025974026085,
+      "actual_pct": -0.4392666157371981
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "FLOKI/USDT:USDT",
+      "par": "FLOKI/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 1.844e-05,
+      "tp": 1.9595e-05,
+      "sl": 1.767e-05,
+      "estado": "FALLIDA",
+      "max_pct": 6.073752711496743,
+      "actual_pct": -4.17570498915402
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "FLOKI/USDT:USDT",
+      "par": "FLOKI/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 1.955e-05,
+      "tp": 2.4350000000000002e-05,
+      "sl": 1.635e-05,
+      "estado": "FALLIDA",
+      "max_pct": 0.05115089514065581,
+      "actual_pct": -16.368286445012785
     }
   ]
 }

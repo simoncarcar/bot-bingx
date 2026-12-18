@@ -90,7 +90,7 @@
       "sl": 0.05170860254327846,
       "estado": "EN_CURSO",
       "max_pct": 1.0863124629666243,
-      "actual_pct": 0.01975113569030824
+      "actual_pct": 0.7110408848508774
     },
     {
       "fecha": "2026-12-18",
@@ -151,6 +151,21 @@
       "estado": "FALLIDA",
       "max_pct": 0.38550501156515066,
       "actual_pct": -8.003084040092531
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "ALGO/USDT:USDT",
+      "par": "ALGO/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.10345,
+      "tp": 0.10629114614168891,
+      "sl": 0.10202942692915555,
+      "estado": "FALLIDA",
+      "max_pct": 1.4886418559690668,
+      "actual_pct": -1.3731977485204927
     }
   ]
 }

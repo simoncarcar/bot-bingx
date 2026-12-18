@@ -225,7 +225,7 @@
       "sl": 0.13338829954154527,
       "estado": "EN_CURSO",
       "max_pct": 3.221083455344061,
-      "actual_pct": -0.7320644216691075
+      "actual_pct": -0.8052708638360101
     },
     {
       "fecha": "2026-12-18",
@@ -345,7 +345,7 @@
       "sl": 0.010578703419764355,
       "estado": "EN_CURSO",
       "max_pct": 8.549867078295184,
-      "actual_pct": -6.568904896664088
+      "actual_pct": -4.862361718549009
     },
     {
       "fecha": "2026-12-18",
@@ -435,7 +435,7 @@
       "sl": 26.118282741655,
       "estado": "EN_CURSO",
       "max_pct": 0.7181735712125843,
-      "actual_pct": 0.20411248866042503
+      "actual_pct": -0.037798609011180866
     },
     {
       "fecha": "2026-12-18",
@@ -464,8 +464,8 @@
       "tp": 0.07669039728494034,
       "sl": 0.07323980135752983,
       "estado": "EN_CURSO",
-      "max_pct": 1.1426266971367167,
-      "actual_pct": 0.954429358784786
+      "max_pct": 1.3039387014383637,
+      "actual_pct": 1.182954698212133
     },
     {
       "fecha": "2026-12-18",
@@ -540,7 +540,7 @@
       "sl": 1.013614495363882,
       "estado": "EN_CURSO",
       "max_pct": 2.5974025974026085,
-      "actual_pct": -0.8689839572192406
+      "actual_pct": -1.0981665393429951
     },
     {
       "fecha": "2026-12-18",
@@ -586,6 +586,66 @@
       "estado": "FALLIDA",
       "max_pct": 0.09410135230260562,
       "actual_pct": -0.22897688422971788
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "ZEC/USDT:USDT",
+      "par": "ZEC/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 640.11,
+      "tp": 629.5966551213269,
+      "sl": 645.3666724393366,
+      "estado": "FALLIDA",
+      "max_pct": 0.11872959335114135,
+      "actual_pct": -0.8212139225034175
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "AKE/USDT:USDT",
+      "par": "AKE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.0005905,
+      "tp": 0.0006264283197033956,
+      "sl": 0.0005725358401483022,
+      "estado": "FALLIDA",
+      "max_pct": 1.117696867061821,
+      "actual_pct": -3.0421947250970076
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "ICEBERG/USDT:USDT",
+      "par": "ICEBERG/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.000213,
+      "tp": 0.0001994298246799811,
+      "sl": 0.00021978508766000944,
+      "estado": "FALLIDA",
+      "max_pct": 0.9389671361502322,
+      "actual_pct": -3.185487164323682
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "PREDICT/USDT:USDT",
+      "par": "PREDICT/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.7748,
+      "tp": 0.7965298709349083,
+      "sl": 0.7639350645325459,
+      "estado": "FALLIDA",
+      "max_pct": 0.2839442436757847,
+      "actual_pct": -1.402289038132957
     }
   ]
 }

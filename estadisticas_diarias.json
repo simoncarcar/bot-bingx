@@ -1,5 +1,36 @@
 {
   "fecha_activa": "2026-12-18",
   "ultimo_reporte": "2026-12-18",
-  "operaciones": []
+  "operaciones": [
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "ETCHY/USDT:USDT",
+      "par": "ETCHY/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.005106,
+      "tp": 0.005751190734286488,
+      "sl": 0.004783404632856756,
+      "estado": "FALLIDA",
+      "max_pct": 7.97101449275361,
+      "actual_pct": -6.317966454039246
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "NCCOXAUCHF2USD/USDT:USDT",
+      "par": "NCCOXAUCHF2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 3187.46,
+      "tp": 3164.110079535667,
+      "sl": 3199.1349602321666,
+      "estado": "FALLIDA",
+      "max_pct": 0.10760919352712933,
+      "actual_pct": -0.36627785861364665
+    }
+  ]
 }

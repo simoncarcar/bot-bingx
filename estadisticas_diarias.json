@@ -90,7 +90,7 @@
       "sl": 0.05170860254327846,
       "estado": "EN_CURSO",
       "max_pct": 1.185068141418138,
-      "actual_pct": 0.8492988346829939
+      "actual_pct": 0.65178747777998
     },
     {
       "fecha": "2026-12-18",
@@ -225,7 +225,7 @@
       "sl": 0.13338829954154527,
       "estado": "EN_CURSO",
       "max_pct": 1.3177159590043894,
-      "actual_pct": 0.0
+      "actual_pct": -0.6588579795022049
     },
     {
       "fecha": "2026-12-18",
@@ -254,8 +254,8 @@
       "tp": 0.008409771539974522,
       "sl": 0.008048614230012737,
       "estado": "EN_CURSO",
-      "max_pct": 1.1874158403721584,
-      "actual_pct": 1.1874158403721584
+      "max_pct": 1.4812094503611377,
+      "actual_pct": 1.0772432366262856
     },
     {
       "fecha": "2026-12-18",
@@ -286,6 +286,51 @@
       "estado": "FALLIDA",
       "max_pct": 0.8771929824561362,
       "actual_pct": -8.030852994555348
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "CP/USDT:USDT",
+      "par": "CP/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.004757,
+      "tp": 0.005047284706924207,
+      "sl": 0.004611857646537897,
+      "estado": "FALLIDA",
+      "max_pct": 1.9129703594702532,
+      "actual_pct": -3.0511320887555886
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT:USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.06478,
+      "tp": 0.070735,
+      "sl": 0.06081,
+      "estado": "FALLIDA",
+      "max_pct": 2.933004013584438,
+      "actual_pct": -6.1284347020685415
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "CP/USDT:USDT",
+      "par": "CP/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.004801,
+      "tp": 0.005253999999999998,
+      "sl": 0.004499,
+      "estado": "FALLIDA",
+      "max_pct": 0.9789627161008159,
+      "actual_pct": -6.290356175796695
     }
   ]
 }

@@ -31,6 +31,21 @@
       "estado": "FALLIDA",
       "max_pct": 0.10760919352712933,
       "actual_pct": -0.36627785861364665
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "ZETA/USDT:USDT",
+      "par": "ZETA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.0228,
+      "tp": 0.02335259099098254,
+      "sl": 0.022523704504508732,
+      "estado": "FALLIDA",
+      "max_pct": 0.526315789473678,
+      "actual_pct": -1.211822348645916
     }
   ]
 }

@@ -46,6 +46,21 @@
       "estado": "FALLIDA",
       "max_pct": 0.526315789473678,
       "actual_pct": -1.211822348645916
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "PI/USDT:USDT",
+      "par": "PI/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1H",
+      "entrada": 0.05063,
+      "tp": 0.04847279491344307,
+      "sl": 0.05170860254327846,
+      "estado": "EN_CURSO",
+      "max_pct": 1.0863124629666243,
+      "actual_pct": -0.3160181710448359
     }
   ]
 }

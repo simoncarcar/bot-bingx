@@ -73,9 +73,9 @@
       "entrada": 3.434,
       "tp": 3.004242105966257,
       "sl": 3.6488789470168714,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 1.0774606872452057,
-      "actual_pct": -5.902737332556775
+      "actual_pct": -6.257395079116811
     },
     {
       "fecha": "2026-12-18",
@@ -90,7 +90,7 @@
       "sl": 0.05170860254327846,
       "estado": "EN_CURSO",
       "max_pct": 1.0863124629666243,
-      "actual_pct": -0.05925340707089731
+      "actual_pct": 0.01975113569030824
     },
     {
       "fecha": "2026-12-18",
@@ -106,6 +106,51 @@
       "estado": "FALLIDA",
       "max_pct": 2.9069767441860495,
       "actual_pct": -7.093023255813947
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "EVAA/USDT:USDT",
+      "par": "EVAA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.5321,
+      "tp": 0.5565727173273736,
+      "sl": 0.5198636413363132,
+      "estado": "FALLIDA",
+      "max_pct": 0.9960533734260424,
+      "actual_pct": -2.2996351557389163
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "TAKE/USDT:USDT",
+      "par": "TAKE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.05943,
+      "tp": 0.06258753837081987,
+      "sl": 0.05785123081459006,
+      "estado": "FALLIDA",
+      "max_pct": 4.24028268551237,
+      "actual_pct": -2.656518905283423
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "STRN/USDT:USDT",
+      "par": "STRN/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.06485,
+      "tp": 0.07263500000000002,
+      "sl": 0.05966,
+      "estado": "FALLIDA",
+      "max_pct": 0.38550501156515066,
+      "actual_pct": -8.003084040092531
     }
   ]
 }

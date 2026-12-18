@@ -50,6 +50,36 @@
     {
       "fecha": "2026-12-18",
       "exchange": "bingx",
+      "symbol": "TAKE/USDT:USDT",
+      "par": "TAKE/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.06103,
+      "tp": 0.06868,
+      "sl": 0.05593,
+      "estado": "FALLIDA",
+      "max_pct": 1.5074553498279488,
+      "actual_pct": -8.356545961002785
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "BTW/USDT:USDT",
+      "par": "BTW/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1H",
+      "entrada": 3.434,
+      "tp": 3.004242105966257,
+      "sl": 3.6488789470168714,
+      "estado": "EN_CURSO",
+      "max_pct": 1.0774606872452057,
+      "actual_pct": -0.42516016307512294
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
       "symbol": "PI/USDT:USDT",
       "par": "PI/USDT",
       "tipo": "SHORT",
@@ -60,7 +90,22 @@
       "sl": 0.05170860254327846,
       "estado": "EN_CURSO",
       "max_pct": 1.0863124629666243,
-      "actual_pct": -0.3160181710448359
+      "actual_pct": -0.3555204424254387
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "TAKE/USDT:USDT",
+      "par": "TAKE/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.0602,
+      "tp": 0.066605,
+      "sl": 0.05593,
+      "estado": "FALLIDA",
+      "max_pct": 2.9069767441860495,
+      "actual_pct": -7.093023255813947
     }
   ]
 }

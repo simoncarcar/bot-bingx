@@ -90,7 +90,7 @@
       "sl": 0.05170860254327846,
       "estado": "EN_CURSO",
       "max_pct": 1.185068141418138,
-      "actual_pct": -0.17776022121271934
+      "actual_pct": -0.4147738494963497
     },
     {
       "fecha": "2026-12-18",
@@ -225,7 +225,7 @@
       "sl": 0.13338829954154527,
       "estado": "EN_CURSO",
       "max_pct": 3.221083455344061,
-      "actual_pct": 2.489019033674974
+      "actual_pct": 1.3177159590043894
     },
     {
       "fecha": "2026-12-18",
@@ -345,7 +345,7 @@
       "sl": 0.010578703419764355,
       "estado": "EN_CURSO",
       "max_pct": 8.549867078295184,
-      "actual_pct": -1.1319783895034745
+      "actual_pct": -0.40305291141411687
     },
     {
       "fecha": "2026-12-18",
@@ -421,6 +421,81 @@
       "estado": "FALLIDA",
       "max_pct": 5.534495830174372,
       "actual_pct": -5.382865807429868
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "VVV/USDT:USDT",
+      "par": "VVV/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 26.456,
+      "tp": 27.131434516689996,
+      "sl": 26.118282741655,
+      "estado": "EN_CURSO",
+      "max_pct": 0.7181735712125843,
+      "actual_pct": -0.21167221046265852
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "ICNT/USDT:USDT",
+      "par": "ICNT/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.4613,
+      "tp": 0.47105882735231186,
+      "sl": 0.4564205863238441,
+      "estado": "FALLIDA",
+      "max_pct": 1.127249078690665,
+      "actual_pct": -1.0577528021148728
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "EIGEN/USDT:USDT",
+      "par": "EIGEN/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.07439,
+      "tp": 0.07669039728494034,
+      "sl": 0.07323980135752983,
+      "estado": "EN_CURSO",
+      "max_pct": 0.725904019357439,
+      "actual_pct": 0.040328001075416384
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "EGLD/USDT:USDT",
+      "par": "EGLD/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 2.699,
+      "tp": 3.0035,
+      "sl": 2.496,
+      "estado": "FALLIDA",
+      "max_pct": 3.1493145609484983,
+      "actual_pct": -7.521304186735824
+    },
+    {
+      "fecha": "2026-12-18",
+      "exchange": "bingx",
+      "symbol": "ZIL/USDT:USDT",
+      "par": "ZIL/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.0008553,
+      "tp": 0.0009132000000000001,
+      "sl": 0.0008167,
+      "estado": "FALLIDA",
+      "max_pct": 5.46007248918508,
+      "actual_pct": -4.513036361510589
     }
   ]
 }

@@ -1,5 +1,21 @@
 {
   "fecha_activa": "2026-12-19",
   "ultimo_reporte": "2026-12-18",
-  "operaciones": []
+  "operaciones": [
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "EVAA/USDT:USDT",
+      "par": "EVAA/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.632,
+      "tp": 0.7061,
+      "sl": 0.5826,
+      "estado": "FALLIDA",
+      "max_pct": 0.9493670886075958,
+      "actual_pct": -7.8164556962025316
+    }
+  ]
 }

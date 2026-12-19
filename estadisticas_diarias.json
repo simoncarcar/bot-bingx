@@ -30,7 +30,7 @@
       "sl": 0.10415132533757264,
       "estado": "EN_CURSO",
       "max_pct": 1.5565679574791218,
-      "actual_pct": 0.8731966590736563
+      "actual_pct": 0.6359149582384244
     },
     {
       "fecha": "2026-12-19",
@@ -45,7 +45,7 @@
       "sl": 1.219051974700566,
       "estado": "EN_CURSO",
       "max_pct": 1.201923076923069,
-      "actual_pct": -0.8814102564102483
+      "actual_pct": -1.8429487179487107
     },
     {
       "fecha": "2026-12-19",
@@ -60,7 +60,7 @@
       "sl": 0.004640275763896034,
       "estado": "EN_CURSO",
       "max_pct": 0.94397701621178,
-      "actual_pct": -0.6566796634516707
+      "actual_pct": -0.5951159450030682
     },
     {
       "fecha": "2026-12-19",
@@ -121,6 +121,51 @@
       "estado": "FALLIDA",
       "max_pct": 2.7692307692307767,
       "actual_pct": -2.3851555724794387
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "SKYAI/USDT:USDT",
+      "par": "SKYAI/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.06358,
+      "tp": 0.07327,
+      "sl": 0.05712,
+      "estado": "FALLIDA",
+      "max_pct": 1.9502988361119928,
+      "actual_pct": -10.160427807486633
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "VIRTUAL/USDT:USDT",
+      "par": "VIRTUAL/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.331,
+      "tp": 0.35140000000000005,
+      "sl": 0.3174,
+      "estado": "FALLIDA",
+      "max_pct": 0.3021148036253779,
+      "actual_pct": -4.108761329305136
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "TRUST/USDT:USDT",
+      "par": "TRUST/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.07854,
+      "tp": 0.08431499999999999,
+      "sl": 0.07469,
+      "estado": "FALLIDA",
+      "max_pct": 2.419149477973006,
+      "actual_pct": -4.901960784313716
     }
   ]
 }

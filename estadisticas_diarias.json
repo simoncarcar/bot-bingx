@@ -29,8 +29,23 @@
       "tp": 0.10777734932485472,
       "sl": 0.10415132533757264,
       "estado": "EN_CURSO",
-      "max_pct": 0.8067577828397908,
-      "actual_pct": 0.569476082004559
+      "max_pct": 0.9965831435079816,
+      "actual_pct": 0.9681093394077516
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "FLUID/USDT:USDT",
+      "par": "FLUID/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 1.248,
+      "tp": 1.3058960505988682,
+      "sl": 1.219051974700566,
+      "estado": "EN_CURSO",
+      "max_pct": 1.0416666666666585,
+      "actual_pct": 0.24038461538460668
     }
   ]
 }

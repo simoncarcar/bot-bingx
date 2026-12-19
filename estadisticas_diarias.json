@@ -30,7 +30,7 @@
       "sl": 0.10415132533757264,
       "estado": "EN_CURSO",
       "max_pct": 1.5565679574791218,
-      "actual_pct": -0.14236902050113645
+      "actual_pct": -0.4271070615034093
     },
     {
       "fecha": "2026-12-19",
@@ -60,7 +60,7 @@
       "sl": 0.004640275763896034,
       "estado": "EN_CURSO",
       "max_pct": 0.94397701621178,
-      "actual_pct": -0.86189205828031
+      "actual_pct": -0.30781859224295893
     },
     {
       "fecha": "2026-12-19",
@@ -180,7 +180,22 @@
       "sl": 0.05322596975154363,
       "estado": "EN_CURSO",
       "max_pct": 0.23818248442653922,
-      "actual_pct": -0.3664345914254284
+      "actual_pct": -0.42139978013923435
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "INIT/USDT:USDT",
+      "par": "INIT/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.3127,
+      "tp": 0.34388499999999994,
+      "sl": 0.29191,
+      "estado": "FALLIDA",
+      "max_pct": 0.8506555804285245,
+      "actual_pct": -6.648544931243997
     }
   ]
 }

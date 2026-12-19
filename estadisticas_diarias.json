@@ -30,7 +30,7 @@
       "sl": 0.10415132533757264,
       "estado": "EN_CURSO",
       "max_pct": 1.5565679574791218,
-      "actual_pct": 0.7213363705391141
+      "actual_pct": -0.009491268033405584
     },
     {
       "fecha": "2026-12-19",
@@ -60,7 +60,7 @@
       "sl": 0.004640275763896034,
       "estado": "EN_CURSO",
       "max_pct": 0.94397701621178,
-      "actual_pct": -1.1697106505232866
+      "actual_pct": -1.4159655243176612
     },
     {
       "fecha": "2026-12-19",
@@ -180,7 +180,7 @@
       "sl": 0.05322596975154363,
       "estado": "EN_CURSO",
       "max_pct": 0.29314767314034523,
-      "actual_pct": -0.20153902528398496
+      "actual_pct": -0.036643459142541565
     },
     {
       "fecha": "2026-12-19",
@@ -209,8 +209,8 @@
       "tp": 43.597777115954955,
       "sl": 42.52111144202253,
       "estado": "EN_CURSO",
-      "max_pct": 0.32649253731343414,
-      "actual_pct": -0.04664179104478341
+      "max_pct": 0.41977611940298437,
+      "actual_pct": 0.41977611940298437
     },
     {
       "fecha": "2026-12-19",
@@ -240,7 +240,52 @@
       "sl": 1.285430931829711,
       "estado": "EN_CURSO",
       "max_pct": 0.8169556840077027,
-      "actual_pct": 0.10019267822734927
+      "actual_pct": -0.7013487475915304
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT:USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.08076,
+      "tp": 0.08704224081502174,
+      "sl": 0.07761887959248913,
+      "estado": "FALLIDA",
+      "max_pct": 1.7211490837048073,
+      "actual_pct": -3.8894507274775503
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "VVV/USDT:USDT",
+      "par": "VVV/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 28.378,
+      "tp": 28.971234664593563,
+      "sl": 28.081382667703217,
+      "estado": "EN_CURSO",
+      "max_pct": 0.8457255620551076,
+      "actual_pct": -0.0740009866798252
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "okx",
+      "symbol": "EDEN/USDT:USDT",
+      "par": "EDEN/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.08063,
+      "tp": 0.08713894478114766,
+      "sl": 0.07737552760942616,
+      "estado": "FALLIDA",
+      "max_pct": 2.0091777254123904,
+      "actual_pct": -4.036304589574391
     }
   ]
 }

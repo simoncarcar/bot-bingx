@@ -30,7 +30,7 @@
       "sl": 0.10415132533757264,
       "estado": "EN_CURSO",
       "max_pct": 1.5565679574791218,
-      "actual_pct": 1.167425968109348
+      "actual_pct": 0.8731966590736563
     },
     {
       "fecha": "2026-12-19",
@@ -45,7 +45,7 @@
       "sl": 1.219051974700566,
       "estado": "EN_CURSO",
       "max_pct": 1.201923076923069,
-      "actual_pct": 0.9615384615384625
+      "actual_pct": -0.8814102564102483
     },
     {
       "fecha": "2026-12-19",
@@ -60,7 +60,67 @@
       "sl": 0.004640275763896034,
       "estado": "EN_CURSO",
       "max_pct": 0.94397701621178,
-      "actual_pct": -0.24625487379437427
+      "actual_pct": -0.6566796634516707
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "ARX/USDT:USDT",
+      "par": "ARX/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.2068,
+      "tp": 0.21300836591393013,
+      "sl": 0.20369581704303494,
+      "estado": "FALLIDA",
+      "max_pct": 0.14506769825918506,
+      "actual_pct": -1.501055588474407
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "ZETA/USDT:USDT",
+      "par": "ZETA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.02332,
+      "tp": 0.02379189571754741,
+      "sl": 0.023084052141226295,
+      "estado": "FALLIDA",
+      "max_pct": 0.04288164665522982,
+      "actual_pct": -1.0117832708992502
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "APR/USDT:USDT",
+      "par": "APR/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.01888,
+      "tp": 0.019400756075869927,
+      "sl": 0.018619621962065038,
+      "estado": "FALLIDA",
+      "max_pct": 0.6885593220338886,
+      "actual_pct": -1.3791209636385742
+    },
+    {
+      "fecha": "2026-12-19",
+      "exchange": "bingx",
+      "symbol": "NAIWA/USDT:USDT",
+      "par": "NAIWA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.001625,
+      "tp": 0.0017025175561055817,
+      "sl": 0.001586241221947209,
+      "estado": "FALLIDA",
+      "max_pct": 2.7692307692307767,
+      "actual_pct": -2.3851555724794387
     }
   ]
 }

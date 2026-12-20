@@ -1,5 +1,36 @@
 {
   "fecha_activa": "2026-12-20",
   "ultimo_reporte": "2026-12-20",
-  "operaciones": []
+  "operaciones": [
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "ATH/USDT:USDT",
+      "par": "ATH/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.002686,
+      "tp": 0.002638009867126766,
+      "sl": 0.002709995066436617,
+      "estado": "FALLIDA",
+      "max_pct": 1.1169024571854087,
+      "actual_pct": -0.893338288779479
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "EGLD/USDT:USDT",
+      "par": "EGLD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 2.605,
+      "tp": 2.753387191395135,
+      "sl": 2.5308064043024325,
+      "estado": "EN_CURSO",
+      "max_pct": 2.0345489443378098,
+      "actual_pct": -0.03838771593089788
+    }
+  ]
 }

@@ -2870,6 +2870,21 @@
     {
       "fecha": "2026-12-20",
       "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT:USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.06465,
+      "tp": 0.06206105767012676,
+      "sl": 0.06594447116493661,
+      "estado": "FALLIDA",
+      "max_pct": 0.5568445475638039,
+      "actual_pct": -2.002275583815331
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
       "symbol": "BTC/USDT:USDT",
       "par": "BTC/USDT",
       "tipo": "LONG",
@@ -2896,21 +2911,6 @@
       "estado": "EN_CURSO",
       "max_pct": 0.9977827050997784,
       "actual_pct": -1.2749445676274955
-    },
-    {
-      "fecha": "2026-12-20",
-      "exchange": "bingx",
-      "symbol": "OPENEDEN/USDT:USDT",
-      "par": "OPENEDEN/USDT",
-      "tipo": "SHORT",
-      "lado": "SHORT",
-      "timeframe": "15M",
-      "entrada": 0.06465,
-      "tp": 0.06206105767012676,
-      "sl": 0.06594447116493661,
-      "estado": "FALLIDA",
-      "max_pct": 0.5568445475638039,
-      "actual_pct": -2.002275583815331
     },
     {
       "fecha": "2026-12-20",

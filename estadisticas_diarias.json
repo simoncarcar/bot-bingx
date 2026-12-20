@@ -28,9 +28,9 @@
       "entrada": 2.605,
       "tp": 2.753387191395135,
       "sl": 2.5308064043024325,
-      "estado": "EN_CURSO",
-      "max_pct": 2.6487523992322437,
-      "actual_pct": 1.8426103646833032
+      "estado": "ACIERTO",
+      "max_pct": 5.911708253358921,
+      "actual_pct": 5.69624535106084
     },
     {
       "fecha": "2026-12-20",
@@ -180,7 +180,82 @@
       "sl": 0.025522845598107736,
       "estado": "EN_CURSO",
       "max_pct": 0.15349194167306923,
-      "actual_pct": -0.42210283960091705
+      "actual_pct": -0.9209516500383754
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "APR/USDT:USDT",
+      "par": "APR/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.02212,
+      "tp": 0.023311601438419954,
+      "sl": 0.021524199280790024,
+      "estado": "FALLIDA",
+      "max_pct": 2.8028933092224184,
+      "actual_pct": -2.6934933056508896
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "M/USDT:USDT",
+      "par": "M/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.5658,
+      "tp": 0.5570463207481973,
+      "sl": 0.5701768396259014,
+      "estado": "FALLIDA",
+      "max_pct": 0.12371862849061913,
+      "actual_pct": -0.773566565199966
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "EGLD/USDT:USDT",
+      "par": "EGLD/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 2.727,
+      "tp": 2.8919999999999995,
+      "sl": 2.617,
+      "estado": "FALLIDA",
+      "max_pct": 1.503483681701501,
+      "actual_pct": -4.033736707004029
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "APR/USDT:USDT",
+      "par": "APR/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.02243,
+      "tp": 0.025009999999999998,
+      "sl": 0.02071,
+      "estado": "FALLIDA",
+      "max_pct": 1.3820775746767777,
+      "actual_pct": -7.668301382077572
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "CYS/USDT:USDT",
+      "par": "CYS/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.04119,
+      "tp": 0.04536,
+      "sl": 0.03841,
+      "estado": "FALLIDA",
+      "max_pct": 0.5098324836125319,
+      "actual_pct": -6.749210973537262
     }
   ]
 }

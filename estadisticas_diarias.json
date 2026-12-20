@@ -180,7 +180,7 @@
       "sl": 0.025522845598107736,
       "estado": "EN_CURSO",
       "max_pct": 1.880276285495015,
-      "actual_pct": 0.30698388334612514
+      "actual_pct": -0.34535686876438915
     },
     {
       "fecha": "2026-12-20",
@@ -330,7 +330,7 @@
       "sl": 0.11207632570720696,
       "estado": "EN_CURSO",
       "max_pct": 0.8573178199632655,
-      "actual_pct": 0.5511328842620993
+      "actual_pct": 0.0
     },
     {
       "fecha": "2026-12-20",
@@ -345,7 +345,7 @@
       "sl": 122.23152201216485,
       "estado": "EN_CURSO",
       "max_pct": 1.2088000644693369,
-      "actual_pct": 0.7172213715851403
+      "actual_pct": 0.2256426787009438
     },
     {
       "fecha": "2026-12-20",
@@ -540,7 +540,7 @@
       "sl": 29.323004370642508,
       "estado": "EN_CURSO",
       "max_pct": 0.3301441854197513,
-      "actual_pct": -0.020212909311414323
+      "actual_pct": -0.5760679153752842
     },
     {
       "fecha": "2026-12-20",
@@ -571,6 +571,36 @@
       "estado": "FALLIDA",
       "max_pct": 0.31018849916488267,
       "actual_pct": -1.1401445493385445
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "BIRB/USDT:USDT",
+      "par": "BIRB/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.09168,
+      "tp": 0.09973985011328605,
+      "sl": 0.08765007494335697,
+      "estado": "FALLIDA",
+      "max_pct": 1.1452879581151933,
+      "actual_pct": -4.395642513790388
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "LIGHTER/USDT:USDT",
+      "par": "LIGHTER/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 2.6086,
+      "tp": 2.7072734103364584,
+      "sl": 2.5592632948317706,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3143448593115075,
+      "actual_pct": 0.1341715862914911
     }
   ]
 }

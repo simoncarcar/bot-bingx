@@ -180,7 +180,7 @@
       "sl": 0.025522845598107736,
       "estado": "EN_CURSO",
       "max_pct": 1.880276285495015,
-      "actual_pct": 0.6907137375287783
+      "actual_pct": 0.30698388334612514
     },
     {
       "fecha": "2026-12-20",
@@ -330,7 +330,7 @@
       "sl": 0.11207632570720696,
       "estado": "EN_CURSO",
       "max_pct": 0.8573178199632655,
-      "actual_pct": 0.21870352550083125
+      "actual_pct": 0.5511328842620993
     },
     {
       "fecha": "2026-12-20",
@@ -345,7 +345,7 @@
       "sl": 122.23152201216485,
       "estado": "EN_CURSO",
       "max_pct": 1.2088000644693369,
-      "actual_pct": 0.950922717382539
+      "actual_pct": 0.7172213715851403
     },
     {
       "fecha": "2026-12-20",
@@ -526,6 +526,51 @@
       "estado": "FALLIDA",
       "max_pct": 2.914110429447854,
       "actual_pct": -6.671779141104289
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "VVV/USDT:USDT",
+      "par": "VVV/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 29.684,
+      "tp": 30.40599125871499,
+      "sl": 29.323004370642508,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3301441854197513,
+      "actual_pct": -0.020212909311414323
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "PONS/USDT:USDT",
+      "par": "PONS/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.1601,
+      "tp": 0.16627539242339717,
+      "sl": 0.1570123037883014,
+      "estado": "FALLIDA",
+      "max_pct": 0.9993753903810233,
+      "actual_pct": -1.928604754340165
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "AERO/USDT:USDT",
+      "par": "AERO/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.4191,
+      "tp": 0.4286566916125556,
+      "sl": 0.41432165419372213,
+      "estado": "FALLIDA",
+      "max_pct": 0.31018849916488267,
+      "actual_pct": -1.1401445493385445
     }
   ]
 }

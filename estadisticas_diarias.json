@@ -180,7 +180,7 @@
       "sl": 0.025522845598107736,
       "estado": "EN_CURSO",
       "max_pct": 0.15349194167306923,
-      "actual_pct": -0.9209516500383754
+      "actual_pct": -1.1128165771296952
     },
     {
       "fecha": "2026-12-20",
@@ -256,6 +256,66 @@
       "estado": "FALLIDA",
       "max_pct": 0.5098324836125319,
       "actual_pct": -6.749210973537262
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT:USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.07196,
+      "tp": 0.0688592323715307,
+      "sl": 0.07351038381423464,
+      "estado": "FALLIDA",
+      "max_pct": 1.5425236242356863,
+      "actual_pct": -2.154507801882491
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "HANA/USDT:USDT",
+      "par": "HANA/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.01501,
+      "tp": 0.014414646284963646,
+      "sl": 0.015307676857518179,
+      "estado": "FALLIDA",
+      "max_pct": 0.6662225183211268,
+      "actual_pct": -1.9831902566167767
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "PHAROS/USDT:USDT",
+      "par": "PHAROS/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.6042,
+      "tp": 0.6212592283454874,
+      "sl": 0.5956703858272562,
+      "estado": "FALLIDA",
+      "max_pct": 0.926845415425364,
+      "actual_pct": -1.4117203198847703
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "okx",
+      "symbol": "EDEN/USDT:USDT",
+      "par": "EDEN/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.07195,
+      "tp": 0.06865212806532806,
+      "sl": 0.07359893596733597,
+      "estado": "FALLIDA",
+      "max_pct": 1.5844336344683838,
+      "actual_pct": -2.2917803576594378
     }
   ]
 }

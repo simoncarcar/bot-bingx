@@ -180,7 +180,7 @@
       "sl": 0.025522845598107736,
       "estado": "EN_CURSO",
       "max_pct": 0.15349194167306923,
-      "actual_pct": -1.8419033000767508
+      "actual_pct": -1.4581734458940845
     },
     {
       "fecha": "2026-12-20",
@@ -330,7 +330,7 @@
       "sl": 0.11207632570720696,
       "estado": "EN_CURSO",
       "max_pct": 0.5948735893622605,
-      "actual_pct": -1.0847694864841144
+      "actual_pct": -0.638614294462422
     },
     {
       "fecha": "2026-12-20",
@@ -345,7 +345,7 @@
       "sl": 122.23152201216485,
       "estado": "EN_CURSO",
       "max_pct": 0.3304053509549493,
-      "actual_pct": -0.25787734708679777
+      "actual_pct": -0.3948746877266573
     },
     {
       "fecha": "2026-12-20",
@@ -358,9 +358,9 @@
       "entrada": 0.00889,
       "tp": 0.008486494390624936,
       "sl": 0.009091752804687532,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 1.2373453318335288,
-      "actual_pct": -0.33745781777278416
+      "actual_pct": -2.2694353733130637
     },
     {
       "fecha": "2026-12-20",
@@ -376,6 +376,51 @@
       "estado": "FALLIDA",
       "max_pct": 1.1627906976744125,
       "actual_pct": -4.334038054968289
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "RIVER/USDT:USDT",
+      "par": "RIVER/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 1.2746,
+      "tp": 1.3573076497394874,
+      "sl": 1.2332461751302561,
+      "estado": "FALLIDA",
+      "max_pct": 3.130393849050686,
+      "actual_pct": -3.244455112956521
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "RIVER/USDT:USDT",
+      "par": "RIVER/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 1.3096,
+      "tp": 1.4866000000000001,
+      "sl": 1.1916,
+      "estado": "FALLIDA",
+      "max_pct": 0.37416004886987664,
+      "actual_pct": -9.010384850335988
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "PIEVERSE/USDT:USDT",
+      "par": "PIEVERSE/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 3.6584,
+      "tp": 3.8933,
+      "sl": 3.5018,
+      "estado": "FALLIDA",
+      "max_pct": 2.3234200743494418,
+      "actual_pct": -4.280559807566151
     }
   ]
 }

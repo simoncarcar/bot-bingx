@@ -180,7 +180,7 @@
       "sl": 0.025522845598107736,
       "estado": "EN_CURSO",
       "max_pct": 0.15349194167306923,
-      "actual_pct": -1.1128165771296952
+      "actual_pct": -1.6884113584036815
     },
     {
       "fecha": "2026-12-20",
@@ -316,6 +316,36 @@
       "estado": "FALLIDA",
       "max_pct": 1.5844336344683838,
       "actual_pct": -2.2917803576594378
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "ARB/USDT:USDT",
+      "par": "ARB/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.11431,
+      "tp": 0.11877734858558604,
+      "sl": 0.11207632570720696,
+      "estado": "EN_CURSO",
+      "max_pct": 0.5948735893622605,
+      "actual_pct": -0.026244423060089554
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "QNT/USDT:USDT",
+      "par": "QNT/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 124.09,
+      "tp": 127.80695597567033,
+      "sl": 122.23152201216485,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3304053509549493,
+      "actual_pct": 0.040293335482308935
     }
   ]
 }

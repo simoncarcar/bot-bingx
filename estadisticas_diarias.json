@@ -180,7 +180,7 @@
       "sl": 0.025522845598107736,
       "estado": "EN_CURSO",
       "max_pct": 1.880276285495015,
-      "actual_pct": -0.498848810437445
+      "actual_pct": -0.1918649270913332
     },
     {
       "fecha": "2026-12-20",
@@ -330,7 +330,7 @@
       "sl": 0.11207632570720696,
       "estado": "EN_CURSO",
       "max_pct": 0.8573178199632655,
-      "actual_pct": -0.9535473711836181
+      "actual_pct": -0.5861254483422186
     },
     {
       "fecha": "2026-12-20",
@@ -345,7 +345,7 @@
       "sl": 122.23152201216485,
       "estado": "EN_CURSO",
       "max_pct": 1.2088000644693369,
-      "actual_pct": 0.1853493432186234
+      "actual_pct": -0.10476267225401698
     },
     {
       "fecha": "2026-12-20",
@@ -538,9 +538,9 @@
       "entrada": 29.684,
       "tp": 30.40599125871499,
       "sl": 29.323004370642508,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 0.3301441854197513,
-      "actual_pct": -0.8657862821722189
+      "actual_pct": -1.2161286530032784
     },
     {
       "fecha": "2026-12-20",
@@ -600,7 +600,7 @@
       "sl": 2.5592632948317706,
       "estado": "EN_CURSO",
       "max_pct": 0.5175189756957781,
-      "actual_pct": -0.019167369470220307
+      "actual_pct": -0.19550716859618586
     },
     {
       "fecha": "2026-12-20",
@@ -645,7 +645,37 @@
       "sl": 0.009006102522171605,
       "estado": "EN_CURSO",
       "max_pct": 1.5891032917139558,
-      "actual_pct": -0.5675368898978399
+      "actual_pct": -1.8161180476731036
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "ZIL/USDT:USDT",
+      "par": "ZIL/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.0008834,
+      "tp": 0.0008516980069017198,
+      "sl": 0.0008992509965491402,
+      "estado": "EN_CURSO",
+      "max_pct": 0.7923930269413576,
+      "actual_pct": 0.5546751188589492
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "BTW/USDT:USDT",
+      "par": "BTW/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 2.7365,
+      "tp": 3.0332,
+      "sl": 2.5387,
+      "estado": "FALLIDA",
+      "max_pct": 6.16480906267129,
+      "actual_pct": -7.2282112187100305
     }
   ]
 }

@@ -600,7 +600,7 @@
       "sl": 2.5592632948317706,
       "estado": "EN_CURSO",
       "max_pct": 2.215747910756722,
-      "actual_pct": -0.7935290960668621
+      "actual_pct": -0.3258452809936431
     },
     {
       "fecha": "2026-12-20",
@@ -645,7 +645,7 @@
       "sl": 0.009006102522171605,
       "estado": "EN_CURSO",
       "max_pct": 3.859250851305335,
-      "actual_pct": 0.5675368898978399
+      "actual_pct": 0.9080590238365518
     },
     {
       "fecha": "2026-12-20",
@@ -1005,7 +1005,7 @@
       "sl": 0.010624226677138584,
       "estado": "EN_CURSO",
       "max_pct": 2.4770642201834807,
-      "actual_pct": 0.8256880733944936
+      "actual_pct": 0.7339449541284423
     },
     {
       "fecha": "2026-12-20",
@@ -1215,7 +1215,7 @@
       "sl": 0.17427839430607325,
       "estado": "EN_CURSO",
       "max_pct": 4.57687590589809,
-      "actual_pct": 3.3783030438175836
+      "actual_pct": 1.9734641543092803
     },
     {
       "fecha": "2026-12-20",
@@ -1230,7 +1230,7 @@
       "sl": 2.5586963206317535,
       "estado": "EN_CURSO",
       "max_pct": 2.302025782688768,
-      "actual_pct": -0.7097912829957014
+      "actual_pct": -0.24171270718231938
     },
     {
       "fecha": "2026-12-20",
@@ -1245,7 +1245,7 @@
       "sl": 0.5657432979397163,
       "estado": "EN_CURSO",
       "max_pct": 2.599653379549396,
-      "actual_pct": 1.4731369150780005
+      "actual_pct": 1.4211438474870184
     },
     {
       "fecha": "2026-12-20",
@@ -1455,7 +1455,7 @@
       "sl": 4.97397500817745,
       "estado": "EN_CURSO",
       "max_pct": 1.748807631160574,
-      "actual_pct": 0.13910969793322084
+      "actual_pct": 0.41732909379968025
     },
     {
       "fecha": "2026-12-20",
@@ -1935,7 +1935,7 @@
       "sl": 0.17920431569164869,
       "estado": "EN_CURSO",
       "max_pct": 1.6417425227568296,
-      "actual_pct": 0.4768097095795361
+      "actual_pct": -0.888599913307327
     },
     {
       "fecha": "2026-12-20",
@@ -1980,7 +1980,7 @@
       "sl": 0.5757063870728727,
       "estado": "EN_CURSO",
       "max_pct": 0.8346107988417673,
-      "actual_pct": -0.27252597513199367
+      "actual_pct": -0.32362459546923894
     },
     {
       "fecha": "2026-12-20",
@@ -2206,6 +2206,156 @@
       "estado": "FALLIDA",
       "max_pct": 0.09088843444671472,
       "actual_pct": -0.07581317257063695
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "BTC/USDT:USDT",
+      "par": "BTC/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 46228.4,
+      "tp": 45445.29095785832,
+      "sl": 46619.95452107084,
+      "estado": "FALLIDA",
+      "max_pct": 0.7558124442983132,
+      "actual_pct": -0.846999941747577
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "WLD/USDT:USDT",
+      "par": "WLD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.2495,
+      "tp": 0.2411176074424601,
+      "sl": 0.25369119627876996,
+      "estado": "FALLIDA",
+      "max_pct": 2.364729458917831,
+      "actual_pct": -1.6798381878837514
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "XRP/USDT:USDT",
+      "par": "XRP/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.7786,
+      "tp": 0.7657845869181451,
+      "sl": 0.7850077065409273,
+      "estado": "FALLIDA",
+      "max_pct": 0.28255843822244797,
+      "actual_pct": -0.8229779785419177
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "ATOM/USDT:USDT",
+      "par": "ATOM/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.963,
+      "tp": 0.9465240687420349,
+      "sl": 0.9712379656289826,
+      "estado": "FALLIDA",
+      "max_pct": 0.20768431983385274,
+      "actual_pct": -0.8554481442349535
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "KAS/USDT:USDT",
+      "par": "KAS/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.02152,
+      "tp": 0.021039958353776964,
+      "sl": 0.02176002082311152,
+      "estado": "FALLIDA",
+      "max_pct": 0.37174721189591176,
+      "actual_pct": -1.1153383973583664
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "10000SATS/USDT:USDT",
+      "par": "10000SATS/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 5.93e-05,
+      "tp": 5.811163742678782e-05,
+      "sl": 5.989418128660609e-05,
+      "estado": "FALLIDA",
+      "max_pct": 0.16863406408093704,
+      "actual_pct": -1.0019920516122927
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "ICP/USDT:USDT",
+      "par": "ICP/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 1.505,
+      "tp": 1.4746132438534298,
+      "sl": 1.520193378073285,
+      "estado": "FALLIDA",
+      "max_pct": 0.5315614617940057,
+      "actual_pct": -1.009526782278082
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "CRV/USDT:USDT",
+      "par": "CRV/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.1329,
+      "tp": 0.13013274842124412,
+      "sl": 0.13428362578937794,
+      "estado": "FALLIDA",
+      "max_pct": 0.9781790820165506,
+      "actual_pct": -1.041102926544734
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "NCCO1OILWTI2USD/USDT:USDT",
+      "par": "NCCO1OILWTI2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 81.0,
+      "tp": 80.87521751435024,
+      "sl": 81.06239124282487,
+      "estado": "FALLIDA",
+      "max_pct": 0.11111111111111532,
+      "actual_pct": -0.0770262257097197
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "okx",
+      "symbol": "EDEN/USDT:USDT",
+      "par": "EDEN/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.06599,
+      "tp": 0.0625890486180099,
+      "sl": 0.06769047569099504,
+      "estado": "FALLIDA",
+      "max_pct": 0.6667676920745507,
+      "actual_pct": -2.5768687543492135
     }
   ]
 }

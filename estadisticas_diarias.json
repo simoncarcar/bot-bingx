@@ -30,7 +30,7 @@
       "sl": 2.5308064043024325,
       "estado": "EN_CURSO",
       "max_pct": 2.6487523992322437,
-      "actual_pct": 1.151631477927056
+      "actual_pct": -0.5374280230326215
     },
     {
       "fecha": "2026-12-20",
@@ -91,6 +91,96 @@
       "estado": "FALLIDA",
       "max_pct": 0.3293084522502705,
       "actual_pct": -7.464324917672889
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "SKYAI/USDT:USDT",
+      "par": "SKYAI/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.07395,
+      "tp": 0.07738459459415122,
+      "sl": 0.0722327027029244,
+      "estado": "FALLIDA",
+      "max_pct": 1.0818120351588845,
+      "actual_pct": -2.322241104902781
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "RESOLV/USDT:USDT",
+      "par": "RESOLV/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.01272,
+      "tp": 0.013440000000000002,
+      "sl": 0.01224,
+      "estado": "FALLIDA",
+      "max_pct": 2.4371069182389897,
+      "actual_pct": -3.7735849056603867
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "SSV/USDT:USDT",
+      "par": "SSV/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 1.848,
+      "tp": 1.8882962245373494,
+      "sl": 1.8278518877313255,
+      "estado": "FALLIDA",
+      "max_pct": 0.21645021645021661,
+      "actual_pct": -1.0902658154044715
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "RIVER/USDT:USDT",
+      "par": "RIVER/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 1.2257,
+      "tp": 1.3616659488460652,
+      "sl": 1.1577170255769673,
+      "estado": "FALLIDA",
+      "max_pct": 1.9906991922982766,
+      "actual_pct": -5.546461158769087
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "ICEBERG/USDT:USDT",
+      "par": "ICEBERG/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1H",
+      "entrada": 0.000155,
+      "tp": 0.00012900029883438125,
+      "sl": 0.00016799985058280938,
+      "estado": "FALLIDA",
+      "max_pct": 0.6451612903225789,
+      "actual_pct": -8.387000376006048
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "XPL/USDT:USDT",
+      "par": "XPL/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.02606,
+      "tp": 0.027134308803784528,
+      "sl": 0.025522845598107736,
+      "estado": "EN_CURSO",
+      "max_pct": 0.11511895625479195,
+      "actual_pct": -0.1534919416730559
     }
   ]
 }

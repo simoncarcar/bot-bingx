@@ -180,7 +180,7 @@
       "sl": 0.025522845598107736,
       "estado": "EN_CURSO",
       "max_pct": 1.880276285495015,
-      "actual_pct": -0.34535686876438915
+      "actual_pct": -0.2302379125095972
     },
     {
       "fecha": "2026-12-20",
@@ -330,7 +330,7 @@
       "sl": 0.11207632570720696,
       "estado": "EN_CURSO",
       "max_pct": 0.8573178199632655,
-      "actual_pct": 0.0
+      "actual_pct": 0.2974367946811364
     },
     {
       "fecha": "2026-12-20",
@@ -345,7 +345,7 @@
       "sl": 122.23152201216485,
       "estado": "EN_CURSO",
       "max_pct": 1.2088000644693369,
-      "actual_pct": 0.2256426787009438
+      "actual_pct": 0.2417600128938651
     },
     {
       "fecha": "2026-12-20",
@@ -540,7 +540,7 @@
       "sl": 29.323004370642508,
       "estado": "EN_CURSO",
       "max_pct": 0.3301441854197513,
-      "actual_pct": -0.5760679153752842
+      "actual_pct": -0.6434442797466733
     },
     {
       "fecha": "2026-12-20",
@@ -599,8 +599,38 @@
       "tp": 2.7072734103364584,
       "sl": 2.5592632948317706,
       "estado": "EN_CURSO",
-      "max_pct": 0.3143448593115075,
-      "actual_pct": 0.1341715862914911
+      "max_pct": 0.5175189756957781,
+      "actual_pct": 0.4561833933910834
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "JASMY/USDT:USDT",
+      "par": "JASMY/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.002824,
+      "tp": 0.002783655347374547,
+      "sl": 0.0028441723263127267,
+      "estado": "FALLIDA",
+      "max_pct": 0.21246458923512493,
+      "actual_pct": -0.7143175039917339
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "EGLD/USDT:USDT",
+      "par": "EGLD/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 3.094,
+      "tp": 3.4674999999999994,
+      "sl": 2.845,
+      "estado": "FALLIDA",
+      "max_pct": 0.3878474466709764,
+      "actual_pct": -8.047834518422743
     }
   ]
 }

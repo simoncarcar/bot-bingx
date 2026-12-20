@@ -179,8 +179,8 @@
       "tp": 0.027134308803784528,
       "sl": 0.025522845598107736,
       "estado": "EN_CURSO",
-      "max_pct": 0.9209516500383754,
-      "actual_pct": 0.9209516500383754
+      "max_pct": 1.880276285495015,
+      "actual_pct": 0.6907137375287783
     },
     {
       "fecha": "2026-12-20",
@@ -330,7 +330,7 @@
       "sl": 0.11207632570720696,
       "estado": "EN_CURSO",
       "max_pct": 0.8573178199632655,
-      "actual_pct": 0.25369608958096285
+      "actual_pct": 0.21870352550083125
     },
     {
       "fecha": "2026-12-20",
@@ -345,7 +345,7 @@
       "sl": 122.23152201216485,
       "estado": "EN_CURSO",
       "max_pct": 1.2088000644693369,
-      "actual_pct": 1.2088000644693369
+      "actual_pct": 0.950922717382539
     },
     {
       "fecha": "2026-12-20",
@@ -496,6 +496,36 @@
       "estado": "FALLIDA",
       "max_pct": 1.0605115408608787,
       "actual_pct": -7.028488251195678
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "STRK/USDT:USDT",
+      "par": "STRK/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.04984,
+      "tp": 0.053275,
+      "sl": 0.04755,
+      "estado": "FALLIDA",
+      "max_pct": 0.3812199036918052,
+      "actual_pct": -4.5947030497592305
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "RESOLV/USDT:USDT",
+      "par": "RESOLV/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.01304,
+      "tp": 0.014344999999999998,
+      "sl": 0.01217,
+      "estado": "FALLIDA",
+      "max_pct": 2.914110429447854,
+      "actual_pct": -6.671779141104289
     }
   ]
 }

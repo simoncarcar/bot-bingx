@@ -30,7 +30,22 @@
       "sl": 2.5308064043024325,
       "estado": "EN_CURSO",
       "max_pct": 2.0345489443378098,
-      "actual_pct": -0.03838771593089788
+      "actual_pct": 0.1151631477927107
+    },
+    {
+      "fecha": "2026-12-20",
+      "exchange": "bingx",
+      "symbol": "NCCOXAG2USD/USDT:USDT",
+      "par": "NCCOXAG2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 42.92,
+      "tp": 42.86430264553256,
+      "sl": 42.94784867723372,
+      "estado": "FALLIDA",
+      "max_pct": 0.04659832246039871,
+      "actual_pct": -0.06488508209161302
     }
   ]
 }

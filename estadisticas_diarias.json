@@ -900,7 +900,7 @@
       "sl": 0.029561953437369726,
       "estado": "EN_CURSO",
       "max_pct": 3.477961432506889,
-      "actual_pct": 2.720385674931126
+      "actual_pct": 3.3057851239669387
     },
     {
       "fecha": "2026-12-21",
@@ -1275,7 +1275,7 @@
       "sl": 0.02902818943563606,
       "estado": "EN_CURSO",
       "max_pct": 1.6491228070175497,
-      "actual_pct": 0.8771929824561412
+      "actual_pct": 1.4736842105263166
     },
     {
       "fecha": "2026-12-21",
@@ -1575,7 +1575,7 @@
       "sl": 0.1313082072151313,
       "estado": "EN_CURSO",
       "max_pct": 1.5479876160990724,
-      "actual_pct": 0.3869969040247681
+      "actual_pct": 0.5417956656346797
     },
     {
       "fecha": "2026-12-21",
@@ -2160,7 +2160,7 @@
       "sl": 0.0652967149036247,
       "estado": "EN_CURSO",
       "max_pct": 1.0782551870609391,
-      "actual_pct": -1.1272667864727923
+      "actual_pct": -1.3723247835321033
     },
     {
       "fecha": "2026-12-21",
@@ -2220,7 +2220,7 @@
       "sl": 0.06541081602925546,
       "estado": "EN_CURSO",
       "max_pct": 1.0304219823356209,
-      "actual_pct": -1.2430487405953496
+      "actual_pct": -1.5047432122996356
     },
     {
       "fecha": "2026-12-21",
@@ -2505,7 +2505,7 @@
       "sl": 0.0028897948071074375,
       "estado": "EN_CURSO",
       "max_pct": 8.369723435225625,
-      "actual_pct": 1.091703056768562
+      "actual_pct": 0.5822416302765632
     },
     {
       "fecha": "2026-12-21",
@@ -2520,7 +2520,7 @@
       "sl": 0.021269535412951995,
       "estado": "EN_CURSO",
       "max_pct": 0.7759456838021359,
-      "actual_pct": -1.0184287099903095
+      "actual_pct": -0.6789524733268731
     },
     {
       "fecha": "2026-12-21",
@@ -2670,7 +2670,7 @@
       "sl": 0.00933430083485999,
       "estado": "EN_CURSO",
       "max_pct": 6.002475247524762,
-      "actual_pct": 1.3820132013201365
+      "actual_pct": 0.9797854785478507
     },
     {
       "fecha": "2026-12-21",
@@ -2684,8 +2684,8 @@
       "tp": 0.5566019015465211,
       "sl": 0.5685990492267394,
       "estado": "EN_CURSO",
-      "max_pct": 0.28338646829614694,
-      "actual_pct": 0.17711654268508695
+      "max_pct": 0.5136379737867541,
+      "actual_pct": 0.4427913567127076
     },
     {
       "fecha": "2026-12-21",
@@ -2745,7 +2745,7 @@
       "sl": 1.326443490685323,
       "estado": "EN_CURSO",
       "max_pct": 0.22848438690022027,
-      "actual_pct": -0.07616146230008468
+      "actual_pct": 0.07616146230006778
     },
     {
       "fecha": "2026-12-21",
@@ -2761,6 +2761,81 @@
       "estado": "FALLIDA",
       "max_pct": 1.6553799849510824,
       "actual_pct": -5.009398694156833
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "LINK/USDT:USDT",
+      "par": "LINK/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 7.637,
+      "tp": 7.523843199597161,
+      "sl": 7.693578400201419,
+      "estado": "FALLIDA",
+      "max_pct": 0.13094146916328123,
+      "actual_pct": -0.7408458845282123
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "XTEN/USDT:USDT",
+      "par": "XTEN/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.16646,
+      "tp": 0.16187065540036794,
+      "sl": 0.16875467229981603,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3003724618526976,
+      "actual_pct": -0.048059593896429616
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "EDGEX/USDT:USDT",
+      "par": "EDGEX/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.2207,
+      "tp": 0.23165646553620134,
+      "sl": 0.21522176723189934,
+      "estado": "FALLIDA",
+      "max_pct": 0.9968282736746622,
+      "actual_pct": -2.482207869551729
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "EDGEX/USDT:USDT",
+      "par": "EDGEX/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.2135,
+      "tp": 0.2290320807193209,
+      "sl": 0.20573395964033953,
+      "estado": "EN_CURSO",
+      "max_pct": 4.402810304449645,
+      "actual_pct": 2.6229508196721283
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "BLUAI/USDT:USDT",
+      "par": "BLUAI/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.006764,
+      "tp": 0.007271908421508834,
+      "sl": 0.006510045789245583,
+      "estado": "EN_CURSO",
+      "max_pct": 0.19219396806623287,
+      "actual_pct": -2.2619751626256708
     }
   ]
 }

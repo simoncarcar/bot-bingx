@@ -135,7 +135,7 @@
       "sl": 0.04708351487634862,
       "estado": "EN_CURSO",
       "max_pct": 0.49166310389055373,
-      "actual_pct": 0.021376656690900088
+      "actual_pct": 0.08550662676358553
     },
     {
       "fecha": "2026-12-21",
@@ -149,8 +149,8 @@
       "tp": 61680.152466903084,
       "sl": 61119.97376654845,
       "estado": "EN_CURSO",
-      "max_pct": 0.30779670084999583,
-      "actual_pct": 0.2335796903111803
+      "max_pct": 0.60221802837211,
+      "actual_pct": 0.4534577786767188
     },
     {
       "fecha": "2026-12-21",
@@ -195,7 +195,7 @@
       "sl": 181.78247794627754,
       "estado": "EN_CURSO",
       "max_pct": 0.13287565053704412,
-      "actual_pct": -0.1937769903665122
+      "actual_pct": -0.28789724283024126
     },
     {
       "fecha": "2026-12-21",
@@ -210,7 +210,7 @@
       "sl": 1.567266586859164e-05,
       "estado": "EN_CURSO",
       "max_pct": 0.25690430314707524,
-      "actual_pct": -0.1284521515735594
+      "actual_pct": 0.06422607578675794
     },
     {
       "fecha": "2026-12-21",
@@ -300,7 +300,7 @@
       "sl": 0.4579569706689971,
       "estado": "EN_CURSO",
       "max_pct": 0.440237728373322,
-      "actual_pct": -0.06603565925600319
+      "actual_pct": 0.2641426370239883
     },
     {
       "fecha": "2026-12-21",
@@ -315,7 +315,67 @@
       "sl": 0.026341595878492833,
       "estado": "EN_CURSO",
       "max_pct": 2.4944974321349966,
-      "actual_pct": 0.80704328686721
+      "actual_pct": -1.3206162876008776
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "WIF/USDT:USDT",
+      "par": "WIF/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.1128,
+      "tp": 0.11071199359370637,
+      "sl": 0.11384400320314682,
+      "estado": "EN_CURSO",
+      "max_pct": 0.35460992907801203,
+      "actual_pct": 0.26595744680850597
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "NCSINASDAQ1002USD/USDT:USDT",
+      "par": "NCSINASDAQ1002USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 27972.82,
+      "tp": 28164.35410563073,
+      "sl": 27877.052947184635,
+      "estado": "EN_CURSO",
+      "max_pct": 0.043077530259728096,
+      "actual_pct": -0.09920344105456654
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "NCSISP5002USD/USDT:USDT",
+      "par": "NCSISP5002USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 7326.0,
+      "tp": 7353.363658888643,
+      "sl": 7312.318170555678,
+      "estado": "FALLIDA",
+      "max_pct": 0.035490035490040456,
+      "actual_pct": -0.18675715867215287
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "FIGHTID/USDT:USDT",
+      "par": "FIGHTID/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1H",
+      "entrada": 0.03448,
+      "tp": 0.03175135814756489,
+      "sl": 0.03584432092621755,
+      "estado": "EN_CURSO",
+      "max_pct": 0.7888631090487079,
+      "actual_pct": -0.34512761020881977
     }
   ]
 }

@@ -31,6 +31,66 @@
       "estado": "FALLIDA",
       "max_pct": 0.13192612137203485,
       "actual_pct": -0.824301548713294
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "ARB/USDT:USDT",
+      "par": "ARB/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.10869,
+      "tp": 0.10665995895234465,
+      "sl": 0.10970502052382768,
+      "estado": "FALLIDA",
+      "max_pct": 0.3404177017204852,
+      "actual_pct": -0.933867443028504
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "ETHFI/USDT:USDT",
+      "par": "ETHFI/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.3758,
+      "tp": 0.3696039342495821,
+      "sl": 0.37889803287520896,
+      "estado": "EN_CURSO",
+      "max_pct": 0.42575838211816014,
+      "actual_pct": 0.21287919105908007
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "ENSO/USDT:USDT",
+      "par": "ENSO/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.3098,
+      "tp": 0.30490405221561495,
+      "sl": 0.31224797389219255,
+      "estado": "EN_CURSO",
+      "max_pct": 0.4196255648805756,
+      "actual_pct": 0.09683666881859988
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "FRAX/USDT:USDT",
+      "par": "FRAX/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.3339,
+      "tp": 0.3578999999999999,
+      "sl": 0.3179,
+      "estado": "FALLIDA",
+      "max_pct": 2.5756214435459874,
+      "actual_pct": -4.79185384845761
     }
   ]
 }

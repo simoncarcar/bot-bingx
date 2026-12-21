@@ -60,7 +60,7 @@
       "sl": 0.37889803287520896,
       "estado": "EN_CURSO",
       "max_pct": 0.42575838211816014,
-      "actual_pct": 0.0
+      "actual_pct": -0.34592868547098665
     },
     {
       "fecha": "2026-12-21",
@@ -75,7 +75,7 @@
       "sl": 0.31224797389219255,
       "estado": "EN_CURSO",
       "max_pct": 0.4196255648805756,
-      "actual_pct": -0.03227888960619399
+      "actual_pct": -0.3873466752743637
     },
     {
       "fecha": "2026-12-21",
@@ -120,7 +120,7 @@
       "sl": 0.19475563777888996,
       "estado": "EN_CURSO",
       "max_pct": 0.7246376811594266,
-      "actual_pct": 0.0
+      "actual_pct": -0.25879917184265033
     },
     {
       "fecha": "2026-12-21",
@@ -150,7 +150,7 @@
       "sl": 61119.97376654845,
       "estado": "EN_CURSO",
       "max_pct": 0.2820246400475013,
-      "actual_pct": -0.006524572355060703
+      "actual_pct": 0.15610039359483444
     },
     {
       "fecha": "2026-12-21",
@@ -181,6 +181,81 @@
       "estado": "FALLIDA",
       "max_pct": 0.06796556411418472,
       "actual_pct": -0.33620722901473993
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "BCH/USDT:USDT",
+      "par": "BCH/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 180.62,
+      "tp": 178.29504410744494,
+      "sl": 181.78247794627754,
+      "estado": "EN_CURSO",
+      "max_pct": 0.13287565053704412,
+      "actual_pct": -0.01107297087807652
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "FLOKI/USDT:USDT",
+      "par": "FLOKI/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 1.557e-05,
+      "tp": 1.536466826281671e-05,
+      "sl": 1.567266586859164e-05,
+      "estado": "EN_CURSO",
+      "max_pct": 0.25690430314707524,
+      "actual_pct": 0.0
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "NCCO1OILWTI2USD/USDT:USDT",
+      "par": "NCCO1OILWTI2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 81.39,
+      "tp": 81.87842150320685,
+      "sl": 81.14578924839658,
+      "estado": "FALLIDA",
+      "max_pct": 0.036859565057133725,
+      "actual_pct": -0.3000500695459128
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "NCCO1OILWTI2USD/USDT:USDT",
+      "par": "NCCO1OILWTI2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 81.3,
+      "tp": 81.83383662339567,
+      "sl": 81.03308168830216,
+      "estado": "FALLIDA",
+      "max_pct": 0.14760147601476573,
+      "actual_pct": -0.32831280651640343
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "XDP/USDT:USDT",
+      "par": "XDP/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.0128,
+      "tp": 0.013715000000000001,
+      "sl": 0.01219,
+      "estado": "FALLIDA",
+      "max_pct": 0.5468749999999912,
+      "actual_pct": -4.765625000000009
     }
   ]
 }

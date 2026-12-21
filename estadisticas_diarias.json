@@ -60,7 +60,7 @@
       "sl": 0.37889803287520896,
       "estado": "EN_CURSO",
       "max_pct": 0.42575838211816014,
-      "actual_pct": 0.21287919105908007
+      "actual_pct": 0.0
     },
     {
       "fecha": "2026-12-21",
@@ -75,7 +75,7 @@
       "sl": 0.31224797389219255,
       "estado": "EN_CURSO",
       "max_pct": 0.4196255648805756,
-      "actual_pct": 0.09683666881859988
+      "actual_pct": -0.03227888960619399
     },
     {
       "fecha": "2026-12-21",
@@ -91,6 +91,96 @@
       "estado": "FALLIDA",
       "max_pct": 2.5756214435459874,
       "actual_pct": -4.79185384845761
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "GALA/USDT:USDT",
+      "par": "GALA/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.000907,
+      "tp": 0.0008891367627947355,
+      "sl": 0.0009159316186026323,
+      "estado": "FALLIDA",
+      "max_pct": 0.11025358324145802,
+      "actual_pct": -0.9847429550862432
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "JUP/USDT:USDT",
+      "par": "JUP/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.1932,
+      "tp": 0.1900887244422201,
+      "sl": 0.19475563777888996,
+      "estado": "EN_CURSO",
+      "max_pct": 0.7246376811594266,
+      "actual_pct": 0.0
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "HBAR/USDT:USDT",
+      "par": "HBAR/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.04678,
+      "tp": 0.04617297024730277,
+      "sl": 0.04708351487634862,
+      "estado": "EN_CURSO",
+      "max_pct": 0.49166310389055373,
+      "actual_pct": 0.04275331338178535
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "NCSINIKKEI2252USD/USDT:USDT",
+      "par": "NCSINIKKEI2252USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 61306.7,
+      "tp": 61680.152466903084,
+      "sl": 61119.97376654845,
+      "estado": "EN_CURSO",
+      "max_pct": 0.2820246400475013,
+      "actual_pct": -0.006524572355060703
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "FRAX/USDT:USDT",
+      "par": "FRAX/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.3402,
+      "tp": 0.37775469338692486,
+      "sl": 0.3214226533065376,
+      "estado": "FALLIDA",
+      "max_pct": 5.173427395649619,
+      "actual_pct": -5.5195022614528
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "NCCO1OILBRENT2USD/USDT:USDT",
+      "par": "NCCO1OILBRENT2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 88.28,
+      "tp": 88.87360748354843,
+      "sl": 87.98319625822579,
+      "estado": "FALLIDA",
+      "max_pct": 0.06796556411418472,
+      "actual_pct": -0.33620722901473993
     }
   ]
 }

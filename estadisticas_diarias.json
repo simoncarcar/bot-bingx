@@ -1,5 +1,21 @@
 {
   "fecha_activa": "2026-12-21",
   "ultimo_reporte": "2026-12-20",
-  "operaciones": []
+  "operaciones": [
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "CYS/USDT:USDT",
+      "par": "CYS/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.04571,
+      "tp": 0.04967002654522891,
+      "sl": 0.043729986727385546,
+      "estado": "FALLIDA",
+      "max_pct": 4.091008532049872,
+      "actual_pct": -4.331685129324994
+    }
+  ]
 }

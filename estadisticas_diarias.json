@@ -16,6 +16,21 @@
       "estado": "FALLIDA",
       "max_pct": 4.091008532049872,
       "actual_pct": -4.331685129324994
+    },
+    {
+      "fecha": "2026-12-21",
+      "exchange": "bingx",
+      "symbol": "TURBO/USDT:USDT",
+      "par": "TURBO/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.0004548,
+      "tp": 0.0004473021531129039,
+      "sl": 0.00045854892344354806,
+      "estado": "FALLIDA",
+      "max_pct": 0.13192612137203485,
+      "actual_pct": -0.824301548713294
     }
   ]
 }

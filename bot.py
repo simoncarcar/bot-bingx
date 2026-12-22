@@ -21,7 +21,7 @@ STATS_FILE = "estadisticas_diarias.json"
 TZ_ARG = timezone(timedelta(hours=-3))
 MIS_MONEDAS = ["BTC", "ETH", "NEO", "ADA", "DOT", "XRP", "SOL", "LINK", "EDEN", "OPENEDEN"]
 TOKENS_EXCLUIR = ("GRIFFAIN", "WOTAMALAILE", "FIGHTID", "FOGO")
-VOLUMEN_MIN_USDT = 5000000
+VOLUMEN_MIN_USDT = 300_000
 
 def enviar_telegram(mensaje):
     if not TELEGRAM_TOKEN or not TELEGRAM_CHAT_ID:

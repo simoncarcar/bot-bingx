@@ -14,8 +14,8 @@
       "tp": 0.9956597202421488,
       "sl": 1.0405701398789258,
       "estado": "EN_CURSO",
-      "max_pct": 0.4875195007800424,
-      "actual_pct": -0.46801872074882167
+      "max_pct": 0.6240249609984362,
+      "actual_pct": 0.331513260530428
     },
     {
       "fecha": "2026-12-22",
@@ -120,7 +120,7 @@
       "sl": 0.0012565143238523536,
       "estado": "EN_CURSO",
       "max_pct": 2.39938080495356,
-      "actual_pct": -1.7801857585139333
+      "actual_pct": -2.0123839009287914
     },
     {
       "fecha": "2026-12-22",
@@ -165,7 +165,7 @@
       "sl": 0.06263782611602162,
       "estado": "EN_CURSO",
       "max_pct": 0.25719337727053593,
-      "actual_pct": -0.048223758238217826
+      "actual_pct": 0.09644751647645795
     },
     {
       "fecha": "2026-12-22",
@@ -181,6 +181,66 @@
       "estado": "FALLIDA",
       "max_pct": 2.7298480556270883,
       "actual_pct": -2.3695219291045957
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "RIVER/USDT:USDT",
+      "par": "RIVER/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 1.0211,
+      "tp": 0.9893657435130059,
+      "sl": 1.036967128243497,
+      "estado": "EN_CURSO",
+      "max_pct": 0.18607384193514748,
+      "actual_pct": -0.1077269611203703
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "GTC/USDT:USDT",
+      "par": "GTC/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.09721,
+      "tp": 0.1016200446015592,
+      "sl": 0.09500497769922041,
+      "estado": "FALLIDA",
+      "max_pct": 1.5327641189177978,
+      "actual_pct": -2.2683080966768814
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "GRVT/USDT:USDT",
+      "par": "GRVT/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.1276,
+      "tp": 0.13062698581267876,
+      "sl": 0.12608650709366062,
+      "estado": "EN_CURSO",
+      "max_pct": 0.7836990595611293,
+      "actual_pct": 0.15673981191223021
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "BLEND/USDT:USDT",
+      "par": "BLEND/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.03803,
+      "tp": 0.04069170466202361,
+      "sl": 0.03669914766898819,
+      "estado": "FALLIDA",
+      "max_pct": 4.890875624506969,
+      "actual_pct": -3.499480228797814
     }
   ]
 }

@@ -15,7 +15,7 @@
       "sl": 1.0405701398789258,
       "estado": "EN_CURSO",
       "max_pct": 0.30226209048362934,
-      "actual_pct": -0.6240249609984362
+      "actual_pct": -0.2437597503900104
     },
     {
       "fecha": "2026-12-22",
@@ -106,6 +106,36 @@
       "estado": "FALLIDA",
       "max_pct": 2.028985507246365,
       "actual_pct": -1.6292821053100752
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "FOGO/USDT:USDT",
+      "par": "FOGO/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.001292,
+      "tp": 0.0013629713522952925,
+      "sl": 0.0012565143238523536,
+      "estado": "EN_CURSO",
+      "max_pct": 2.39938080495356,
+      "actual_pct": -0.309597523219805
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "PIEVERSE/USDT:USDT",
+      "par": "PIEVERSE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 3.9281,
+      "tp": 4.041041930411995,
+      "sl": 3.8716290347940028,
+      "estado": "FALLIDA",
+      "max_pct": 1.42562562052901,
+      "actual_pct": -1.4376152645298583
     }
   ]
 }

@@ -14,8 +14,8 @@
       "tp": 0.9956597202421488,
       "sl": 1.0405701398789258,
       "estado": "EN_CURSO",
-      "max_pct": 1.1992979719188743,
-      "actual_pct": 0.5947737909516374
+      "max_pct": 1.7258190327613152,
+      "actual_pct": 1.452808112324506
     },
     {
       "fecha": "2026-12-22",
@@ -164,8 +164,8 @@
       "tp": 0.061354347767956785,
       "sl": 0.06263782611602162,
       "estado": "EN_CURSO",
-      "max_pct": 0.5465359266998875,
-      "actual_pct": 0.4983121684616697
+      "max_pct": 1.3663398167497243,
+      "actual_pct": 0.9805497508439148
     },
     {
       "fecha": "2026-12-22",
@@ -194,8 +194,8 @@
       "tp": 0.9893657435130059,
       "sl": 1.036967128243497,
       "estado": "EN_CURSO",
-      "max_pct": 0.763882087944355,
-      "actual_pct": 0.1566937616295979
+      "max_pct": 1.292723533444313,
+      "actual_pct": 1.018509450592495
     },
     {
       "fecha": "2026-12-22",
@@ -346,6 +346,66 @@
       "estado": "FALLIDA",
       "max_pct": 3.840183572922994,
       "actual_pct": -15.989005544609702
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "SOL/USDT:USDT",
+      "par": "SOL/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 56.982,
+      "tp": 56.07891178901879,
+      "sl": 57.433544105490604,
+      "estado": "FALLIDA",
+      "max_pct": 0.18953353690638622,
+      "actual_pct": -0.7924328831746952
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "ZEC/USDT:USDT",
+      "par": "ZEC/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 600.63,
+      "tp": 584.1251000100013,
+      "sl": 608.8824499949993,
+      "estado": "FALLIDA",
+      "max_pct": 0.32132927093217956,
+      "actual_pct": -1.373965668547912
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "RIVER/USDT:USDT",
+      "par": "RIVER/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 1.0079,
+      "tp": 0.9768156131867023,
+      "sl": 1.0234421934066489,
+      "estado": "FALLIDA",
+      "max_pct": 0.0,
+      "actual_pct": -1.5420372464181826
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "okx",
+      "symbol": "ADA/USDT:USDT",
+      "par": "ADA/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.124,
+      "tp": 0.12196628295181004,
+      "sl": 0.12501685852409497,
+      "estado": "FALLIDA",
+      "max_pct": 0.4032258064516132,
+      "actual_pct": -0.8200471968507832
     }
   ]
 }

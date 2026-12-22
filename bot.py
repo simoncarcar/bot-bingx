@@ -1,5 +1,4 @@
 import os
-import sys
 import json
 import time
 import ccxt
@@ -21,6 +20,8 @@ HISTORIAL_FILE = "historial_alertas.json"
 STATS_FILE = "estadisticas_diarias.json"
 TZ_ARG = timezone(timedelta(hours=-3))
 MIS_MONEDAS = ["BTC", "ETH", "NEO", "ADA", "DOT", "XRP", "SOL", "LINK", "EDEN", "OPENEDEN"]
+TOKENS_EXCLUIR = ("GRIFFAIN", "WOTAMALAILE", "FIGHTID", "FOGO")
+VOLUMEN_MIN_USDT = 5000000
 
 def enviar_telegram(mensaje):
     if not TELEGRAM_TOKEN or not TELEGRAM_CHAT_ID:
@@ -140,6 +141,61 @@ def calcular_indicadores(df):
 
     return df
 
+def es_grafico_electrocardiograma(df):
+    ventana = df.iloc[-26:-2]
+    if len(ventana) < 20:
+        return False
+
+    rango = ventana["high"] - ventana["low"]
+    validas = rango > 0
+    if validas.sum() < 15:
+        return True
+
+    r = rango[validas]
+    o = ventana["open"][validas]
+    c = ventana["close"][validas]
+    h = ventana["high"][validas]
+    l = ventana["low"][validas]
+
+    cuerpo_ratio = (c - o).abs() / r
+    mecha_sup_ratio = (h - np.maximum(o, c)) / r
+    mecha_inf_ratio = (np.minimum(o, c) - l) / r
+
+    doble_absorcion = ((mecha_sup_ratio >= 0.25) & (mecha_inf_ratio >= 0.25)).sum()
+
+    if cuerpo_ratio.mean() < 0.35 or doble_absorcion >= 8:
+        return True
+
+    return False
+
+def posicionamiento_ok(exchange, symbol, lado):
+    try:
+        if exchange.has.get("fetchFundingRate"):
+            fr_data = exchange.fetch_funding_rate(symbol)
+            fr = fr_data.get("fundingRate")
+            if fr is not None:
+                fr_val = float(fr)
+                if lado == "LONG" and fr_val >= 0.0005:
+                    print(f"Descartada {symbol} ({lado}): funding muy cargado ({fr_val * 100:.4f}%)")
+                    return False
+                if lado == "SHORT" and fr_val <= -0.0005:
+                    print(f"Descartada {symbol} ({lado}): funding muy cargado ({fr_val * 100:.4f}%)")
+                    return False
+    except Exception as e:
+        print(f"Funding no disponible en {symbol}: {e}")
+
+    try:
+        if exchange.has.get("fetchOpenInterest"):
+            oi_data = exchange.fetch_open_interest(symbol)
+            oi_val = oi_data.get("openInterestValue")
+            if oi_val is not None and float(oi_val) < 500000:
+                print(f"Descartada {symbol} ({lado}): open interest bajo ({float(oi_val):.0f} USDT)")
+                return False
+    except Exception:
+        pass
+
+    return True
+
 def etiqueta_commodity(symbol):
     s = symbol.upper()
     if any(k in s for k in ("GOLD", "XAU", "PAXG", "XAUT")):
@@ -154,6 +210,12 @@ def es_commodity_permitido(symbol):
     s = symbol.upper()
     return any(k in s for k in ("GOLD", "SILVER", "OIL", "WTI", "BRENT", "XAU", "XAG", "PAXG", "XAUT"))
 
+def es_token_excluido(symbol):
+    base = symbol.split("/")[0].upper()
+    if base in MIS_MONEDAS:
+        return False
+    return any(tag in base for tag in TOKENS_EXCLUIR)
+
 def crear_exchange(nombre_real, es_futuros=True):
     headers_navegador = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
@@ -164,11 +226,11 @@ def crear_exchange(nombre_real, es_futuros=True):
             "headers": headers_navegador,
             "options": {"defaultType": "swap" if es_futuros else "spot"},
         })
-    elif nombre_real == "okx":
-        return ccxt.okx({
+    elif nombre_real == "bybit":
+        return ccxt.bybit({
             "enableRateLimit": True,
             "headers": headers_navegador,
-            "options": {"defaultType": "swap" if es_futuros else "spot"},
+            "options": {"defaultType": "linear" if es_futuros else "spot"},
         })
 
 def obtener_top_pares(exchange):
@@ -184,6 +246,8 @@ def obtener_top_pares(exchange):
             continue
         if not symbol.endswith("/USDT:USDT"):
             continue
+        if es_token_excluido(symbol):
+            continue
 
         vol = float(data.get("quoteVolume") or 0)
 
@@ -194,7 +258,7 @@ def obtener_top_pares(exchange):
         elif symbol.startswith("NCCO"):
             continue
 
-        if vol <= 0:
+        if vol < VOLUMEN_MIN_USDT:
             continue
 
         pares_vol.append((symbol, vol))
@@ -202,18 +266,18 @@ def obtener_top_pares(exchange):
         pct = data.get("percentage")
         if pct is None and data.get("open") and data.get("last") and float(data["open"]) > 0:
             pct = ((float(data["last"]) - float(data["open"])) / float(data["open"])) * 100
-        if pct is not None and float(pct) > 5.0:
+        if pct is not None and 5.0 < float(pct) <= 35.0:
             pares_gainers.append((symbol, float(pct)))
 
     pares_vol.sort(key=lambda item: item.__getitem__(1), reverse=True)
-    lista_final = [p.__getitem__(0) for p in pares_vol[:150]]
+    lista_final = [p.__getitem__(0) for p in pares_vol[:120]]
 
     for sym_c in commodities_encontrados:
         if sym_c not in lista_final:
             lista_final.append(sym_c)
 
     pares_gainers.sort(key=lambda item: item.__getitem__(1), reverse=True)
-    for sym_g, _ in pares_gainers[:25]:
+    for sym_g, _ in pares_gainers[:15]:
         if sym_g not in lista_final:
             lista_final.append(sym_g)
 
@@ -229,8 +293,10 @@ def registrar_operacion(stats, exch, symbol, par_limpio, tipo, lado, timeframe, 
         stats["fecha_activa"] = hoy_str
         stats["operaciones"] = []
 
+    riesgo_pct = (abs(float(entrada) - float(sl)) / float(entrada)) * 100 if float(entrada) > 0 else 1.0
     stats.setdefault("operaciones", []).append({
         "fecha": hoy_str,
+        "ts_entrada": int(time.time() * 1000) - 60000,
         "exchange": exch,
         "symbol": symbol,
         "par": par_limpio,
@@ -240,6 +306,7 @@ def registrar_operacion(stats, exch, symbol, par_limpio, tipo, lado, timeframe, 
         "entrada": float(entrada),
         "tp": float(tp),
         "sl": float(sl),
+        "riesgo_pct": riesgo_pct,
         "estado": "EN_CURSO",
         "max_pct": 0.0,
         "actual_pct": 0.0,
@@ -269,6 +336,8 @@ def evaluar_operaciones_del_dia(stats):
         entrada = op["entrada"]
         tp = op["tp"]
         sl = op["sl"]
+        ts_ent = op.get("ts_entrada", 0)
+        umbral_bien = max(1.0, op.get("riesgo_pct", 1.0))
         es_short = op.get("lado") == "SHORT"
 
         try:
@@ -280,9 +349,10 @@ def evaluar_operaciones_del_dia(stats):
             ex = exchanges_cache.get(exch_name)
             if ex:
                 velas = obtener_velas_seguro(ex, sym, timeframe="15m", limit=6)
-                if velas:
-                    high_ref = max(max(v.__getitem__(2) for v in velas), precio_actual)
-                    low_ref = min(min(v.__getitem__(3) for v in velas), precio_actual)
+                velas_validas = [v for v in (velas or []) if v[0] + 900000 >= ts_ent]
+                if velas_validas:
+                    high_ref = max(max(v[2] for v in velas_validas), precio_actual)
+                    low_ref = min(min(v[3] for v in velas_validas), precio_actual)
 
             if not es_short:
                 op["actual_pct"] = ((precio_actual - entrada) / entrada) * 100
@@ -294,7 +364,7 @@ def evaluar_operaciones_del_dia(stats):
                     op["estado"] = "ACIERTO"
                     op["actual_pct"] = ((tp - entrada) / entrada) * 100
                 elif low_ref <= sl:
-                    op["estado"] = "FALLIDA"
+                    op["estado"] = "ARRANCO_BIEN" if op.get("max_pct", 0.0) >= umbral_bien else "FALLIDA"
                     op["actual_pct"] = ((sl - entrada) / entrada) * 100
             else:
                 op["actual_pct"] = ((entrada - precio_actual) / entrada) * 100
@@ -306,7 +376,7 @@ def evaluar_operaciones_del_dia(stats):
                     op["estado"] = "ACIERTO"
                     op["actual_pct"] = ((entrada - tp) / entrada) * 100
                 elif high_ref >= sl:
-                    op["estado"] = "FALLIDA"
+                    op["estado"] = "ARRANCO_BIEN" if op.get("max_pct", 0.0) >= umbral_bien else "FALLIDA"
                     op["actual_pct"] = ((entrada - sl) / entrada) * 100
         except Exception as e:
             print(f"Error evaluando operación {op['par']}: {e}")
@@ -339,13 +409,17 @@ def verificar_y_enviar_reporte_diario(stats):
         )
     else:
         aciertos = [o for o in ops_dia if o["estado"] == "ACIERTO"]
+        arranco_bien = [
+            o for o in ops_dia
+            if o["estado"] == "ARRANCO_BIEN"
+            or (o["estado"] == "EN_CURSO" and o.get("max_pct", 0.0) >= max(1.0, o.get("riesgo_pct", 1.0)))
+        ]
         fallidas = [o for o in ops_dia if o["estado"] == "FALLIDA"]
-        en_curso = [o for o in ops_dia if o["estado"] == "EN_CURSO"]
-        en_curso_pos = [o for o in en_curso if o["actual_pct"] > 0]
+        en_curso_otras = [o for o in ops_dia if o["estado"] == "EN_CURSO" and o not in arranco_bien]
+        en_curso_pos = [o for o in en_curso_otras if o["actual_pct"] > 0]
 
-        cerradas = len(aciertos) + len(fallidas)
-        win_rate_cerradas = (len(aciertos) / cerradas * 100) if cerradas > 0 else 0.0
-        efectividad_global = ((len(aciertos) + len(en_curso_pos)) / total) * 100
+        salieron_bien = len(aciertos) + len(arranco_bien)
+        efectividad_direccional = ((salieron_bien + len(en_curso_pos)) / total) * 100
 
         ops_15m = [o for o in ops_dia if o["timeframe"] == "15M"]
         ops_1h = [o for o in ops_dia if o["timeframe"] == "1H"]
@@ -362,27 +436,30 @@ def verificar_y_enviar_reporte_diario(stats):
             f"📌 <b>Total de señales emitidas:</b> {total}\n"
             f"• Futuros 15M: {len(ops_15m)} | Futuros 1H: {len(ops_1h)}\n"
             f"• Long: {len(ops_long)} | Short: {len(ops_short)} | Vela Explosiva: {len(ops_pump)}\n\n"
-            f"🎯 <b>Resultados del día:</b>\n"
-            f"✅ Aciertos (TP alcanzado): <b>{len(aciertos)}</b>\n"
-            f"❌ Fallidas (SL tocado): <b>{len(fallidas)}</b>\n"
-            f"⏳ En curso: <b>{len(en_curso)}</b> ({len(en_curso_pos)} en positivo)\n\n"
-            f"📈 <b>Efectividad operaciones cerradas:</b> {win_rate_cerradas:.1f}%\n"
-            f"🔥 <b>Probabilidad favorable global:</b> {efectividad_global:.1f}%\n"
-            f"🏆 <b>Mejor rendimiento:</b> {mejor_op['par']} ({mejor_op['tipo']} {mejor_op['timeframe']}) +{mejor_pct:.2f}%"
+            f"🎯 <b>Comportamiento real de las señales:</b>\n"
+            f"✅ TP completo alcanzado: <b>{len(aciertos)}</b>\n"
+            f"🟢 Arrancó bien (+1R / ≥1% a favor): <b>{len(arranco_bien)}</b>\n"
+            f"❌ SL directo (sin avance): <b>{len(fallidas)}</b>\n"
+            f"⏳ En curso recientes: <b>{len(en_curso_otras)}</b> ({len(en_curso_pos)} en positivo)\n\n"
+            f"📈 <b>Efectividad direccional real:</b> {efectividad_direccional:.1f}%\n"
+            f"🏆 <b>Mejor avance:</b> {mejor_op['par']} ({mejor_op['tipo']} {mejor_op['timeframe']}) +{mejor_pct:.2f}%"
         )
 
     enviar_telegram(msg)
     stats["ultimo_reporte"] = fecha_reportar
     stats["fecha_activa"] = hoy_str if ahora_arg.hour == 0 else (ahora_arg + timedelta(hours=1)).strftime("%Y-%m-%d")
     stats["operaciones"] = []
-def escanear_futuros(nombre_real, timeframe, stats):
-    cooldown_map = {"15m": 60, "1h": 120}
-    cooldown_min = cooldown_map.get(timeframe, 60)
+    
+def escanear_futuros(nombre_real, timeframe, stats, excluir_pares=None):
+    cooldown_map = {"15m": 180, "1h": 240}
+    cooldown_min = cooldown_map.get(timeframe, 180)
 
     print(f"Escaneando {nombre_real.upper()} - FUTUROS ({timeframe})...")
     try:
         exchange = crear_exchange(nombre_real, True)
         top_pares = obtener_top_pares(exchange)
+        if excluir_pares:
+            top_pares = [s for s in top_pares if s not in excluir_pares]
     except Exception as e:
         print(f"Sin acceso a {nombre_real} (futuros {timeframe}): {e}")
         return []
@@ -399,18 +476,21 @@ def escanear_futuros(nombre_real, timeframe, stats):
             df = pd.DataFrame(ohlcv, columns=["timestamp", "open", "high", "low", "close", "volume"])
             df = calcular_indicadores(df)
 
+            par_limpio = symbol.replace(":USDT", "")
+            base_par = par_limpio.split("/")[0].upper()
+            es_favorita = base_par in MIS_MONEDAS
+            prefijo_comm = etiqueta_commodity(par_limpio)
+            if not prefijo_comm and not es_favorita and es_grafico_electrocardiograma(df):
+                continue
+
             v = df.iloc[-2]
             prev = df.iloc[-3]
             prev2 = df.iloc[-4]
 
             precio = v["close"]
-            par_limpio = symbol.replace(":USDT", "")
-            prefijo_comm = etiqueta_commodity(par_limpio)
+            adx_ok = v["adx"] > (15 if es_favorita else 18)
+            vol_ok = v["rvol"] >= (0.8 if es_favorita else 1.0)
 
-            adx_ok = v["adx"] > 18
-            vol_ok = v["rvol"] >= 1.0
-
-            # --- 1. ACTIVACION DEL INDICADOR VELA EXPLOSIVA (ALTO RIESGO) ---
             vela_actual = df.iloc[-1]
             cuerpo_pct = ((vela_actual["close"] - vela_actual["open"]) / vela_actual["open"]) * 100
             rango_vela = vela_actual["high"] - vela_actual["low"]
@@ -419,7 +499,7 @@ def escanear_futuros(nombre_real, timeframe, stats):
 
             if timeframe in ("15m", "1h") and cuerpo_pct >= umbral_pump and cierre_arriba and vela_actual["rvol"] >= 1.3:
                 clave = f"futuros_{timeframe}_{par_limpio}_PUMP"
-                if not ya_alertado(historial, clave, 90):
+                if not ya_alertado(historial, clave, 90) and posicionamiento_ok(exchange, symbol, "LONG"):
                     precio_vivo = vela_actual["close"]
                     sl_pump = vela_actual["open"]
                     tp_pump = precio_vivo + (precio_vivo - sl_pump) * 1.5
@@ -435,14 +515,17 @@ def escanear_futuros(nombre_real, timeframe, stats):
                     historial[clave] = datetime.now(timezone.utc).isoformat()
                     registrar_operacion(stats, nombre_real, symbol, par_limpio, "VELA EXPLOSIVA", "LONG", timeframe, precio_vivo, tp_pump, sl_pump)
 
-            # --- 2. ACTIVACION DEL INDICADOR FUTUROS LONG ---
-            emas_bull = precio > v["ema200"] and v["ema10"] > v["ema30"] > v["ema55"]
+            emas_bull = (
+                precio > v["ema200"] and v["ema10"] > v["ema30"]
+                if es_favorita
+                else precio > v["ema200"] and v["ema10"] > v["ema30"] > v["ema55"]
+            )
             sqz_bull = v["sqz_val"] > 0 and v["sqz_val"] > prev["sqz_val"] and (prev["sqz_on"] or prev["sqz_val"] <= 0 or prev2["sqz_val"] <= 0)
             rsi_bull = 45 <= v["rsi"] <= 72
 
             if emas_bull and sqz_bull and adx_ok and vol_ok and rsi_bull:
                 clave = f"futuros_{timeframe}_{par_limpio}_LONG"
-                if not ya_alertado(historial, clave, cooldown_min):
+                if not ya_alertado(historial, clave, cooldown_min) and posicionamiento_ok(exchange, symbol, "LONG"):
                     sl = precio - (v["atr"] * 1.5)
                     tp = precio + (v["atr"] * 3.0)
                     msg = (
@@ -456,14 +539,17 @@ def escanear_futuros(nombre_real, timeframe, stats):
                     historial[clave] = datetime.now(timezone.utc).isoformat()
                     registrar_operacion(stats, nombre_real, symbol, par_limpio, "LONG", "LONG", timeframe, precio, tp, sl)
 
-            # --- 3. ACTIVACION DEL INDICADOR FUTUROS SHORT ---
-            emas_bear = precio < v["ema200"] and v["ema10"] < v["ema30"] < v["ema55"]
+            emas_bear = (
+                precio < v["ema200"] and v["ema10"] < v["ema30"]
+                if es_favorita
+                else precio < v["ema200"] and v["ema10"] < v["ema30"] < v["ema55"]
+            )
             sqz_bear = v["sqz_val"] < 0 and v["sqz_val"] < prev["sqz_val"] and (prev["sqz_on"] or prev["sqz_val"] >= 0 or prev2["sqz_val"] >= 0)
             rsi_bear = 28 <= v["rsi"] <= 55
 
             if emas_bear and sqz_bear and adx_ok and vol_ok and rsi_bear:
                 clave = f"futuros_{timeframe}_{par_limpio}_SHORT"
-                if not ya_alertado(historial, clave, cooldown_min):
+                if not ya_alertado(historial, clave, cooldown_min) and posicionamiento_ok(exchange, symbol, "SHORT"):
                     sl = precio + (v["atr"] * 1.5)
                     tp = precio - (v["atr"] * 3.0)
                     msg = (
@@ -489,10 +575,19 @@ if __name__ == "__main__":
     stats = cargar_json(STATS_FILE, {"fecha_activa": datetime.now(TZ_ARG).strftime("%Y-%m-%d"), "ultimo_reporte": "", "operaciones": []})
     evaluar_operaciones_del_dia(stats)
 
-    for exch in ("bingx", "okx"):
+    pares_bingx = set()
+    try:
+        ex_bingx_ref = crear_exchange("bingx", True)
+        tickers_bingx = ex_bingx_ref.fetch_tickers()
+        pares_bingx = {s for s in tickers_bingx.keys() if s.endswith("/USDT:USDT")}
+    except Exception as e:
+        print(f"No se pudo obtener catálogo de referencia de bingx: {e}")
+
+    for exch in ("bingx", "bybit"):
+        excluir = pares_bingx if exch == "bybit" else None
         alertas_exch = []
-        alertas_exch.extend(escanear_futuros(exch, "15m", stats))
-        alertas_exch.extend(escanear_futuros(exch, "1h", stats))
+        alertas_exch.extend(escanear_futuros(exch, "15m", stats, excluir_pares=excluir))
+        alertas_exch.extend(escanear_futuros(exch, "1h", stats, excluir_pares=excluir))
 
         if alertas_exch:
             for bloque in alertas_exch:

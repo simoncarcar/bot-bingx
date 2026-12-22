@@ -195,7 +195,7 @@
       "sl": 1.036967128243497,
       "estado": "EN_CURSO",
       "max_pct": 2.693174028008996,
-      "actual_pct": 1.7236313779257506
+      "actual_pct": -0.17628048183331935
     },
     {
       "fecha": "2026-12-22",
@@ -540,7 +540,7 @@
       "sl": 0.19909933578907343,
       "estado": "EN_CURSO",
       "max_pct": 1.6101862861672627,
-      "actual_pct": 1.461553705905672
+      "actual_pct": 0.9859294490685788
     },
     {
       "fecha": "2026-12-22",
@@ -765,7 +765,7 @@
       "sl": 0.0004047100885345784,
       "estado": "EN_CURSO",
       "max_pct": 4.1570438799076115,
-      "actual_pct": -0.051321529381576816
+      "actual_pct": -0.2309468822170957
     },
     {
       "fecha": "2026-12-22",
@@ -1095,7 +1095,7 @@
       "sl": 0.13814236946179767,
       "estado": "EN_CURSO",
       "max_pct": 0.659340659340668,
-      "actual_pct": 0.07326007326008552
+      "actual_pct": 0.0
     },
     {
       "fecha": "2026-12-22",
@@ -1140,7 +1140,7 @@
       "sl": 0.004102749030864423,
       "estado": "EN_CURSO",
       "max_pct": 0.24721878862792565,
-      "actual_pct": -0.22249690976515027
+      "actual_pct": -0.37082818294190995
     },
     {
       "fecha": "2026-12-22",
@@ -1155,7 +1155,7 @@
       "sl": 0.04754565710442735,
       "estado": "EN_CURSO",
       "max_pct": 0.3413697461062522,
-      "actual_pct": -0.448047791764444
+      "actual_pct": -0.5547258374226506
     },
     {
       "fecha": "2026-12-22",
@@ -1170,7 +1170,7 @@
       "sl": 0.02820432282735278,
       "estado": "EN_CURSO",
       "max_pct": 0.2524341868013005,
-      "actual_pct": -0.3606202668589953
+      "actual_pct": -0.1442481067435931
     },
     {
       "fecha": "2026-12-22",
@@ -1185,7 +1185,7 @@
       "sl": 0.0026254907066314086,
       "estado": "EN_CURSO",
       "max_pct": 0.34789331271742924,
-      "actual_pct": -0.19327406262080518
+      "actual_pct": -0.1546192500966408
     },
     {
       "fecha": "2026-12-22",
@@ -1200,7 +1200,7 @@
       "sl": 2.1598973193129307,
       "estado": "EN_CURSO",
       "max_pct": 0.4231311706629007,
-      "actual_pct": -0.3291020216267098
+      "actual_pct": -0.470145745181017
     },
     {
       "fecha": "2026-12-22",
@@ -1216,6 +1216,66 @@
       "estado": "FALLIDA",
       "max_pct": 1.1511895625479727,
       "actual_pct": -4.0432005324297675
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "STRK/USDT:USDT",
+      "par": "STRK/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.04802,
+      "tp": 0.04612108203846089,
+      "sl": 0.048969458980769556,
+      "estado": "FALLIDA",
+      "max_pct": 2.39483548521449,
+      "actual_pct": -1.9772157033934947
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "SPORTFUN/USDT:USDT",
+      "par": "SPORTFUN/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.00858,
+      "tp": 0.008786355070879933,
+      "sl": 0.008476822464560035,
+      "estado": "FALLIDA",
+      "max_pct": 0.6993006993006909,
+      "actual_pct": -1.202535378088183
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "INIT/USDT:USDT",
+      "par": "INIT/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.17456,
+      "tp": 0.25193,
+      "sl": 0.12298,
+      "estado": "FALLIDA",
+      "max_pct": 5.402153987167733,
+      "actual_pct": -29.548579285059574
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "BANK/USDT:USDT",
+      "par": "BANK/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.01298,
+      "tp": 0.013895,
+      "sl": 0.01237,
+      "estado": "FALLIDA",
+      "max_pct": 2.465331278890594,
+      "actual_pct": -4.699537750385203
     }
   ]
 }

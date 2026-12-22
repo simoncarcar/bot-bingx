@@ -14,8 +14,8 @@
       "tp": 0.9956597202421488,
       "sl": 1.0405701398789258,
       "estado": "EN_CURSO",
-      "max_pct": 2.7106084243369777,
-      "actual_pct": 2.3888455538221494
+      "max_pct": 2.7983619344773847,
+      "actual_pct": 2.7106084243369777
     },
     {
       "fecha": "2026-12-22",
@@ -194,8 +194,8 @@
       "tp": 0.9893657435130059,
       "sl": 1.036967128243497,
       "estado": "EN_CURSO",
-      "max_pct": 2.2818529037312585,
-      "actual_pct": 1.9586720203701693
+      "max_pct": 2.369993144647918,
+      "actual_pct": 2.2818529037312585
     },
     {
       "fecha": "2026-12-22",
@@ -539,8 +539,8 @@
       "tp": 0.20732132842185308,
       "sl": 0.19909933578907343,
       "estado": "EN_CURSO",
-      "max_pct": 0.6589377724930628,
-      "actual_pct": 0.5747126436781719
+      "max_pct": 0.8472057074910906,
+      "actual_pct": 0.738208481965923
     },
     {
       "fecha": "2026-12-22",
@@ -645,7 +645,7 @@
       "sl": 49856.2000606379,
       "estado": "EN_CURSO",
       "max_pct": 0.05269316150955471,
-      "actual_pct": 0.020035422627204896
+      "actual_pct": -0.01883329726957552
     },
     {
       "fecha": "2026-12-22",
@@ -764,8 +764,8 @@
       "tp": 0.0003596798229308432,
       "sl": 0.0004047100885345784,
       "estado": "EN_CURSO",
-      "max_pct": 1.2830382345393787,
-      "actual_pct": 1.2573774698486042
+      "max_pct": 4.1570438799076115,
+      "actual_pct": 1.4626635873748977
     },
     {
       "fecha": "2026-12-22",
@@ -991,6 +991,96 @@
       "estado": "FALLIDA",
       "max_pct": 1.2974296205630251,
       "actual_pct": -1.6998203895997683
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "GALA/USDT:USDT",
+      "par": "GALA/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.000844,
+      "tp": 0.0008241356536333687,
+      "sl": 0.0008539321731833157,
+      "estado": "EN_CURSO",
+      "max_pct": 0.4739336492890982,
+      "actual_pct": 0.35545023696683326
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "TRX/USDT:USDT",
+      "par": "TRX/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.27726,
+      "tp": 0.2759099906735547,
+      "sl": 0.27793500466322263,
+      "estado": "FALLIDA",
+      "max_pct": 0.13705547139868407,
+      "actual_pct": -0.24345547977444368
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "ETHFI/USDT:USDT",
+      "par": "ETHFI/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.3482,
+      "tp": 0.34205856563272824,
+      "sl": 0.3512707171836359,
+      "estado": "FALLIDA",
+      "max_pct": 0.2010338885697972,
+      "actual_pct": -0.8818831658919829
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "WLFI/USDT:USDT",
+      "par": "WLFI/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.005942,
+      "tp": 0.005773271639652856,
+      "sl": 0.0060263641801735724,
+      "estado": "FALLIDA",
+      "max_pct": 1.666105688320433,
+      "actual_pct": -1.4197943482593773
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "AKE/USDT:USDT",
+      "par": "AKE/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.0003835,
+      "tp": 0.00036958592882611695,
+      "sl": 0.0003904570355869415,
+      "estado": "FALLIDA",
+      "max_pct": 2.607561929595821,
+      "actual_pct": -1.8140901139352084
+    },
+    {
+      "fecha": "2026-12-22",
+      "exchange": "bingx",
+      "symbol": "NEO/USDT:USDT",
+      "par": "NEO/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 1.309,
+      "tp": 1.2872358840667661,
+      "sl": 1.3198820579666168,
+      "estado": "FALLIDA",
+      "max_pct": 0.3055767761650118,
+      "actual_pct": -0.8313260478698928
     }
   ]
 }

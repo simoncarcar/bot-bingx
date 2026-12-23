@@ -169,8 +169,8 @@
       "sl": 0.028870807275615484,
       "riesgo_pct": 0.821685758792569,
       "estado": "EN_CURSO",
-      "max_pct": 0.9962212298179272,
-      "actual_pct": 0.2748196496049475
+      "max_pct": 1.064926142219173,
+      "actual_pct": 0.8931638612160764
     },
     {
       "fecha": "2026-12-23",
@@ -306,7 +306,7 @@
       "riesgo_pct": 1.3828007492155636,
       "estado": "EN_CURSO",
       "max_pct": 1.9370052214923332,
-      "actual_pct": 1.4148559878726639
+      "actual_pct": 0.30318342597271286
     },
     {
       "fecha": "2026-12-23",
@@ -323,7 +323,7 @@
       "riesgo_pct": 3.108093105857411,
       "estado": "EN_CURSO",
       "max_pct": 1.1106293566354215,
-      "actual_pct": 0.31684621285394676
+      "actual_pct": 0.7237434546242829
     },
     {
       "fecha": "2026-12-23",
@@ -340,7 +340,7 @@
       "riesgo_pct": 2.187153540080516,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": -0.7060010085728616
+      "actual_pct": -0.9077155824508301
     },
     {
       "fecha": "2026-12-23",
@@ -408,7 +408,7 @@
       "riesgo_pct": 8.801295896328298,
       "estado": "EN_CURSO",
       "max_pct": 10.25917926565874,
-      "actual_pct": 1.2958963282937286
+      "actual_pct": -3.1857451403887778
     },
     {
       "fecha": "2026-12-23",
@@ -459,7 +459,7 @@
       "riesgo_pct": 1.5513757719986863,
       "estado": "EN_CURSO",
       "max_pct": 0.3348017621145397,
-      "actual_pct": -0.4933920704845897
+      "actual_pct": -0.5462555066079398
     },
     {
       "fecha": "2026-12-23",
@@ -476,7 +476,7 @@
       "riesgo_pct": 3.0404803774224765,
       "estado": "EN_CURSO",
       "max_pct": 1.0705182667799467,
-      "actual_pct": 0.5437553101104518
+      "actual_pct": -0.5777400169923534
     },
     {
       "fecha": "2026-12-23",
@@ -510,7 +510,7 @@
       "riesgo_pct": 16.049863192149207,
       "estado": "EN_CURSO",
       "max_pct": 3.357617991764338,
-      "actual_pct": 0.6863055643543513
+      "actual_pct": -5.543237250554323
     },
     {
       "fecha": "2026-12-23",
@@ -543,8 +543,8 @@
       "sl": 0.4011546909190612,
       "riesgo_pct": 2.2571223347084413,
       "estado": "EN_CURSO",
-      "max_pct": 0.6117767015039404,
-      "actual_pct": 0.3568697425439605
+      "max_pct": 2.3706347183278043,
+      "actual_pct": 1.8098394086158542
     },
     {
       "fecha": "2026-12-23",
@@ -560,8 +560,8 @@
       "sl": 0.2380939822227169,
       "riesgo_pct": 3.0561961633888854,
       "estado": "EN_CURSO",
-      "max_pct": 1.6693811074918536,
-      "actual_pct": 1.547231270358305
+      "max_pct": 2.3208469055374636,
+      "actual_pct": 1.8322475570032475
     },
     {
       "fecha": "2026-12-23",
@@ -578,7 +578,58 @@
       "riesgo_pct": 1.9212246574819614,
       "estado": "EN_CURSO",
       "max_pct": 0.09990009990008891,
-      "actual_pct": -0.19980019980020003
+      "actual_pct": -0.5994005994006
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798029934899,
+      "exchange": "bingx",
+      "symbol": "WLD/USDT:USDT",
+      "par": "WLD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.2511,
+      "tp": 0.2576660279417338,
+      "sl": 0.24781698602913307,
+      "riesgo_pct": 1.307452796044172,
+      "estado": "EN_CURSO",
+      "max_pct": 0.07964954201514675,
+      "actual_pct": -0.39824771007566745
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798029954328,
+      "exchange": "bingx",
+      "symbol": "TIA/USDT:USDT",
+      "par": "TIA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.2373,
+      "tp": 0.24180052537372262,
+      "sl": 0.23504973731313872,
+      "riesgo_pct": 0.9482775755841941,
+      "estado": "EN_CURSO",
+      "max_pct": 0.04214075010534723,
+      "actual_pct": -0.21070375052675955
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798030026785,
+      "exchange": "bingx",
+      "symbol": "RIVER/USDT:USDT",
+      "par": "RIVER/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 1.2212,
+      "tp": 1.2944,
+      "sl": 1.1724,
+      "riesgo_pct": 3.9960694398951815,
+      "estado": "EN_CURSO",
+      "max_pct": 0.7206026858827317,
+      "actual_pct": 0.6550933508024899
     }
   ]
 }

@@ -170,7 +170,7 @@
       "riesgo_pct": 0.821685758792569,
       "estado": "EN_CURSO",
       "max_pct": 1.064926142219173,
-      "actual_pct": 0.6526966678117457
+      "actual_pct": 0.515286843009278
     },
     {
       "fecha": "2026-12-23",
@@ -306,7 +306,7 @@
       "riesgo_pct": 1.3828007492155636,
       "estado": "EN_CURSO",
       "max_pct": 1.9370052214923332,
-      "actual_pct": 1.1453596092302512
+      "actual_pct": 1.5832912245241644
     },
     {
       "fecha": "2026-12-23",
@@ -323,7 +323,7 @@
       "riesgo_pct": 3.108093105857411,
       "estado": "EN_CURSO",
       "max_pct": 1.3107427542273977,
-      "actual_pct": 1.2340326184838106
+      "actual_pct": 0.1967781742987728
     },
     {
       "fecha": "2026-12-23",
@@ -339,8 +339,8 @@
       "sl": 0.20263712546997967,
       "riesgo_pct": 2.187153540080516,
       "estado": "EN_CURSO",
-      "max_pct": 0.0,
-      "actual_pct": -0.5547150781643923
+      "max_pct": 0.20171457387796848,
+      "actual_pct": -0.4538577912254081
     },
     {
       "fecha": "2026-12-23",
@@ -408,7 +408,7 @@
       "riesgo_pct": 8.801295896328298,
       "estado": "EN_CURSO",
       "max_pct": 10.25917926565874,
-      "actual_pct": -1.1339092872570145
+      "actual_pct": -0.7019438444924382
     },
     {
       "fecha": "2026-12-23",
@@ -458,8 +458,8 @@
       "sl": 5.763040575060925,
       "riesgo_pct": 1.5513757719986863,
       "estado": "EN_CURSO",
-      "max_pct": 0.3348017621145397,
-      "actual_pct": -0.17621145374448965
+      "max_pct": 0.740088105726869,
+      "actual_pct": 0.6167400881057294
     },
     {
       "fecha": "2026-12-23",
@@ -476,7 +476,7 @@
       "riesgo_pct": 3.0404803774224765,
       "estado": "EN_CURSO",
       "max_pct": 1.0705182667799467,
-      "actual_pct": 0.2718776550552259
+      "actual_pct": 0.7136788445199606
     },
     {
       "fecha": "2026-12-23",
@@ -510,7 +510,7 @@
       "riesgo_pct": 16.049863192149207,
       "estado": "EN_CURSO",
       "max_pct": 3.357617991764338,
-      "actual_pct": -2.417907295956068
+      "actual_pct": -0.6651884700665159
     },
     {
       "fecha": "2026-12-23",
@@ -561,7 +561,7 @@
       "riesgo_pct": 3.0561961633888854,
       "estado": "EN_CURSO",
       "max_pct": 2.3208469055374636,
-      "actual_pct": 1.2622149837133516
+      "actual_pct": -0.203583061889251
     },
     {
       "fecha": "2026-12-23",
@@ -577,8 +577,8 @@
       "sl": 1.0202314588213943,
       "riesgo_pct": 1.9212246574819614,
       "estado": "EN_CURSO",
-      "max_pct": 0.09990009990008891,
-      "actual_pct": 0.0
+      "max_pct": 0.9990009990009889,
+      "actual_pct": 0.6993006993006889
     },
     {
       "fecha": "2026-12-23",
@@ -646,7 +646,58 @@
       "riesgo_pct": 1.0709432057860897,
       "estado": "EN_CURSO",
       "max_pct": 0.33029462280354543,
-      "actual_pct": 0.25432685955873213
+      "actual_pct": -0.7728894173602795
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798032663636,
+      "exchange": "bingx",
+      "symbol": "HOME/USDT:USDT",
+      "par": "HOME/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.007547,
+      "tp": 0.008287669870132693,
+      "sl": 0.0071766650649336535,
+      "riesgo_pct": 4.907048298215799,
+      "estado": "EN_CURSO",
+      "max_pct": 0.6095137140585668,
+      "actual_pct": -1.2985292169073803
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798032673418,
+      "exchange": "bingx",
+      "symbol": "ENA/USDT:USDT",
+      "par": "ENA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.12105,
+      "tp": 0.12376802488871559,
+      "sl": 0.11969098755564221,
+      "riesgo_pct": 1.1226868602707916,
+      "estado": "EN_CURSO",
+      "max_pct": 0.11565468814539548,
+      "actual_pct": -0.9582817017761324
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798032679410,
+      "exchange": "bingx",
+      "symbol": "LTC/USDT:USDT",
+      "par": "LTC/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 41.7,
+      "tp": 41.1587692849209,
+      "sl": 41.97061535753955,
+      "riesgo_pct": 0.6489576919413611,
+      "estado": "EN_CURSO",
+      "max_pct": 0.4796163069544433,
+      "actual_pct": 0.2637889688249387
     }
   ]
 }

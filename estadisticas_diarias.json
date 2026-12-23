@@ -323,7 +323,7 @@
       "riesgo_pct": 3.108093105857411,
       "estado": "EN_CURSO",
       "max_pct": 1.3107427542273977,
-      "actual_pct": -0.11006236867558701
+      "actual_pct": -0.20011339759197638
     },
     {
       "fecha": "2026-12-23",
@@ -340,7 +340,7 @@
       "riesgo_pct": 2.187153540080516,
       "estado": "EN_CURSO",
       "max_pct": 0.7564296520423607,
-      "actual_pct": -0.15128593040846935
+      "actual_pct": -0.9581442259203151
     },
     {
       "fecha": "2026-12-23",
@@ -408,7 +408,7 @@
       "riesgo_pct": 8.801295896328298,
       "estado": "EN_CURSO",
       "max_pct": 10.25917926565874,
-      "actual_pct": -0.3779697624190098
+      "actual_pct": -1.187904967602596
     },
     {
       "fecha": "2026-12-23",
@@ -459,7 +459,7 @@
       "riesgo_pct": 1.5513757719986863,
       "estado": "EN_CURSO",
       "max_pct": 1.832599118942733,
-      "actual_pct": 1.0044052863436035
+      "actual_pct": 0.8634361233480086
     },
     {
       "fecha": "2026-12-23",
@@ -475,8 +475,8 @@
       "sl": 0.06063932270211313,
       "riesgo_pct": 3.0404803774224765,
       "estado": "EN_CURSO",
-      "max_pct": 3.3474936278674585,
-      "actual_pct": 2.3959218351741742
+      "max_pct": 3.5514018691588816,
+      "actual_pct": 3.4154630416312624
     },
     {
       "fecha": "2026-12-23",
@@ -510,7 +510,7 @@
       "riesgo_pct": 16.049863192149207,
       "estado": "EN_CURSO",
       "max_pct": 8.562981733713446,
-      "actual_pct": 7.042550944989978
+      "actual_pct": 7.665505226480835
     },
     {
       "fecha": "2026-12-23",
@@ -561,7 +561,7 @@
       "riesgo_pct": 3.0561961633888854,
       "estado": "EN_CURSO",
       "max_pct": 2.3208469055374636,
-      "actual_pct": -0.5293159609120617
+      "actual_pct": -0.3257328990228106
     },
     {
       "fecha": "2026-12-23",
@@ -578,7 +578,7 @@
       "riesgo_pct": 1.9212246574819614,
       "estado": "EN_CURSO",
       "max_pct": 1.1988011988011888,
-      "actual_pct": 0.39960039960038896
+      "actual_pct": 0.0
     },
     {
       "fecha": "2026-12-23",
@@ -697,7 +697,7 @@
       "riesgo_pct": 0.6489576919413611,
       "estado": "EN_CURSO",
       "max_pct": 1.2949640287769932,
-      "actual_pct": 0.3597122302158409
+      "actual_pct": 0.6474820143884966
     },
     {
       "fecha": "2026-12-23",
@@ -714,7 +714,7 @@
       "riesgo_pct": 0.8714302819288225,
       "estado": "EN_CURSO",
       "max_pct": 0.8734687666438378,
-      "actual_pct": 0.11108574906795632
+      "actual_pct": -0.21608460777599617
     },
     {
       "fecha": "2026-12-23",
@@ -730,8 +730,8 @@
       "sl": 0.00387359501583696,
       "riesgo_pct": 0.8276072631828841,
       "estado": "EN_CURSO",
-      "max_pct": 0.19261804362538015,
-      "actual_pct": 0.0078088396064332636
+      "max_pct": 0.3071476911864164,
+      "actual_pct": -0.09891196834816972
     },
     {
       "fecha": "2026-12-23",
@@ -747,8 +747,93 @@
       "sl": 0.007698,
       "riesgo_pct": 11.557904411764705,
       "estado": "EN_CURSO",
-      "max_pct": 1.0225183823529473,
-      "actual_pct": 0.43658088235293935
+      "max_pct": 1.436121323529413,
+      "actual_pct": -9.19117647058824
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798038067449,
+      "exchange": "bingx",
+      "symbol": "NCSINASDAQ1002USD/USDT:USDT",
+      "par": "NCSINASDAQ1002USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 27657.87,
+      "tp": 27843.27333616038,
+      "sl": 27565.16833191981,
+      "riesgo_pct": 0.3351728389792484,
+      "estado": "EN_CURSO",
+      "max_pct": 0.1669687506666287,
+      "actual_pct": 0.01525786331341193
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798038069945,
+      "exchange": "bingx",
+      "symbol": "NEAR/USDT:USDT",
+      "par": "NEAR/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 2.134,
+      "tp": 2.0839571838283875,
+      "sl": 2.159021408085806,
+      "riesgo_pct": 1.1725120939927938,
+      "estado": "EN_CURSO",
+      "max_pct": 0.1874414245548268,
+      "actual_pct": -0.2811621368322506
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798038071361,
+      "exchange": "bingx",
+      "symbol": "NCSISP5002USD/USDT:USDT",
+      "par": "NCSISP5002USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 7340.3,
+      "tp": 7368.68873957103,
+      "sl": 7326.105630214485,
+      "riesgo_pct": 0.19337588089744204,
+      "estado": "EN_CURSO",
+      "max_pct": 0.05449368554418756,
+      "actual_pct": -0.04359494843534758
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798038166961,
+      "exchange": "bingx",
+      "symbol": "HOME/USDT:USDT",
+      "par": "HOME/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 0.008021,
+      "tp": 0.009749754289515671,
+      "sl": 0.007156622855242165,
+      "riesgo_pct": 10.776426190722296,
+      "estado": "EN_CURSO",
+      "max_pct": 0.28674728836803953,
+      "actual_pct": -1.458670988654791
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798038186327,
+      "exchange": "bingx",
+      "symbol": "STX/USDT:USDT",
+      "par": "STX/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1H",
+      "entrada": 0.1792,
+      "tp": 0.1704243292868507,
+      "sl": 0.18358783535657466,
+      "riesgo_pct": 2.448568837374255,
+      "estado": "EN_CURSO",
+      "max_pct": 0.11160714285714605,
+      "actual_pct": -0.2232142857142921
     }
   ]
 }

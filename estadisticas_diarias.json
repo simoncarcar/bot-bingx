@@ -51,7 +51,7 @@
       "riesgo_pct": 1.5403983220652573,
       "estado": "EN_CURSO",
       "max_pct": 0.5633802816901409,
-      "actual_pct": -0.6130903065451571
+      "actual_pct": 0.03314001657000694
     },
     {
       "fecha": "2026-12-23",
@@ -118,8 +118,8 @@
       "sl": 0.14564446849810622,
       "riesgo_pct": 1.458411029698082,
       "estado": "EN_CURSO",
-      "max_pct": 0.5412719891745758,
-      "actual_pct": 0.47361299052774436
+      "max_pct": 0.7442489851150323,
+      "actual_pct": 0.3382949932341005
     },
     {
       "fecha": "2026-12-23",
@@ -134,9 +134,26 @@
       "tp": 5497.822787105014,
       "sl": 5544.198606447492,
       "riesgo_pct": 0.2796045111090856,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 0.04937833936845581,
-      "actual_pct": -0.14759239899144933
+      "actual_pct": -0.2796045111090856
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798005792395,
+      "exchange": "bingx",
+      "symbol": "TURBO/USDT:USDT",
+      "par": "TURBO/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1H",
+      "entrada": 0.0004386,
+      "tp": 0.00042051086656574947,
+      "sl": 0.00044764456671712524,
+      "riesgo_pct": 2.062144714346844,
+      "estado": "EN_CURSO",
+      "max_pct": 0.0,
+      "actual_pct": -0.13679890560875846
     }
   ]
 }

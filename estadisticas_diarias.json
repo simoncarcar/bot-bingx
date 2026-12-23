@@ -34,7 +34,7 @@
       "riesgo_pct": 1.3877811335640469,
       "estado": "EN_CURSO",
       "max_pct": 2.279340446168759,
-      "actual_pct": 0.8971871968962127
+      "actual_pct": 1.2366634335596494
     },
     {
       "fecha": "2026-12-23",
@@ -51,7 +51,7 @@
       "riesgo_pct": 1.5403983220652573,
       "estado": "EN_CURSO",
       "max_pct": 0.5633802816901409,
-      "actual_pct": -0.34797017398509006
+      "actual_pct": -0.6959403479701686
     },
     {
       "fecha": "2026-12-23",
@@ -85,7 +85,7 @@
       "riesgo_pct": 0.2969980646056863,
       "estado": "EN_CURSO",
       "max_pct": 0.0689526361732617,
-      "actual_pct": -0.10577443465034193
+      "actual_pct": -0.2849197761137979
     },
     {
       "fecha": "2026-12-23",
@@ -102,7 +102,7 @@
       "riesgo_pct": 0.2838876176105898,
       "estado": "EN_CURSO",
       "max_pct": 0.09315712716267921,
-      "actual_pct": -0.12827843487461674
+      "actual_pct": -0.24477838240680094
     },
     {
       "fecha": "2026-12-23",
@@ -118,8 +118,25 @@
       "sl": 0.14564446849810622,
       "riesgo_pct": 1.458411029698082,
       "estado": "EN_CURSO",
-      "max_pct": 0.2706359945872879,
-      "actual_pct": 0.0
+      "max_pct": 0.47361299052774436,
+      "actual_pct": 0.2029769959404753
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1798003923024,
+      "exchange": "bingx",
+      "symbol": "NCCOXAUAUD2USD/USDT:USDT",
+      "par": "NCCOXAUAUD2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 5528.74,
+      "tp": 5497.822787105014,
+      "sl": 5544.198606447492,
+      "riesgo_pct": 0.2796045111090856,
+      "estado": "EN_CURSO",
+      "max_pct": 0.04937833936845581,
+      "actual_pct": -0.13800612797852874
     }
   ]
 }

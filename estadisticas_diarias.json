@@ -1,5 +1,57 @@
 {
   "fecha_activa": "2026-12-23",
   "ultimo_reporte": "2026-12-22",
-  "operaciones": []
+  "operaciones": [
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1797996653473,
+      "exchange": "bingx",
+      "symbol": "SKYAI/USDT:USDT",
+      "par": "SKYAI/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15M",
+      "entrada": 0.12824,
+      "tp": 0.14304082146714184,
+      "sl": 0.12083958926642907,
+      "riesgo_pct": 5.770750727987307,
+      "estado": "EN_CURSO",
+      "max_pct": 0.06238303181534369,
+      "actual_pct": -0.8811603243917594
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1797996693950,
+      "exchange": "bingx",
+      "symbol": "ICNT/USDT:USDT",
+      "par": "ICNT/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.4124,
+      "tp": 0.40095358121036373,
+      "sl": 0.4181232093948181,
+      "riesgo_pct": 1.3877811335640469,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3152279340446091,
+      "actual_pct": 0.21823472356935306
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1797996701271,
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT:USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15M",
+      "entrada": 0.06035,
+      "tp": 0.058490739225267235,
+      "sl": 0.061279630387366384,
+      "riesgo_pct": 1.5403983220652573,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3645401822700878,
+      "actual_pct": 0.265120132560067
+    }
+  ]
 }

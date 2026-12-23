@@ -16,8 +16,8 @@
       "sl": 0.12083958926642907,
       "riesgo_pct": 5.770750727987307,
       "estado": "EN_CURSO",
-      "max_pct": 0.06238303181534369,
-      "actual_pct": -0.8811603243917594
+      "max_pct": 1.372426699937626,
+      "actual_pct": 1.372426699937626
     },
     {
       "fecha": "2026-12-23",
@@ -33,8 +33,8 @@
       "sl": 0.4181232093948181,
       "riesgo_pct": 1.3877811335640469,
       "estado": "EN_CURSO",
-      "max_pct": 0.3152279340446091,
-      "actual_pct": 0.21823472356935306
+      "max_pct": 0.6304558680892316,
+      "actual_pct": 0.41222114451987857
     },
     {
       "fecha": "2026-12-23",
@@ -51,7 +51,24 @@
       "riesgo_pct": 1.5403983220652573,
       "estado": "EN_CURSO",
       "max_pct": 0.3645401822700878,
-      "actual_pct": 0.265120132560067
+      "actual_pct": -0.06628003314001388
+    },
+    {
+      "fecha": "2026-12-23",
+      "ts_entrada": 1797997645654,
+      "exchange": "bingx",
+      "symbol": "BTW/USDT:USDT",
+      "par": "BTW/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1H",
+      "entrada": 1.0724,
+      "tp": 1.1615000000000002,
+      "sl": 1.013,
+      "riesgo_pct": 5.538977993286098,
+      "estado": "EN_CURSO",
+      "max_pct": 1.9955240581872515,
+      "actual_pct": 0.5408429690414049
     }
   ]
 }

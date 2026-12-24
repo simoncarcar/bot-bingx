@@ -254,7 +254,7 @@
       "sl": 0.0038488508,
       "riesgo_pct": 1.800000000000003,
       "ts_entrada": 1798092119718,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 1.57,
       "en_positivo": false
     },
@@ -815,7 +815,7 @@
       "riesgo_pct": 1.800000000000004,
       "ts_entrada": 1798115560574,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.2,
+      "max_favor_pct": 0.33,
       "en_positivo": true
     },
     {
@@ -894,8 +894,8 @@
       "sl": 0.0572116,
       "riesgo_pct": 1.8000000000000027,
       "ts_entrada": 1798119179964,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.9,
+      "estado": "TP",
+      "max_favor_pct": 2.58,
       "en_positivo": true
     },
     {
@@ -1374,7 +1374,7 @@
       "sl": 0.0002714038776415301,
       "riesgo_pct": 2.020260779231008,
       "ts_entrada": 1798124658703,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 1.41,
       "en_positivo": false
     },
@@ -1535,7 +1535,7 @@
       "riesgo_pct": 1.8000000000000016,
       "ts_entrada": 1798129051237,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.13,
       "en_positivo": false
     },
     {
@@ -1631,8 +1631,8 @@
       "riesgo_pct": 2.643722525391469,
       "ts_entrada": 1798138039537,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.22,
-      "en_positivo": false
+      "max_favor_pct": 1.01,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1649,6 +1649,22 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.06,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "XMR/USDT:USDT",
+      "par": "XMR/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 382.91,
+      "tp": 390.56820000000005,
+      "sl": 373.7856446587469,
+      "riesgo_pct": 2.3828981591635463,
+      "ts_entrada": 1798142662982,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

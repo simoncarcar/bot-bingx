@@ -896,7 +896,7 @@
       "ts_entrada": 1798119179964,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.9,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1566,7 +1566,7 @@
       "sl": 0.1619318,
       "riesgo_pct": 1.8000000000000027,
       "ts_entrada": 1798129961241,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 1.76,
       "en_positivo": false
     },
@@ -1630,6 +1630,22 @@
       "sl": 1.223865764133304,
       "riesgo_pct": 2.643722525391469,
       "ts_entrada": 1798138039537,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.22,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKAAPL2USD/USDT:USDT",
+      "par": "NCSKAAPL2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 346.13,
+      "tp": 353.0526,
+      "sl": 339.89966,
+      "riesgo_pct": 1.8000000000000036,
+      "ts_entrada": 1798138976167,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

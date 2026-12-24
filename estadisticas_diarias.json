@@ -1,5 +1,54 @@
 {
-  "fecha_activa": "2026-12-23",
+  "fecha_activa": "2026-12-24",
   "ultimo_reporte": "2026-12-23",
-  "operaciones": []
+  "operaciones": [
+    {
+      "exchange": "bingx",
+      "symbol": "BCH/USDT:USDT",
+      "par": "BCH/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 183.28,
+      "tp": 186.9456,
+      "sl": 179.98096,
+      "riesgo_pct": 1.799999999999995,
+      "ts_entrada": 1798082195445,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.07,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "TRX/USDT:USDT",
+      "par": "TRX/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.2851,
+      "tp": 0.290802,
+      "sl": 0.2799682,
+      "riesgo_pct": 1.8000000000000067,
+      "ts_entrada": 1798082197429,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "SEI/USDT:USDT",
+      "par": "SEI/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.03065,
+      "tp": 0.031263,
+      "sl": 0.030098299999999998,
+      "riesgo_pct": 1.8000000000000071,
+      "ts_entrada": 1798082207157,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.03,
+      "en_positivo": true
+    }
+  ]
 }

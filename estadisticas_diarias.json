@@ -408,7 +408,9 @@
       "riesgo_pct": 8.801295896328298,
       "estado": "EN_CURSO",
       "max_pct": 12.958963282937361,
-      "actual_pct": 3.779697624190068
+      "actual_pct": 3.779697624190068,
+      "en_positivo": true,
+      "max_favor_pct": 4.37
     },
     {
       "fecha": "2026-12-23",
@@ -476,7 +478,9 @@
       "riesgo_pct": 3.0404803774224765,
       "estado": "EN_CURSO",
       "max_pct": 4.010195412064572,
-      "actual_pct": 1.0195412064570881
+      "actual_pct": 1.0195412064570881,
+      "en_positivo": true,
+      "max_favor_pct": 0.88
     },
     {
       "fecha": "2026-12-23",
@@ -748,7 +752,9 @@
       "riesgo_pct": 11.557904411764705,
       "estado": "EN_CURSO",
       "max_pct": 2.4126838235294135,
-      "actual_pct": -9.972426470588244
+      "actual_pct": -9.972426470588244,
+      "en_positivo": false,
+      "max_favor_pct": 0.0
     },
     {
       "fecha": "2026-12-23",
@@ -816,7 +822,9 @@
       "riesgo_pct": 10.776426190722296,
       "estado": "EN_CURSO",
       "max_pct": 11.133275152724096,
-      "actual_pct": -2.3064455803515913
+      "actual_pct": -2.3064455803515913,
+      "en_positivo": false,
+      "max_favor_pct": 0.0
     },
     {
       "fecha": "2026-12-23",
@@ -901,7 +909,9 @@
       "riesgo_pct": 3.26440107562092,
       "estado": "EN_CURSO",
       "max_pct": 5.6019070321811695,
-      "actual_pct": 1.7083829956297283
+      "actual_pct": 1.7083829956297283,
+      "en_positivo": true,
+      "max_favor_pct": 1.43
     },
     {
       "fecha": "2026-12-23",
@@ -1071,7 +1081,9 @@
       "riesgo_pct": 1.0872441779438726,
       "estado": "EN_CURSO",
       "max_pct": 1.5466195315952258,
-      "actual_pct": 0.8837825894829818
+      "actual_pct": 0.8837825894829818,
+      "en_positivo": true,
+      "max_favor_pct": 0.84
     },
     {
       "fecha": "2026-12-23",
@@ -1105,7 +1117,9 @@
       "riesgo_pct": 0.9899335827130484,
       "estado": "EN_CURSO",
       "max_pct": 1.1804384485666093,
-      "actual_pct": 0.29510961214165526
+      "actual_pct": 0.29510961214165526,
+      "en_positivo": false,
+      "max_favor_pct": 0.17
     },
     {
       "fecha": "2026-12-23",
@@ -1139,7 +1153,9 @@
       "riesgo_pct": 1.2433576477177182,
       "estado": "EN_CURSO",
       "max_pct": 1.9143117593436763,
-      "actual_pct": 0.5469462169553332
+      "actual_pct": 0.5469462169553332,
+      "en_positivo": true,
+      "max_favor_pct": 0.55
     },
     {
       "fecha": "2026-12-23",
@@ -1309,7 +1325,9 @@
       "riesgo_pct": 1.6335384759005447,
       "estado": "EN_CURSO",
       "max_pct": 1.2064343163538964,
-      "actual_pct": -0.6032171581769423
+      "actual_pct": -0.6032171581769423,
+      "en_positivo": false,
+      "max_favor_pct": 0.0
     },
     {
       "fecha": "2026-12-23",
@@ -1343,7 +1361,9 @@
       "riesgo_pct": 1.6358633084610088,
       "estado": "EN_CURSO",
       "max_pct": 0.900900900900897,
-      "actual_pct": 0.35561877667139374
+      "actual_pct": 0.35561877667139374,
+      "en_positivo": true,
+      "max_favor_pct": 0.4
     },
     {
       "fecha": "2026-12-23",
@@ -1360,7 +1380,9 @@
       "riesgo_pct": 1.7107605996866508,
       "estado": "EN_CURSO",
       "max_pct": 0.4458314757021949,
-      "actual_pct": -1.0254123941150106
+      "actual_pct": -1.0254123941150106,
+      "en_positivo": false,
+      "max_favor_pct": 0.0
     },
     {
       "fecha": "2026-12-23",
@@ -1394,7 +1416,9 @@
       "riesgo_pct": 1.5889623372903914,
       "estado": "EN_CURSO",
       "max_pct": 0.6033678898579311,
-      "actual_pct": 0.5375459382370631
+      "actual_pct": 0.5375459382370631,
+      "en_positivo": true,
+      "max_favor_pct": 0.5
     },
     {
       "fecha": "2026-12-23",
@@ -1411,7 +1435,9 @@
       "riesgo_pct": 15.271324841323855,
       "estado": "EN_CURSO",
       "max_pct": 1.9902697921273729,
-      "actual_pct": -9.243697478991596
+      "actual_pct": -9.243697478991596,
+      "en_positivo": false,
+      "max_favor_pct": 0.0
     },
     {
       "fecha": "2026-12-23",
@@ -1428,7 +1454,9 @@
       "riesgo_pct": 0.7142899817612501,
       "estado": "EN_CURSO",
       "max_pct": 0.5244182235332692,
-      "actual_pct": 0.2294329727958067
+      "actual_pct": 0.2294329727958067,
+      "en_positivo": true,
+      "max_favor_pct": 0.16
     },
     {
       "fecha": "2026-12-23",
@@ -1479,7 +1507,9 @@
       "riesgo_pct": 0.9051935130301645,
       "estado": "EN_CURSO",
       "max_pct": 0.36250647332988406,
-      "actual_pct": -0.3107198342827496
+      "actual_pct": -0.3107198342827496,
+      "en_positivo": false,
+      "max_favor_pct": 0.0
     },
     {
       "fecha": "2026-12-23",
@@ -1513,7 +1543,9 @@
       "riesgo_pct": 0.7601428450241011,
       "estado": "EN_CURSO",
       "max_pct": 0.7041490629400838,
-      "actual_pct": 0.335824937709893
+      "actual_pct": 0.335824937709893,
+      "en_positivo": true,
+      "max_favor_pct": 0.19
     },
     {
       "fecha": "2026-12-23",
@@ -1547,7 +1579,9 @@
       "riesgo_pct": 7.255175287042231,
       "estado": "EN_CURSO",
       "max_pct": 9.58448753462603,
-      "actual_pct": -1.0747922437673114
+      "actual_pct": -1.0747922437673114,
+      "en_positivo": false,
+      "max_favor_pct": 0.95
     },
     {
       "fecha": "2026-12-23",
@@ -1564,7 +1598,9 @@
       "riesgo_pct": 0.5784483099683818,
       "estado": "EN_CURSO",
       "max_pct": 0.9183805458543491,
-      "actual_pct": 0.6984866123399337
+      "actual_pct": 0.6984866123399337,
+      "en_positivo": true,
+      "max_favor_pct": 0.71
     },
     {
       "fecha": "2026-12-23",
@@ -1598,7 +1634,9 @@
       "riesgo_pct": 5.230318190072829,
       "estado": "EN_CURSO",
       "max_pct": 9.242819843342033,
-      "actual_pct": 0.36553524804177867
+      "actual_pct": 0.36553524804177867,
+      "en_positivo": true,
+      "max_favor_pct": 0.94
     },
     {
       "fecha": "2026-12-23",
@@ -1632,7 +1670,9 @@
       "riesgo_pct": 0.9231314849917938,
       "estado": "EN_CURSO",
       "max_pct": 0.5484784147204569,
-      "actual_pct": 0.389242745930642
+      "actual_pct": 0.389242745930642,
+      "en_positivo": true,
+      "max_favor_pct": 0.33
     },
     {
       "fecha": "2026-12-23",
@@ -1649,7 +1689,9 @@
       "riesgo_pct": 0.7740619706768748,
       "estado": "EN_CURSO",
       "max_pct": 0.7789678675754632,
-      "actual_pct": 0.3894839337877316
+      "actual_pct": 0.3894839337877316,
+      "en_positivo": true,
+      "max_favor_pct": 0.29
     },
     {
       "fecha": "2026-12-23",
@@ -1666,7 +1708,9 @@
       "riesgo_pct": 0.7307057733139231,
       "estado": "EN_CURSO",
       "max_pct": 0.07342143906021534,
-      "actual_pct": -0.0734214390601994
+      "actual_pct": -0.0734214390601994,
+      "en_positivo": false,
+      "max_favor_pct": 0.0
     },
     {
       "fecha": "2026-12-23",
@@ -1700,7 +1744,9 @@
       "riesgo_pct": 9.955860716037265,
       "estado": "EN_CURSO",
       "max_pct": 0.7356547327121145,
-      "actual_pct": -5.836194212849433
+      "actual_pct": -5.836194212849433,
+      "en_positivo": false,
+      "max_favor_pct": 0.0
     },
     {
       "fecha": "2026-12-23",
@@ -1717,7 +1763,9 @@
       "riesgo_pct": 4.951690821256026,
       "estado": "EN_CURSO",
       "max_pct": 1.6908212560386624,
-      "actual_pct": -1.8115942028985401
+      "actual_pct": -1.8115942028985401,
+      "en_positivo": false,
+      "max_favor_pct": 0.0
     },
     {
       "fecha": "2026-12-23",
@@ -1734,7 +1782,9 @@
       "riesgo_pct": 0.6093165902628187,
       "estado": "EN_CURSO",
       "max_pct": 0.38190954773868485,
-      "actual_pct": 0.100502512562803
+      "actual_pct": 0.100502512562803,
+      "en_positivo": true,
+      "max_favor_pct": 0.14
     },
     {
       "fecha": "2026-12-23",
@@ -1751,7 +1801,9 @@
       "riesgo_pct": 0.6283116298140801,
       "estado": "EN_CURSO",
       "max_pct": 0.2276707530648124,
-      "actual_pct": 0.07005253940456514
+      "actual_pct": 0.07005253940456514,
+      "en_positivo": false,
+      "max_favor_pct": 0.0
     },
     {
       "fecha": "2026-12-23",
@@ -1768,7 +1820,9 @@
       "riesgo_pct": 1.5547224485119016,
       "estado": "EN_CURSO",
       "max_pct": 0.3137254901960874,
-      "actual_pct": 0.1568627450980437
+      "actual_pct": 0.1568627450980437,
+      "en_positivo": true,
+      "max_favor_pct": 0.16
     },
     {
       "fecha": "2026-12-23",
@@ -1785,7 +1839,9 @@
       "riesgo_pct": 0.4385183248471399,
       "estado": "EN_CURSO",
       "max_pct": 0.12300555282208528,
-      "actual_pct": 0.1194911084557556
+      "actual_pct": 0.1194911084557556,
+      "en_positivo": true,
+      "max_favor_pct": 0.07
     },
     {
       "fecha": "2026-12-23",
@@ -1802,7 +1858,9 @@
       "riesgo_pct": 0.5239637407618346,
       "estado": "EN_CURSO",
       "max_pct": 0.03726800139754697,
-      "actual_pct": -0.06712475251717206
+      "actual_pct": -0.06712475251717206,
+      "en_positivo": false,
+      "max_favor_pct": 0.0
     }
   ]
 }

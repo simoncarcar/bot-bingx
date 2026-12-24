@@ -15,7 +15,7 @@
       "riesgo_pct": 1.799999999999995,
       "ts_entrada": 1798082195445,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.7,
+      "max_favor_pct": 0.77,
       "en_positivo": true
     },
     {
@@ -142,8 +142,8 @@
       "sl": 0.25355239999999996,
       "riesgo_pct": 1.8000000000000116,
       "ts_entrada": 1798086709674,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.94,
+      "estado": "TP",
+      "max_favor_pct": 2.29,
       "en_positivo": true
     },
     {
@@ -256,7 +256,7 @@
       "ts_entrada": 1798092119718,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.81,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -272,7 +272,7 @@
       "ts_entrada": 1798092158590,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.46,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -399,7 +399,7 @@
       "riesgo_pct": 1.799999999999994,
       "ts_entrada": 1798100231773,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.94,
+      "max_favor_pct": 1.25,
       "en_positivo": true
     },
     {
@@ -431,7 +431,7 @@
       "riesgo_pct": 1.799999999999999,
       "ts_entrada": 1798101111156,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.07,
+      "max_favor_pct": 0.19,
       "en_positivo": true
     },
     {
@@ -447,8 +447,8 @@
       "riesgo_pct": 1.8000000000000091,
       "ts_entrada": 1798101112309,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.44,
-      "en_positivo": false
+      "max_favor_pct": 0.49,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -478,6 +478,70 @@
       "sl": 0.1636994,
       "riesgo_pct": 1.7999999999999954,
       "ts_entrada": 1798101993739,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKANTHROPIC2USD/USDT:USDT",
+      "par": "NCSKANTHROPIC2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 157.2,
+      "tp": 160.344,
+      "sl": 154.3704,
+      "riesgo_pct": 1.7999999999999996,
+      "ts_entrada": 1798102924191,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ALGO/USDT:USDT",
+      "par": "ALGO/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.11034,
+      "tp": 0.1125468,
+      "sl": 0.10835387999999999,
+      "riesgo_pct": 1.8000000000000071,
+      "ts_entrada": 1798102989230,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.31,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "WLD/USDT:USDT",
+      "par": "WLD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.2621,
+      "tp": 0.267342,
+      "sl": 0.25493458364598964,
+      "riesgo_pct": 2.7338482846281407,
+      "ts_entrada": 1798103021424,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "CFX/USDT:USDT",
+      "par": "CFX/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.0298,
+      "tp": 0.030396,
+      "sl": 0.0292636,
+      "riesgo_pct": 1.7999999999999978,
+      "ts_entrada": 1798103039189,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

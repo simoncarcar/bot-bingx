@@ -175,8 +175,8 @@
       "riesgo_pct": 1.7999999999999992,
       "ts_entrada": 1798086761873,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.11,
-      "en_positivo": true
+      "max_favor_pct": 0.13,
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -416,7 +416,7 @@
       "ts_entrada": 1798100234831,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.05,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -799,8 +799,8 @@
       "riesgo_pct": 1.799999999999993,
       "ts_entrada": 1798115559412,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.13,
-      "en_positivo": true
+      "max_favor_pct": 0.15,
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1439,7 +1439,7 @@
       "riesgo_pct": 1.8000000000000071,
       "ts_entrada": 1798126373736,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.09,
+      "max_favor_pct": 0.11,
       "en_positivo": false
     },
     {
@@ -1630,8 +1630,8 @@
       "sl": 1.223865764133304,
       "riesgo_pct": 2.643722525391469,
       "ts_entrada": 1798138039537,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.92,
+      "estado": "TP",
+      "max_favor_pct": 2.3,
       "en_positivo": true
     },
     {
@@ -1663,7 +1663,7 @@
       "riesgo_pct": 2.3828981591635463,
       "ts_entrada": 1798142662982,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.35,
+      "max_favor_pct": 1.54,
       "en_positivo": true
     },
     {
@@ -1695,7 +1695,7 @@
       "riesgo_pct": 1.8000000000000083,
       "ts_entrada": 1798147052667,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.24,
+      "max_favor_pct": 0.36,
       "en_positivo": true
     },
     {
@@ -1729,6 +1729,22 @@
       "estado": "TP",
       "max_favor_pct": 6.43,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKIREN2USD/USDT:USDT",
+      "par": "NCSKIREN2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 13.68,
+      "tp": 13.9536,
+      "sl": 13.43376,
+      "riesgo_pct": 1.8000000000000016,
+      "ts_entrada": 1798149796053,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

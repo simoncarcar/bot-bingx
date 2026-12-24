@@ -31,7 +31,7 @@
       "riesgo_pct": 1.8000000000000067,
       "ts_entrada": 1798082197429,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.1,
+      "max_favor_pct": 0.11,
       "en_positivo": true
     },
     {
@@ -63,7 +63,7 @@
       "riesgo_pct": 1.7999999999999925,
       "ts_entrada": 1798083112942,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.03,
       "en_positivo": true
     },
     {
@@ -79,7 +79,7 @@
       "riesgo_pct": 1.7999999999999996,
       "ts_entrada": 1798083121764,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.02,
+      "max_favor_pct": 0.04,
       "en_positivo": true
     },
     {
@@ -95,7 +95,7 @@
       "riesgo_pct": 1.8000000000000027,
       "ts_entrada": 1798083219311,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.68,
+      "max_favor_pct": 0.74,
       "en_positivo": true
     },
     {
@@ -128,7 +128,55 @@
       "ts_entrada": 1798085040185,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.18,
-      "en_positivo": true
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "WLD/USDT:USDT",
+      "par": "WLD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.2582,
+      "tp": 0.263364,
+      "sl": 0.25355239999999996,
+      "riesgo_pct": 1.8000000000000116,
+      "ts_entrada": 1798086709674,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "COMP/USDT:USDT",
+      "par": "COMP/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 9.87,
+      "tp": 10.0674,
+      "sl": 9.69234,
+      "riesgo_pct": 1.799999999999995,
+      "ts_entrada": 1798086725866,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCFXEUR2PLN/USDT:USDT",
+      "par": "NCFXEUR2PLN/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 4.42539,
+      "tp": 4.3368822,
+      "sl": 4.50504702,
+      "riesgo_pct": 1.7999999999999992,
+      "ts_entrada": 1798086761873,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

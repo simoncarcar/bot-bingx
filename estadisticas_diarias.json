@@ -432,7 +432,7 @@
       "ts_entrada": 1798101111156,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.56,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1086,7 +1086,7 @@
       "sl": 457.32721999999995,
       "riesgo_pct": 1.8000000000000054,
       "ts_entrada": 1798124540519,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 1.21,
       "en_positivo": false
     },
@@ -1647,8 +1647,8 @@
       "riesgo_pct": 1.8000000000000036,
       "ts_entrada": 1798138976167,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.01,
-      "en_positivo": false
+      "max_favor_pct": 0.06,
+      "en_positivo": true
     }
   ]
 }

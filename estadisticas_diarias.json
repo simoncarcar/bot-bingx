@@ -16,7 +16,7 @@
       "ts_entrada": 1798082195445,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.07,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -47,7 +47,55 @@
       "riesgo_pct": 1.8000000000000071,
       "ts_entrada": 1798082207157,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.03,
+      "max_favor_pct": 0.07,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCFXEUR2USD/USDT:USDT",
+      "par": "NCFXEUR2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 1.06869,
+      "tp": 1.0900638,
+      "sl": 1.04945358,
+      "riesgo_pct": 1.7999999999999925,
+      "ts_entrada": 1798083112942,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCFXGBP2USD/USDT:USDT",
+      "par": "NCFXGBP2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 1.2773,
+      "tp": 1.3028460000000002,
+      "sl": 1.2543086,
+      "riesgo_pct": 1.7999999999999996,
+      "ts_entrada": 1798083121764,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCOPALLADIUM2USD/USDT:USDT",
+      "par": "NCCOPALLADIUM2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 938.36,
+      "tp": 957.1272,
+      "sl": 921.46952,
+      "riesgo_pct": 1.8000000000000027,
+      "ts_entrada": 1798083219311,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.27,
       "en_positivo": true
     }
   ]

@@ -560,7 +560,7 @@
       "ts_entrada": 1798103809247,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.42,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1296,7 +1296,7 @@
       "ts_entrada": 1798124644733,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.74,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1663,8 +1663,8 @@
       "riesgo_pct": 2.3828981591635463,
       "ts_entrada": 1798142662982,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.91,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1679,7 +1679,7 @@
       "riesgo_pct": 1.7999999999999996,
       "ts_entrada": 1798147034423,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.28,
+      "max_favor_pct": 0.77,
       "en_positivo": true
     },
     {
@@ -1695,7 +1695,7 @@
       "riesgo_pct": 1.8000000000000083,
       "ts_entrada": 1798147052667,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.09,
       "en_positivo": false
     },
     {
@@ -1712,6 +1712,22 @@
       "ts_entrada": 1798147056187,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.02,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "INIT/USDT:USDT",
+      "par": "INIT/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.16721,
+      "tp": 0.1705542,
+      "sl": 0.16398,
+      "riesgo_pct": 1.931702649363083,
+      "ts_entrada": 1798147960091,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 2.44,
       "en_positivo": true
     }
   ]

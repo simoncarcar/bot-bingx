@@ -191,7 +191,7 @@
       "riesgo_pct": 1.7999999999999992,
       "ts_entrada": 1798090304567,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.79,
+      "max_favor_pct": 1.92,
       "en_positivo": true
     },
     {
@@ -415,8 +415,8 @@
       "riesgo_pct": 1.8000000000000078,
       "ts_entrada": 1798100234831,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.01,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -447,7 +447,7 @@
       "riesgo_pct": 1.8000000000000091,
       "ts_entrada": 1798101112309,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.54,
+      "max_favor_pct": 0.58,
       "en_positivo": true
     },
     {
@@ -462,8 +462,8 @@
       "sl": 0.05685,
       "riesgo_pct": 2.6707755521314827,
       "ts_entrada": 1798101190861,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "estado": "TP",
+      "max_favor_pct": 2.26,
       "en_positivo": false
     },
     {
@@ -511,7 +511,7 @@
       "riesgo_pct": 1.8000000000000071,
       "ts_entrada": 1798102989230,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.44,
+      "max_favor_pct": 0.67,
       "en_positivo": true
     },
     {
@@ -527,7 +527,7 @@
       "riesgo_pct": 2.7338482846281407,
       "ts_entrada": 1798103021424,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.69,
+      "max_favor_pct": 1.03,
       "en_positivo": true
     },
     {
@@ -575,8 +575,24 @@
       "riesgo_pct": 1.8000000000000027,
       "ts_entrada": 1798103843804,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.05,
+      "max_favor_pct": 0.1,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "INIT/USDT:USDT",
+      "par": "INIT/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.16,
+      "tp": 0.1632,
+      "sl": 0.1568,
+      "riesgo_pct": 2.0000000000000053,
+      "ts_entrada": 1798105689120,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.11,
+      "en_positivo": true
     }
   ]
 }

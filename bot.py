@@ -16,7 +16,7 @@ HISTORIAL_FILE = "historial_alertas.json"
 STATS_FILE = "estadisticas_diarias.json"
 TZ_ARG = ZoneInfo("America/Argentina/Cordoba")
 
-VOLUMEN_MIN_USDT = 5_000_000
+VOLUMEN_MIN_USDT = 500_000
 TOP_VOLUMEN = 150
 TOP_ALCISTAS = 15
 

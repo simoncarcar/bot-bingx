@@ -1136,7 +1136,7 @@
       "ts_entrada": 1798204656494,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.53,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1216,7 +1216,7 @@
       "ts_entrada": 1798209986059,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.53,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1311,8 +1311,8 @@
       "riesgo_pct": 1.7999999999999954,
       "ts_entrada": 1798216381822,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.31,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1329,6 +1329,22 @@
       "estado": "SL",
       "max_favor_pct": 1.44,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "VVV/USDT:USDT",
+      "par": "VVV/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 32.137,
+      "tp": 31.49426,
+      "sl": 32.715466,
+      "riesgo_pct": 1.7999999999999965,
+      "ts_entrada": 1798222621204,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

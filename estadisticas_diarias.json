@@ -128,7 +128,7 @@
       "ts_entrada": 1798176764095,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.58,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -144,7 +144,7 @@
       "ts_entrada": 1798177624413,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.01,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -191,8 +191,8 @@
       "riesgo_pct": 1.8000000000000065,
       "ts_entrada": 1798179384577,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.07,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -239,8 +239,8 @@
       "riesgo_pct": 1.8000000000000067,
       "ts_entrada": 1798181238439,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.01,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -592,7 +592,7 @@
       "ts_entrada": 1798189345117,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.17,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -720,7 +720,7 @@
       "ts_entrada": 1798192007520,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.47,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -815,7 +815,7 @@
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798195597401,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.18,
+      "max_favor_pct": 0.42,
       "en_positivo": true
     },
     {
@@ -863,7 +863,7 @@
       "riesgo_pct": 1.7999999999999972,
       "ts_entrada": 1798196613016,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.25,
+      "max_favor_pct": 0.28,
       "en_positivo": true
     },
     {
@@ -897,6 +897,38 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.1,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "TRX/USDT:USDT",
+      "par": "TRX/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.28594,
+      "tp": 0.29165880000000005,
+      "sl": 0.28079308000000003,
+      "riesgo_pct": 1.7999999999999996,
+      "ts_entrada": 1798197420581,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "CATI/USDT:USDT",
+      "par": "CATI/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.0498,
+      "tp": 0.050796,
+      "sl": 0.048589999999999994,
+      "riesgo_pct": 2.429718875502014,
+      "ts_entrada": 1798197506753,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

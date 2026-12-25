@@ -319,7 +319,7 @@
       "riesgo_pct": 1.799999999999994,
       "ts_entrada": 1798183908887,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.25,
+      "max_favor_pct": 1.36,
       "en_positivo": true
     },
     {
@@ -335,7 +335,7 @@
       "riesgo_pct": 1.7999999999999996,
       "ts_entrada": 1798183946382,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.45,
+      "max_favor_pct": 0.5,
       "en_positivo": true
     },
     {
@@ -351,7 +351,7 @@
       "riesgo_pct": 1.8000000000000096,
       "ts_entrada": 1798183958412,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.64,
+      "max_favor_pct": 0.68,
       "en_positivo": true
     },
     {
@@ -848,7 +848,7 @@
       "ts_entrada": 1798196585695,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.12,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1103,7 +1103,7 @@
       "riesgo_pct": 1.799999999999996,
       "ts_entrada": 1798204622135,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.33,
+      "max_favor_pct": 1.44,
       "en_positivo": true
     },
     {
@@ -1119,7 +1119,7 @@
       "riesgo_pct": 1.7999999999999967,
       "ts_entrada": 1798204649062,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.37,
+      "max_favor_pct": 0.41,
       "en_positivo": true
     },
     {
@@ -1230,6 +1230,22 @@
       "sl": 0.7730692,
       "riesgo_pct": 1.8000000000000065,
       "ts_entrada": 1798211861428,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "CATI/USDT:USDT",
+      "par": "CATI/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.06096,
+      "tp": 0.062179200000000004,
+      "sl": 0.05986272,
+      "riesgo_pct": 1.7999999999999985,
+      "ts_entrada": 1798212567991,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

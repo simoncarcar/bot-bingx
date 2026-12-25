@@ -31,7 +31,7 @@
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798172191514,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.36,
+      "max_favor_pct": 1.55,
       "en_positivo": true
     },
     {
@@ -95,8 +95,8 @@
       "riesgo_pct": 1.8000000000000003,
       "ts_entrada": 1798176700647,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.2,
-      "en_positivo": false
+      "max_favor_pct": 0.25,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -143,7 +143,7 @@
       "riesgo_pct": 1.7999999999999965,
       "ts_entrada": 1798177624413,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.62,
+      "max_favor_pct": 0.64,
       "en_positivo": true
     },
     {
@@ -160,7 +160,7 @@
       "ts_entrada": 1798178586002,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.23,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -207,8 +207,8 @@
       "riesgo_pct": 1.8000000000000016,
       "ts_entrada": 1798179448088,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.18,
-      "en_positivo": false
+      "max_favor_pct": 0.22,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -223,7 +223,7 @@
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798179462751,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.06,
+      "max_favor_pct": 1.26,
       "en_positivo": true
     },
     {
@@ -272,6 +272,38 @@
       "ts_entrada": 1798182228336,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.13,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "LDO/USDT:USDT",
+      "par": "LDO/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.2207,
+      "tp": 0.225114,
+      "sl": 0.21672740000000001,
+      "riesgo_pct": 1.7999999999999967,
+      "ts_entrada": 1798182993894,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "JTO/USDT:USDT",
+      "par": "JTO/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.173,
+      "tp": 0.17645999999999998,
+      "sl": 0.16988599999999998,
+      "riesgo_pct": 1.8000000000000034,
+      "ts_entrada": 1798183005871,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.29,
       "en_positivo": true
     }
   ]

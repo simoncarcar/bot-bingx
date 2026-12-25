@@ -560,7 +560,7 @@
       "ts_entrada": 1798103809247,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.42,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1600,7 +1600,7 @@
       "ts_entrada": 1798134464681,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.5,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1695,7 +1695,7 @@
       "riesgo_pct": 1.8000000000000083,
       "ts_entrada": 1798147052667,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.82,
+      "max_favor_pct": 1.88,
       "en_positivo": true
     },
     {
@@ -1744,7 +1744,7 @@
       "ts_entrada": 1798149796053,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.37,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1760,6 +1760,22 @@
       "ts_entrada": 1798151595220,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.51,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "BLESS/USDT:USDT",
+      "par": "BLESS/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.00921,
+      "tp": 0.0093942,
+      "sl": 0.009044219999999999,
+      "riesgo_pct": 1.8000000000000085,
+      "ts_entrada": 1798156993648,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
       "en_positivo": false
     }
   ]

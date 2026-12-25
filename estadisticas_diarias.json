@@ -16,7 +16,7 @@
       "ts_entrada": 1798171320316,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.41,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -32,6 +32,38 @@
       "ts_entrada": 1798172191514,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.1,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "SUI/USDT:USDT",
+      "par": "SUI/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.5841,
+      "tp": 0.5957819999999999,
+      "sl": 0.5735861999999999,
+      "riesgo_pct": 1.800000000000003,
+      "ts_entrada": 1798173993615,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "BMT/USDT:USDT",
+      "par": "BMT/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.01766,
+      "tp": 0.0180132,
+      "sl": 0.017130199999999998,
+      "riesgo_pct": 3.0000000000000027,
+      "ts_entrada": 1798174104714,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
       "en_positivo": false
     }
   ]

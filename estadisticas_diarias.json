@@ -1231,8 +1231,8 @@
       "riesgo_pct": 1.8000000000000065,
       "ts_entrada": 1798211861428,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.07,
-      "en_positivo": false
+      "max_favor_pct": 0.38,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1375,7 +1375,7 @@
       "riesgo_pct": 1.8000000000000034,
       "ts_entrada": 1798229809195,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.15,
+      "max_favor_pct": 0.25,
       "en_positivo": true
     },
     {
@@ -1391,7 +1391,7 @@
       "riesgo_pct": 1.7999999999999947,
       "ts_entrada": 1798229809970,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.12,
+      "max_favor_pct": 0.44,
       "en_positivo": true
     },
     {
@@ -1406,6 +1406,22 @@
       "sl": 86.7597,
       "riesgo_pct": 1.7999999999999992,
       "ts_entrada": 1798229823227,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "LIGHTER/USDT:USDT",
+      "par": "LIGHTER/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 2.5758,
+      "tp": 2.627316,
+      "sl": 2.51695,
+      "riesgo_pct": 2.2847270750834716,
+      "ts_entrada": 1798230847718,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

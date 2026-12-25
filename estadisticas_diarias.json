@@ -31,7 +31,7 @@
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798172191514,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.87,
+      "max_favor_pct": 1.36,
       "en_positivo": true
     },
     {
@@ -96,7 +96,7 @@
       "ts_entrada": 1798176700647,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.2,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -223,7 +223,7 @@
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798179462751,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.48,
+      "max_favor_pct": 1.06,
       "en_positivo": true
     },
     {
@@ -241,6 +241,38 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCO7241NATGAS2USD/USDT:USDT",
+      "par": "NCCO7241NATGAS2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1h",
+      "entrada": 3.086,
+      "tp": 3.0242799999999996,
+      "sl": 3.141548,
+      "riesgo_pct": 1.7999999999999978,
+      "ts_entrada": 1798182225542,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "XLM/USDT:USDT",
+      "par": "XLM/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.12078,
+      "tp": 0.1231956,
+      "sl": 0.11860596,
+      "riesgo_pct": 1.8000000000000016,
+      "ts_entrada": 1798182228336,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.13,
+      "en_positivo": true
     }
   ]
 }

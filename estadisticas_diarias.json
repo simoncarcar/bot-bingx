@@ -1168,7 +1168,7 @@
       "ts_entrada": 1798205567986,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.59,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1342,6 +1342,22 @@
       "sl": 32.715466,
       "riesgo_pct": 1.7999999999999965,
       "ts_entrada": 1798222621204,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "MNT/USDT:USDT",
+      "par": "MNT/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.1974,
+      "tp": 0.19345199999999999,
+      "sl": 0.2009532,
+      "riesgo_pct": 1.8000000000000034,
+      "ts_entrada": 1798224445312,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

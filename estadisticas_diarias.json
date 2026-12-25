@@ -1136,7 +1136,7 @@
       "ts_entrada": 1798204656494,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.53,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1279,8 +1279,8 @@
       "riesgo_pct": 1.799999999999998,
       "ts_entrada": 1798215430146,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.03,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1297,6 +1297,38 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "XTEN/USDT:USDT",
+      "par": "XTEN/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.17485,
+      "tp": 0.171353,
+      "sl": 0.1779973,
+      "riesgo_pct": 1.7999999999999954,
+      "ts_entrada": 1798216381822,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "CATI/USDT:USDT",
+      "par": "CATI/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.06262,
+      "tp": 0.0638724,
+      "sl": 0.061295,
+      "riesgo_pct": 2.115937400191621,
+      "ts_entrada": 1798216432816,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.61,
+      "en_positivo": true
     }
   ]
 }

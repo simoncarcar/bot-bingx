@@ -816,7 +816,7 @@
       "ts_entrada": 1798195597401,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.42,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1360,7 +1360,7 @@
       "ts_entrada": 1798224445312,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.93,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1536,7 +1536,7 @@
       "ts_entrada": 1798236214534,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.6,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1552,6 +1552,22 @@
       "ts_entrada": 1798236226996,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.86,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKVT2USD/USDT:USDT",
+      "par": "NCSKVT2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 150.25,
+      "tp": 147.245,
+      "sl": 152.9545,
+      "riesgo_pct": 1.7999999999999974,
+      "ts_entrada": 1798239768014,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
       "en_positivo": false
     }
   ]

@@ -30,8 +30,8 @@
       "sl": 0.091374,
       "riesgo_pct": 3.0000000000000093,
       "ts_entrada": 1798166879777,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.48,
+      "estado": "TP",
+      "max_favor_pct": 5.51,
       "en_positivo": true
     }
   ]

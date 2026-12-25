@@ -1759,8 +1759,8 @@
       "riesgo_pct": 2.8461794306409316,
       "ts_entrada": 1798151595220,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.51,
-      "en_positivo": false
+      "max_favor_pct": 0.68,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1774,7 +1774,7 @@
       "sl": 0.009044219999999999,
       "riesgo_pct": 1.8000000000000085,
       "ts_entrada": 1798156993648,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.43,
       "en_positivo": false
     },
@@ -1823,7 +1823,7 @@
       "riesgo_pct": 1.8000000000000058,
       "ts_entrada": 1798160565093,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.84,
+      "max_favor_pct": 1.19,
       "en_positivo": true
     },
     {
@@ -1841,6 +1841,86 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "SOL/USDT:USDT",
+      "par": "SOL/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 61.445,
+      "tp": 62.6739,
+      "sl": 60.33899,
+      "riesgo_pct": 1.7999999999999965,
+      "ts_entrada": 1798164196205,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.09,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "AUCTION/USDT:USDT",
+      "par": "AUCTION/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 2.057,
+      "tp": 2.09814,
+      "sl": 2.019974,
+      "riesgo_pct": 1.8000000000000003,
+      "ts_entrada": 1798164212181,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.1,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ORDI/USDT:USDT",
+      "par": "ORDI/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 2.309,
+      "tp": 2.3551800000000003,
+      "sl": 2.264826591551596,
+      "riesgo_pct": 1.9130969444956354,
+      "ts_entrada": 1798164214496,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.22,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ATOM/USDT:USDT",
+      "par": "ATOM/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.971,
+      "tp": 0.99042,
+      "sl": 0.953522,
+      "riesgo_pct": 1.7999999999999996,
+      "ts_entrada": 1798164217319,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.1,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "RUNE/USDT:USDT",
+      "par": "RUNE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.4838,
+      "tp": 0.493476,
+      "sl": 0.4750916,
+      "riesgo_pct": 1.800000000000001,
+      "ts_entrada": 1798164224707,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.19,
+      "en_positivo": true
     }
   ]
 }

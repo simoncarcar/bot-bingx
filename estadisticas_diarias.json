@@ -1,37 +1,21 @@
 {
-  "fecha_activa": "2026-12-24",
+  "fecha_activa": "2026-12-25",
   "ultimo_reporte": "2026-12-24",
   "operaciones": [
     {
       "exchange": "bingx",
-      "symbol": "EVAA/USDT:USDT",
-      "par": "EVAA/USDT",
+      "symbol": "IMX/USDT:USDT",
+      "par": "IMX/USDT",
       "tipo": "LONG",
       "lado": "LONG",
       "timeframe": "15m",
-      "entrada": 0.4626,
-      "tp": 0.471852,
-      "sl": 0.4542732,
-      "riesgo_pct": 1.8000000000000052,
-      "ts_entrada": 1798166831381,
+      "entrada": 0.0726,
+      "tp": 0.07405199999999999,
+      "sl": 0.0712932,
+      "riesgo_pct": 1.7999999999999956,
+      "ts_entrada": 1798171320316,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
-    },
-    {
-      "exchange": "bingx",
-      "symbol": "SKYAI/USDT:USDT",
-      "par": "SKYAI/USDT",
-      "tipo": "VELA EXPLOSIVA",
-      "lado": "LONG",
-      "timeframe": "1h",
-      "entrada": 0.0942,
-      "tp": 0.096084,
-      "sl": 0.091374,
-      "riesgo_pct": 3.0000000000000093,
-      "ts_entrada": 1798166879777,
-      "estado": "TP",
-      "max_favor_pct": 5.51,
+      "max_favor_pct": 0.14,
       "en_positivo": true
     }
   ]

@@ -782,7 +782,7 @@
       "sl": 0.000283307,
       "riesgo_pct": 1.8000000000000054,
       "ts_entrada": 1798193836587,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 1.04,
       "en_positivo": false
     },
@@ -1249,6 +1249,22 @@
       "estado": "TP",
       "max_favor_pct": 2.03,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKSOXL2USD/USDT:USDT",
+      "par": "NCSKSOXL2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1h",
+      "entrada": 37.9,
+      "tp": 37.141999999999996,
+      "sl": 38.5822,
+      "riesgo_pct": 1.8000000000000043,
+      "ts_entrada": 1798214632683,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.03,
+      "en_positivo": true
     }
   ]
 }

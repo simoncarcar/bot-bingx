@@ -1680,7 +1680,7 @@
       "ts_entrada": 1798147034423,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.09,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1823,8 +1823,24 @@
       "riesgo_pct": 1.8000000000000058,
       "ts_entrada": 1798160565093,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.59,
+      "max_favor_pct": 0.84,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCO7241NATGAS2USD/USDT:USDT",
+      "par": "NCCO7241NATGAS2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 3.091,
+      "tp": 3.02918,
+      "sl": 3.1466380000000003,
+      "riesgo_pct": 1.8000000000000023,
+      "ts_entrada": 1798163244107,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

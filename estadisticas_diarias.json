@@ -1359,8 +1359,56 @@
       "riesgo_pct": 1.8000000000000034,
       "ts_entrada": 1798224445312,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.96,
+      "max_favor_pct": 1.87,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "JUP/USDT:USDT",
+      "par": "JUP/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.1974,
+      "tp": 0.19345199999999999,
+      "sl": 0.2009532,
+      "riesgo_pct": 1.8000000000000034,
+      "ts_entrada": 1798229809195,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.15,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ETC/USDT:USDT",
+      "par": "ETC/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 4.947,
+      "tp": 4.84806,
+      "sl": 5.036046,
+      "riesgo_pct": 1.7999999999999947,
+      "ts_entrada": 1798229809970,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.12,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCO1OILBRENT2USD/USDT:USDT",
+      "par": "NCCO1OILBRENT2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 88.35,
+      "tp": 90.11699999999999,
+      "sl": 86.7597,
+      "riesgo_pct": 1.7999999999999992,
+      "ts_entrada": 1798229823227,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

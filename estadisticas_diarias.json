@@ -1216,7 +1216,7 @@
       "ts_entrada": 1798209986059,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.53,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1327,7 +1327,7 @@
       "riesgo_pct": 2.115937400191621,
       "ts_entrada": 1798216432816,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.78,
+      "max_favor_pct": 0.91,
       "en_positivo": true
     }
   ]

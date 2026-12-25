@@ -560,7 +560,7 @@
       "ts_entrada": 1798103809247,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.42,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1680,7 +1680,7 @@
       "ts_entrada": 1798147034423,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.09,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1760,7 +1760,7 @@
       "ts_entrada": 1798151595220,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.51,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1793,6 +1793,22 @@
       "estado": "SL",
       "max_favor_pct": 0.28,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCFXEUR2GBP/USDT:USDT",
+      "par": "NCFXEUR2GBP/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.8374,
+      "tp": 0.854148,
+      "sl": 0.8223268,
+      "riesgo_pct": 1.800000000000001,
+      "ts_entrada": 1798159631112,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

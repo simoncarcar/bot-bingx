@@ -16,7 +16,7 @@
       "ts_entrada": 1798254139725,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.42,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -32,7 +32,7 @@
       "ts_entrada": 1798254149647,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.2,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -96,7 +96,7 @@
       "ts_entrada": 1798254203154,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.42,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -112,7 +112,7 @@
       "ts_entrada": 1798254212884,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.2,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -335,7 +335,23 @@
       "riesgo_pct": 1.8000000000000047,
       "ts_entrada": 1798266748811,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.01,
+      "max_favor_pct": 0.08,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "EVAA/USDT:USDT",
+      "par": "EVAA/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.4853,
+      "tp": 0.475594,
+      "sl": 0.49482211962912814,
+      "riesgo_pct": 1.9621099586087234,
+      "ts_entrada": 1798267604392,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.31,
       "en_positivo": true
     }
   ]

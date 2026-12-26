@@ -128,7 +128,7 @@
       "ts_entrada": 1798257828585,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.06,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -144,7 +144,7 @@
       "ts_entrada": 1798257829766,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.12,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -175,8 +175,24 @@
       "riesgo_pct": 1.8000000000000043,
       "ts_entrada": 1798260445443,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.29,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "AUCTION/USDT:USDT",
+      "par": "AUCTION/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 2.134,
+      "tp": 2.1766799999999997,
+      "sl": 2.074248,
+      "riesgo_pct": 2.8000000000000016,
+      "ts_entrada": 1798261416925,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.09,
+      "en_positivo": true
     }
   ]
 }

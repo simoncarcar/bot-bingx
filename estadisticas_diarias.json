@@ -48,7 +48,7 @@
       "ts_entrada": 1798254151340,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.36,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -304,6 +304,22 @@
       "ts_entrada": 1798264026651,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.01,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "TRUMP/USDT:USDT",
+      "par": "TRUMP/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1h",
+      "entrada": 0.7532,
+      "tp": 0.738136,
+      "sl": 0.7667576,
+      "riesgo_pct": 1.8000000000000078,
+      "ts_entrada": 1798265032246,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.09,
       "en_positivo": true
     }
   ]

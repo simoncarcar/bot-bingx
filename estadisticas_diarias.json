@@ -161,6 +161,22 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 1.49,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT:USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.05499,
+      "tp": 0.0538902,
+      "sl": 0.05597982,
+      "riesgo_pct": 1.8000000000000043,
+      "ts_entrada": 1798260445443,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

@@ -223,7 +223,7 @@
       "riesgo_pct": 1.8000000000000016,
       "ts_entrada": 1798262203168,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.2,
+      "max_favor_pct": 0.33,
       "en_positivo": true
     },
     {
@@ -239,7 +239,7 @@
       "riesgo_pct": 1.800000000000006,
       "ts_entrada": 1798262217583,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.35,
+      "max_favor_pct": 0.61,
       "en_positivo": true
     },
     {
@@ -319,8 +319,8 @@
       "riesgo_pct": 1.8000000000000078,
       "ts_entrada": 1798265032246,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.29,
-      "en_positivo": true
+      "max_favor_pct": 0.48,
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -353,6 +353,54 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 1.17,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "APT/USDT:USDT",
+      "par": "APT/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.3435,
+      "tp": 0.33663000000000004,
+      "sl": 0.349683,
+      "riesgo_pct": 1.799999999999998,
+      "ts_entrada": 1798271202609,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKYINN2USD/USDT:USDT",
+      "par": "NCSKYINN2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 20.04,
+      "tp": 19.6392,
+      "sl": 20.40072,
+      "riesgo_pct": 1.800000000000003,
+      "ts_entrada": 1798271232646,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "SKYAI/USDT:USDT",
+      "par": "SKYAI/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.09732,
+      "tp": 0.0992664,
+      "sl": 0.09472,
+      "riesgo_pct": 2.671598849157424,
+      "ts_entrada": 1798271272156,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

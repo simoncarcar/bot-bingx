@@ -464,7 +464,7 @@
       "ts_entrada": 1798273917226,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.41,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -592,7 +592,7 @@
       "ts_entrada": 1798279409095,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.11,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -928,7 +928,7 @@
       "ts_entrada": 1798290202581,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.02,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1136,7 +1136,7 @@
       "ts_entrada": 1798303597475,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.43,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1294,6 +1294,22 @@
       "sl": 0.179705,
       "riesgo_pct": 2.3130028267014615,
       "ts_entrada": 1798307286571,
+      "estado": "TP",
+      "max_favor_pct": 3.47,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKDAMD2USD/USDT:USDT",
+      "par": "NCSKDAMD2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 7.485,
+      "tp": 7.6347000000000005,
+      "sl": 7.35027,
+      "riesgo_pct": 1.800000000000003,
+      "ts_entrada": 1798308238634,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

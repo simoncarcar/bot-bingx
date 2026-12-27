@@ -303,7 +303,7 @@
       "riesgo_pct": 1.8000000000000047,
       "ts_entrada": 1798352199483,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.03,
+      "max_favor_pct": 1.27,
       "en_positivo": true
     },
     {
@@ -479,7 +479,7 @@
       "riesgo_pct": 1.800000000000004,
       "ts_entrada": 1798357594327,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.07,
+      "max_favor_pct": 0.08,
       "en_positivo": true
     },
     {
@@ -559,7 +559,7 @@
       "riesgo_pct": 1.8000000000000076,
       "ts_entrada": 1798360305398,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.41,
+      "max_favor_pct": 0.73,
       "en_positivo": true
     },
     {
@@ -1119,8 +1119,8 @@
       "riesgo_pct": 1.7999999999999923,
       "ts_entrada": 1798380201474,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.22,
-      "en_positivo": true
+      "max_favor_pct": 0.25,
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1263,7 +1263,7 @@
       "riesgo_pct": 1.800000000000006,
       "ts_entrada": 1798382792585,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.02,
+      "max_favor_pct": 0.03,
       "en_positivo": true
     },
     {
@@ -1295,7 +1295,7 @@
       "riesgo_pct": 1.800000000000004,
       "ts_entrada": 1798383805839,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.27,
+      "max_favor_pct": 0.4,
       "en_positivo": true
     },
     {
@@ -1328,6 +1328,38 @@
       "ts_entrada": 1798386483096,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.3,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NEAR/USDT:USDT",
+      "par": "NEAR/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 2.192,
+      "tp": 2.1481600000000003,
+      "sl": 2.231456,
+      "riesgo_pct": 1.7999999999999972,
+      "ts_entrada": 1798387328384,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "PUMP/USDT:USDT",
+      "par": "PUMP/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.003215,
+      "tp": 0.0032793,
+      "sl": 0.0031552887352856223,
+      "riesgo_pct": 1.857271064210813,
+      "ts_entrada": 1798387397464,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 3.45,
       "en_positivo": true
     }
   ]

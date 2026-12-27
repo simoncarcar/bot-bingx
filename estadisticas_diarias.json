@@ -431,7 +431,7 @@
       "riesgo_pct": 1.8000000000000058,
       "ts_entrada": 1798355799950,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.31,
+      "max_favor_pct": 0.32,
       "en_positivo": true
     },
     {
@@ -479,7 +479,7 @@
       "riesgo_pct": 1.800000000000004,
       "ts_entrada": 1798357594327,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.02,
+      "max_favor_pct": 0.03,
       "en_positivo": true
     },
     {
@@ -543,8 +543,8 @@
       "riesgo_pct": 1.800000000000003,
       "ts_entrada": 1798358633865,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.06,
-      "en_positivo": false
+      "max_favor_pct": 0.1,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -640,7 +640,7 @@
       "ts_entrada": 1798362991426,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.16,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -671,7 +671,7 @@
       "riesgo_pct": 1.8000000000000065,
       "ts_entrada": 1798364795563,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.9,
+      "max_favor_pct": 1.08,
       "en_positivo": true
     },
     {
@@ -687,7 +687,7 @@
       "riesgo_pct": 1.800000000000006,
       "ts_entrada": 1798366614169,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.5,
+      "max_favor_pct": 0.7,
       "en_positivo": true
     },
     {
@@ -751,7 +751,7 @@
       "riesgo_pct": 1.8000000000000027,
       "ts_entrada": 1798368393011,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.07,
+      "max_favor_pct": 0.19,
       "en_positivo": false
     },
     {
@@ -769,6 +769,22 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKAVGO2USD/USDT:USDT",
+      "par": "NCSKAVGO2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 399.08,
+      "tp": 407.0616,
+      "sl": 391.89655999999997,
+      "riesgo_pct": 1.8000000000000047,
+      "ts_entrada": 1798370241083,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.01,
+      "en_positivo": true
     }
   ]
 }

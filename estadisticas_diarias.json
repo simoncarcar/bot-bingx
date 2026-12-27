@@ -495,7 +495,7 @@
       "riesgo_pct": 1.8000000000000043,
       "ts_entrada": 1798357595541,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.86,
+      "max_favor_pct": 1.41,
       "en_positivo": true
     },
     {
@@ -625,6 +625,22 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "SUI/USDT:USDT",
+      "par": "SUI/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.5763,
+      "tp": 0.5878260000000001,
+      "sl": 0.5659266000000001,
+      "riesgo_pct": 1.799999999999996,
+      "ts_entrada": 1798362991426,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.07,
+      "en_positivo": true
     }
   ]
 }

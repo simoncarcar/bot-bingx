@@ -640,7 +640,7 @@
       "ts_entrada": 1798362991426,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.85,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1504,7 +1504,7 @@
       "ts_entrada": 1798394566462,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.02,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1551,7 +1551,7 @@
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798396345198,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.29,
+      "max_favor_pct": 0.37,
       "en_positivo": true
     },
     {
@@ -1566,6 +1566,38 @@
       "sl": 19.97388,
       "riesgo_pct": 1.7999999999999936,
       "ts_entrada": 1798396356760,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCO1OILBRENT2USD/USDT:USDT",
+      "par": "NCCO1OILBRENT2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 88.42,
+      "tp": 90.1884,
+      "sl": 86.82844,
+      "riesgo_pct": 1.8000000000000012,
+      "ts_entrada": 1798397239020,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "SKYAI/USDT:USDT",
+      "par": "SKYAI/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.10447,
+      "tp": 0.1065594,
+      "sl": 0.10190999999999999,
+      "riesgo_pct": 2.450464248109512,
+      "ts_entrada": 1798397266793,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

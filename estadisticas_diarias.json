@@ -16,7 +16,7 @@
       "ts_entrada": 1798340594159,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.13,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -96,7 +96,7 @@
       "ts_entrada": 1798340613074,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.26,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -159,8 +159,8 @@
       "riesgo_pct": 1.8000000000000065,
       "ts_entrada": 1798340637585,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.1,
-      "en_positivo": true
+      "max_favor_pct": 0.11,
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -208,7 +208,7 @@
       "ts_entrada": 1798346789357,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.48,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -238,6 +238,22 @@
       "sl": 691.0693,
       "riesgo_pct": 1.7999999999999965,
       "ts_entrada": 1798347762085,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "MAGMA/USDT:USDT",
+      "par": "MAGMA/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.36187,
+      "tp": 0.36910740000000003,
+      "sl": 0.3510139,
+      "riesgo_pct": 3.0000000000000098,
+      "ts_entrada": 1798349598455,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

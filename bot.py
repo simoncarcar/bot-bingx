@@ -722,14 +722,10 @@ if __name__ == "__main__":
     evaluar_operaciones_del_dia(stats)
 
     alertas_exch = []
-    alertas_exch.extend(escanear_futuros("bingx", "15m", stats))
-    alertas_exch.extend(escanear_futuros("bingx", "1h", stats))
-    alertas_exch = []
     alertas_exch.extend(escanear_giro_btc("bingx", "15m"))
     alertas_exch.extend(escanear_giro_btc("bingx", "1h"))
     alertas_exch.extend(escanear_futuros("bingx", "15m", stats))
     alertas_exch.extend(escanear_futuros("bingx", "1h", stats))
-
 
     if alertas_exch:
         for bloque in alertas_exch:
@@ -741,3 +737,4 @@ if __name__ == "__main__":
     evaluar_operaciones_del_dia(stats)
     verificar_y_enviar_reporte_diario(stats)
     guardar_json(STATS_FILE, stats)
+

@@ -464,7 +464,7 @@
       "ts_entrada": 1798357587654,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.98,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -640,7 +640,7 @@
       "ts_entrada": 1798362991426,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.16,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -654,6 +654,22 @@
       "sl": 1.41899,
       "riesgo_pct": 1.800000000000006,
       "ts_entrada": 1798363935485,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "TAO/USDT:USDT",
+      "par": "TAO/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 184.0,
+      "tp": 187.68,
+      "sl": 180.688,
+      "riesgo_pct": 1.8000000000000065,
+      "ts_entrada": 1798364795563,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

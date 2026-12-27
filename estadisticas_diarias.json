@@ -559,8 +559,8 @@
       "riesgo_pct": 1.8000000000000076,
       "ts_entrada": 1798360305398,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.28,
-      "en_positivo": false
+      "max_favor_pct": 0.41,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -624,7 +624,7 @@
       "ts_entrada": 1798361182053,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.02,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -720,7 +720,7 @@
       "ts_entrada": 1798366661694,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.16,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -799,7 +799,7 @@
       "riesgo_pct": 1.8000000000000012,
       "ts_entrada": 1798372935730,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.13,
       "en_positivo": false
     },
     {
@@ -926,7 +926,7 @@
       "sl": 812.40472,
       "riesgo_pct": 1.8000000000000043,
       "ts_entrada": 1798379193497,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.0,
       "en_positivo": false
     },
@@ -1231,7 +1231,7 @@
       "riesgo_pct": 1.7999999999999947,
       "ts_entrada": 1798381034788,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.18,
+      "max_favor_pct": 1.92,
       "en_positivo": true
     },
     {
@@ -1249,6 +1249,38 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCOGOLD2USD/USDT:USDT",
+      "par": "NCCOGOLD2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 3648.16,
+      "tp": 3721.1232,
+      "sl": 3582.4931199999996,
+      "riesgo_pct": 1.800000000000006,
+      "ts_entrada": 1798382792585,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.01,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "PUMP/USDT:USDT",
+      "par": "PUMP/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.003171,
+      "tp": 0.0032344200000000004,
+      "sl": 0.0031139220000000003,
+      "riesgo_pct": 1.7999999999999967,
+      "ts_entrada": 1798382814549,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.06,
+      "en_positivo": true
     }
   ]
 }

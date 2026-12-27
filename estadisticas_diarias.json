@@ -479,7 +479,7 @@
       "riesgo_pct": 1.800000000000004,
       "ts_entrada": 1798357594327,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.08,
+      "max_favor_pct": 0.09,
       "en_positivo": true
     },
     {
@@ -623,7 +623,7 @@
       "riesgo_pct": 1.8000000000000058,
       "ts_entrada": 1798361182053,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.04,
+      "max_favor_pct": 0.05,
       "en_positivo": true
     },
     {
@@ -1263,7 +1263,7 @@
       "riesgo_pct": 1.800000000000006,
       "ts_entrada": 1798382792585,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.03,
+      "max_favor_pct": 0.04,
       "en_positivo": true
     },
     {
@@ -1326,7 +1326,7 @@
       "sl": 0.008033539999999999,
       "riesgo_pct": 3.0000000000000084,
       "ts_entrada": 1798386483096,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.3,
       "en_positivo": false
     },
@@ -1360,6 +1360,38 @@
       "ts_entrada": 1798387397464,
       "estado": "EN_CURSO",
       "max_favor_pct": 3.45,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ORDI/USDT:USDT",
+      "par": "ORDI/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 2.262,
+      "tp": 2.30724,
+      "sl": 2.221284,
+      "riesgo_pct": 1.8000000000000085,
+      "ts_entrada": 1798388206890,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.18,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKIVV2USD/USDT:USDT",
+      "par": "NCSKIVV2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 741.54,
+      "tp": 756.3708,
+      "sl": 728.19228,
+      "riesgo_pct": 1.7999999999999974,
+      "ts_entrada": 1798388237209,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.01,
       "en_positivo": true
     }
   ]

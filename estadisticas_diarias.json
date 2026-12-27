@@ -160,7 +160,7 @@
       "ts_entrada": 1798340637585,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.42,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -303,7 +303,7 @@
       "riesgo_pct": 1.8000000000000047,
       "ts_entrada": 1798352199483,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.5,
+      "max_favor_pct": 1.75,
       "en_positivo": true
     },
     {
@@ -1424,7 +1424,23 @@
       "ts_entrada": 1798392833248,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.06,
-      "en_positivo": true
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "PUMP/USDT:USDT",
+      "par": "PUMP/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.003424,
+      "tp": 0.00349248,
+      "sl": 0.003347,
+      "riesgo_pct": 2.2488317757009293,
+      "ts_entrada": 1798393663032,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

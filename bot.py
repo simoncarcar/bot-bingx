@@ -588,6 +588,93 @@ def escanear_futuros(nombre_real, timeframe, stats):
     print(f"[{nombre_real}] Escaneo FUTUROS ({timeframe}) finalizado. Alertas: {len(alertas_bloque)}")
     return alertas_bloque
 
+def escanear_giro_btc(nombre_real, timeframe):
+    symbol = "BTC/USDT:USDT"
+    try:
+        exchange = crear_exchange(nombre_real, True)
+        if not exchange:
+            return []
+        ohlcv = obtener_velas_seguro(exchange, symbol, timeframe=timeframe, limit=230)
+        if not ohlcv or len(ohlcv) < 35:
+            return []
+
+        df = pd.DataFrame(ohlcv, columns=["timestamp", "open", "high", "low", "close", "volume"])
+        df = calcular_indicadores(df)
+    except Exception as e:
+        print(f"[{nombre_real}] Error leyendo BTC ({timeframe}): {e}")
+        return []
+
+    historial = cargar_json(HISTORIAL_FILE, {})
+    alertas_btc = []
+
+    v_viva = df.iloc[-1]
+    v = df.iloc[-2]
+    prev = df.iloc[-3]
+
+    umbral_brusco = 0.6 if timeframe == "15m" else 1.0
+    var_viva = ((v_viva["close"] - v_viva["open"]) / v_viva["open"]) * 100
+    var_cerrada = ((v["close"] - v["open"]) / v["open"]) * 100
+
+    # 1. Giro brusco (vela viva o última cerrada con volumen)
+    if abs(var_viva) >= umbral_brusco and v_viva["rvol"] >= 1.3:
+        var_brusca = var_viva
+        precio_brusco = v_viva["close"]
+    elif abs(var_cerrada) >= umbral_brusco and v["rvol"] >= 1.3:
+        var_brusca = var_cerrada
+        precio_brusco = v["close"]
+    else:
+        var_brusca = None
+        precio_brusco = None
+
+    if var_brusca is not None:
+        if var_brusca < 0:
+            clave = f"btc_giro_{timeframe}_BRUSCO_BAJA"
+            if not ya_alertado(historial, clave, 45):
+                msg = (
+                    f"🚨 <b>BTC GIRANDO A LA BAJA BRUSCAMENTE ({timeframe.upper()})</b>\n"
+                    f"Precio actual: <b>{precio_brusco:.6g}</b> ({var_brusca:+.2f}%)\n"
+                    f"🛑 <b>Evaluar cerrar LONGs y velas explosivas abiertas a 5x</b> o pasar el SL a entrada si ya avanzaron."
+                )
+                alertas_btc.append(msg)
+                historial[clave] = datetime.now(timezone.utc).isoformat()
+        else:
+            clave = f"btc_giro_{timeframe}_BRUSCO_ALZA"
+            if not ya_alertado(historial, clave, 45):
+                msg = (
+                    f"🚨 <b>BTC GIRANDO AL ALZA BRUSCAMENTE ({timeframe.upper()})</b>\n"
+                    f"Precio actual: <b>{precio_brusco:.6g}</b> ({var_brusca:+.2f}%)\n"
+                    f"🛑 <b>Evaluar cerrar SHORTs abiertos a 5x</b> o pasar el SL a entrada si ya avanzaron."
+                )
+                alertas_btc.append(msg)
+                historial[clave] = datetime.now(timezone.utc).isoformat()
+
+    # 2. Cambio normal (cruce de EMA10 y EMA30 en última vela cerrada)
+    cruce_baja = v["ema10"] < v["ema30"] and prev["ema10"] >= prev["ema30"]
+    cruce_alza = v["ema10"] > v["ema30"] and prev["ema10"] <= prev["ema30"]
+
+    if cruce_baja:
+        clave = f"btc_giro_{timeframe}_NORMAL_BAJA"
+        if not ya_alertado(historial, clave, 90):
+            msg = (
+                f"🧭 <b>BTC CAMBIANDO A LA BAJA ({timeframe.upper()})</b>\n"
+                f"Precio actual: <b>{v['close']:.6g}</b> ({var_cerrada:+.2f}%)\n"
+                f"⚠️ <b>Precaución:</b> si tenés <b>LONGs o velas explosivas abiertas a 5x</b>, ajustá el SL o protegé ganancias."
+            )
+            alertas_btc.append(msg)
+            historial[clave] = datetime.now(timezone.utc).isoformat()
+    elif cruce_alza:
+        clave = f"btc_giro_{timeframe}_NORMAL_ALZA"
+        if not ya_alertado(historial, clave, 90):
+            msg = (
+                f"🧭 <b>BTC CAMBIANDO AL ALZA ({timeframe.upper()})</b>\n"
+                f"Precio actual: <b>{v['close']:.6g}</b> ({var_cerrada:+.2f}%)\n"
+                f"⚠️ <b>Precaución:</b> si tenés <b>SHORTs abiertos a 5x</b>, ajustá el SL o protegé ganancias."
+            )
+            alertas_btc.append(msg)
+            historial[clave] = datetime.now(timezone.utc).isoformat()
+
+    guardar_json(HISTORIAL_FILE, historial)
+    return alertas_btc
 
 if __name__ == "__main__":
     stats = cargar_json(
@@ -603,6 +690,12 @@ if __name__ == "__main__":
     alertas_exch = []
     alertas_exch.extend(escanear_futuros("bingx", "15m", stats))
     alertas_exch.extend(escanear_futuros("bingx", "1h", stats))
+    alertas_exch = []
+    alertas_exch.extend(escanear_giro_btc("bingx", "15m"))
+    alertas_exch.extend(escanear_giro_btc("bingx", "1h"))
+    alertas_exch.extend(escanear_futuros("bingx", "15m", stats))
+    alertas_exch.extend(escanear_futuros("bingx", "1h", stats))
+
 
     if alertas_exch:
         for bloque in alertas_exch:

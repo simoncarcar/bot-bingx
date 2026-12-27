@@ -559,7 +559,7 @@
       "riesgo_pct": 1.8000000000000076,
       "ts_entrada": 1798360305398,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.05,
+      "max_favor_pct": 0.12,
       "en_positivo": false
     },
     {
@@ -639,8 +639,24 @@
       "riesgo_pct": 1.799999999999996,
       "ts_entrada": 1798362991426,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.07,
-      "en_positivo": true
+      "max_favor_pct": 0.16,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ICP/USDT:USDT",
+      "par": "ICP/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 1.445,
+      "tp": 1.4739,
+      "sl": 1.41899,
+      "riesgo_pct": 1.800000000000006,
+      "ts_entrada": 1798363935485,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

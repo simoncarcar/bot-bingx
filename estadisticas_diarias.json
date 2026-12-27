@@ -144,7 +144,7 @@
       "ts_entrada": 1798340635727,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.15,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -255,8 +255,24 @@
       "riesgo_pct": 3.0000000000000098,
       "ts_entrada": 1798349598455,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.03,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "HYPE/USDT:USDT",
+      "par": "HYPE/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 69.083,
+      "tp": 67.70134,
+      "sl": 70.326494,
+      "riesgo_pct": 1.7999999999999978,
+      "ts_entrada": 1798350375035,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.02,
+      "en_positivo": true
     }
   ]
 }

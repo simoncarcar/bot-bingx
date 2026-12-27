@@ -65,7 +65,25 @@ def cargar_json(ruta, default):
         return default
 
 
+def _fecha_reciente(valor_iso, ahora, limite):
+    try:
+        dt = datetime.fromisoformat(valor_iso)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return (ahora - dt) < limite
+    except Exception:
+        return False
+
+
 def guardar_json(ruta, data):
+    if ruta == HISTORIAL_FILE and isinstance(data, dict):
+        ahora = datetime.now(timezone.utc)
+        limite = timedelta(hours=48)
+        data = {
+            clave: valor_iso
+            for clave, valor_iso in data.items()
+            if _fecha_reciente(valor_iso, ahora, limite)
+        }
     with open(ruta, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
@@ -83,6 +101,21 @@ def ya_alertado(historial, clave, cooldown_min):
     except Exception:
         return False
 
+
+def podar_historial(historial, horas=48):
+    ahora = datetime.now(timezone.utc)
+    limite = timedelta(hours=horas)
+    limpio = {}
+    for clave, valor_iso in historial.items():
+        try:
+            dt = datetime.fromisoformat(valor_iso)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            if (ahora - dt) < limite:
+                limpio[clave] = valor_iso
+        except Exception:
+            continue
+    return limpio
 
 def etiqueta_commodity(par_limpio):
     base = par_limpio.split("/")[0].upper()
@@ -125,6 +158,7 @@ def crear_exchange(nombre_real, es_futuros=True):
             "options": {"defaultType": "swap" if es_futuros else "spot"},
         })
     return None
+    
 def obtener_top_pares(exchange):
     tickers = exchange.fetch_tickers()
     candidatos = []

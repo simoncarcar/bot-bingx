@@ -28,7 +28,7 @@ MIS_MONEDAS = {
     "DOT",
     "XRP",
     "SOL",
-    "LINK",
+    "LTC",
     "EDEN",
     "OPENEDEN",
 }

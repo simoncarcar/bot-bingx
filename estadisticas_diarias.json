@@ -15,7 +15,7 @@
       "riesgo_pct": 1.8000000000000047,
       "ts_entrada": 1798426915833,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.47,
+      "max_favor_pct": 1.62,
       "en_positivo": true
     },
     {
@@ -30,8 +30,8 @@
       "sl": 0.10099578000000001,
       "riesgo_pct": 1.8000000000000005,
       "ts_entrada": 1798426928209,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.82,
+      "estado": "TP",
+      "max_favor_pct": 3.44,
       "en_positivo": true
     },
     {
@@ -46,8 +46,8 @@
       "sl": 0.21876820000000002,
       "riesgo_pct": 1.8000000000000076,
       "ts_entrada": 1798426930066,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 0.65,
+      "estado": "TP",
+      "max_favor_pct": 2.19,
       "en_positivo": true
     },
     {
@@ -63,7 +63,7 @@
       "riesgo_pct": 1.7999999999999972,
       "ts_entrada": 1798426944795,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.91,
+      "max_favor_pct": 1.73,
       "en_positivo": true
     },
     {
@@ -78,8 +78,8 @@
       "sl": 1.421128,
       "riesgo_pct": 1.800000000000003,
       "ts_entrada": 1798426949366,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.07,
+      "estado": "TP",
+      "max_favor_pct": 2.51,
       "en_positivo": true
     },
     {
@@ -94,8 +94,8 @@
       "sl": 0.05031974,
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798426951223,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.21,
+      "estado": "TP",
+      "max_favor_pct": 2.25,
       "en_positivo": true
     },
     {
@@ -110,8 +110,8 @@
       "sl": 0.05300726,
       "riesgo_pct": 1.8000000000000043,
       "ts_entrada": 1798426956044,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.04,
+      "estado": "TP",
+      "max_favor_pct": 2.19,
       "en_positivo": true
     },
     {
@@ -126,8 +126,8 @@
       "sl": 0.4604414,
       "riesgo_pct": 1.8000000000000047,
       "ts_entrada": 1798426968386,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.5,
+      "estado": "TP",
+      "max_favor_pct": 2.98,
       "en_positivo": true
     },
     {
@@ -142,8 +142,8 @@
       "sl": 0.0772662,
       "riesgo_pct": 1.7999999999999974,
       "ts_entrada": 1798426969758,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.75,
+      "estado": "TP",
+      "max_favor_pct": 3.95,
       "en_positivo": true
     },
     {
@@ -174,8 +174,8 @@
       "sl": 0.338994,
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798428728633,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.59,
+      "estado": "TP",
+      "max_favor_pct": 3.09,
       "en_positivo": true
     },
     {
@@ -222,8 +222,8 @@
       "sl": 0.2378048,
       "riesgo_pct": 1.8000000000000036,
       "ts_entrada": 1798429601417,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 0.94,
+      "estado": "TP",
+      "max_favor_pct": 2.61,
       "en_positivo": true
     },
     {
@@ -238,8 +238,8 @@
       "sl": 186.89462,
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798429607972,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.15,
+      "estado": "TP",
+      "max_favor_pct": 2.45,
       "en_positivo": true
     },
     {
@@ -254,8 +254,8 @@
       "sl": 0.133358,
       "riesgo_pct": 1.7999999999999992,
       "ts_entrada": 1798429620297,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.45,
+      "estado": "TP",
+      "max_favor_pct": 2.6,
       "en_positivo": true
     },
     {
@@ -287,7 +287,7 @@
       "riesgo_pct": 1.7999999999999972,
       "ts_entrada": 1798429627079,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.03,
+      "max_favor_pct": 1.37,
       "en_positivo": true
     },
     {
@@ -318,8 +318,8 @@
       "sl": 182.82262,
       "riesgo_pct": 1.7999999999999985,
       "ts_entrada": 1798431384011,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.35,
+      "estado": "TP",
+      "max_favor_pct": 2.7,
       "en_positivo": true
     },
     {
@@ -335,7 +335,7 @@
       "riesgo_pct": 1.7999999999999967,
       "ts_entrada": 1798432311521,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.59,
+      "max_favor_pct": 1.81,
       "en_positivo": true
     },
     {
@@ -351,8 +351,8 @@
       "riesgo_pct": 1.8000000000000123,
       "ts_entrada": 1798432322756,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.16,
-      "en_positivo": false
+      "max_favor_pct": 0.9,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -366,8 +366,8 @@
       "sl": 0.06191476,
       "riesgo_pct": 1.8000000000000003,
       "ts_entrada": 1798432325723,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.1,
+      "estado": "TP",
+      "max_favor_pct": 2.71,
       "en_positivo": true
     },
     {
@@ -382,8 +382,8 @@
       "sl": 4.8446620000000005,
       "riesgo_pct": 1.8000000000000027,
       "ts_entrada": 1798432345440,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 0.65,
+      "estado": "TP",
+      "max_favor_pct": 2.04,
       "en_positivo": true
     },
     {
@@ -398,8 +398,8 @@
       "sl": 0.06584424,
       "riesgo_pct": 1.7999999999999954,
       "ts_entrada": 1798432353557,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.13,
+      "estado": "TP",
+      "max_favor_pct": 2.57,
       "en_positivo": true
     },
     {
@@ -415,7 +415,7 @@
       "riesgo_pct": 1.8000000000000016,
       "ts_entrada": 1798433242313,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.68,
+      "max_favor_pct": 1.34,
       "en_positivo": true
     },
     {
@@ -447,8 +447,8 @@
       "riesgo_pct": 1.7999999999999985,
       "ts_entrada": 1798435015366,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.38,
-      "en_positivo": false
+      "max_favor_pct": 1.13,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -479,7 +479,7 @@
       "riesgo_pct": 1.7999999999999943,
       "ts_entrada": 1798436857155,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.71,
+      "max_favor_pct": 1.45,
       "en_positivo": true
     },
     {
@@ -510,9 +510,9 @@
       "sl": 36.94322,
       "riesgo_pct": 1.799999999999993,
       "ts_entrada": 1798439516094,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 0.19,
-      "en_positivo": false
+      "estado": "TP",
+      "max_favor_pct": 2.34,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -527,8 +527,8 @@
       "riesgo_pct": 1.8000000000000067,
       "ts_entrada": 1798439541032,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.22,
-      "en_positivo": false
+      "max_favor_pct": 1.41,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -543,7 +543,7 @@
       "riesgo_pct": 1.8000000000000078,
       "ts_entrada": 1798439550638,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.14,
+      "max_favor_pct": 0.79,
       "en_positivo": true
     },
     {
@@ -559,7 +559,7 @@
       "riesgo_pct": 1.799999999999999,
       "ts_entrada": 1798440416087,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.22,
+      "max_favor_pct": 1.21,
       "en_positivo": true
     },
     {
@@ -575,7 +575,7 @@
       "riesgo_pct": 1.8000000000000003,
       "ts_entrada": 1798440426470,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.07,
+      "max_favor_pct": 1.61,
       "en_positivo": true
     },
     {
@@ -592,6 +592,38 @@
       "ts_entrada": 1798441365693,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.05,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "DOGE/USDT:USDT",
+      "par": "DOGE/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.04714,
+      "tp": 0.0461972,
+      "sl": 0.04798852,
+      "riesgo_pct": 1.7999999999999967,
+      "ts_entrada": 1798442198844,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.38,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "WLFI/USDT:USDT",
+      "par": "WLFI/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.006245,
+      "tp": 0.0061201,
+      "sl": 0.00635741,
+      "riesgo_pct": 1.8000000000000047,
+      "ts_entrada": 1798442246248,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.11,
       "en_positivo": true
     }
   ]

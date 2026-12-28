@@ -489,6 +489,7 @@ def verificar_y_enviar_reporte_diario(stats):
     enviar_telegram(msg)
     stats["ultimo_reporte"] = fecha_hoy
     stats["operaciones"] = []
+    
 def escanear_futuros(nombre_real, timeframe, stats):
     cooldown_min = 180 if timeframe == "15m" else 240
 
@@ -515,8 +516,10 @@ def escanear_futuros(nombre_real, timeframe, stats):
             df = calcular_indicadores(df)
 
             par_limpio = symbol.replace(":USDT", "")
+            base = par_limpio.split("/")[0].upper()
+            es_fav = base in MIS_MONEDAS
             prefijo_comm = etiqueta_commodity(par_limpio)
-            if not prefijo_comm and es_grafico_electrocardiograma(df):
+            if not prefijo_comm and not es_fav and es_grafico_electrocardiograma(df):
                 continue
 
             v = df.iloc[-2]
@@ -531,7 +534,8 @@ def escanear_futuros(nombre_real, timeframe, stats):
                 and cuerpo_v_pct <= max_dist_ema10
             )
             adx_ok = v["adx"] > 15 and v["adx"] > prev["adx"]
-            vol_ok = v["rvol"] >= 0.9
+            rvol_min = 0.65 if es_fav else 0.9
+            vol_ok = v["rvol"] >= rvol_min
 
             vela_actual = df.iloc[-1]
             cuerpo_pct = ((vela_actual["close"] - vela_actual["open"]) / vela_actual["open"]) * 100
@@ -566,7 +570,11 @@ def escanear_futuros(nombre_real, timeframe, stats):
                         "VELA EXPLOSIVA", "LONG", timeframe, precio_vivo, tp_pump, sl_pump
                     )
 
-            emas_bull = precio > v["ema200"] and precio > v["ema10"] and v["ema10"] > v["ema30"]
+            emas_bull = (
+                precio > v["ema10"] and v["ema10"] > v["ema30"]
+                if es_fav
+                else precio > v["ema200"] and precio > v["ema10"] and v["ema10"] > v["ema30"]
+            )
             sqz_bull = v["sqz_val"] > prev["sqz_val"] and prev["sqz_val"] <= prev2["sqz_val"]
             rsi_bull = 45 <= v["rsi"] <= 72
 
@@ -590,7 +598,11 @@ def escanear_futuros(nombre_real, timeframe, stats):
                         "LONG", "LONG", timeframe, precio, tp, sl
                     )
 
-            emas_bear = precio < v["ema200"] and precio < v["ema10"] and v["ema10"] < v["ema30"]
+            emas_bear = (
+                precio < v["ema10"] and v["ema10"] < v["ema30"]
+                if es_fav
+                else precio < v["ema200"] and precio < v["ema10"] and v["ema10"] < v["ema30"]
+            )
             sqz_bear = v["sqz_val"] < prev["sqz_val"] and prev["sqz_val"] >= prev2["sqz_val"]
             rsi_bear = 28 <= v["rsi"] <= 55
 

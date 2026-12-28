@@ -239,8 +239,8 @@
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798429607972,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.13,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -286,6 +286,22 @@
       "sl": 5.9553e-05,
       "riesgo_pct": 1.7999999999999972,
       "ts_entrada": 1798429627079,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSISP5002USD/USDT:USDT",
+      "par": "NCSISP5002USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 7408.7,
+      "tp": 7556.874,
+      "sl": 7275.3434,
+      "riesgo_pct": 1.800000000000001,
+      "ts_entrada": 1798430599977,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

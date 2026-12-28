@@ -655,7 +655,7 @@
       "riesgo_pct": 1.8000000000000023,
       "ts_entrada": 1798443160779,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.08,
+      "max_favor_pct": 1.19,
       "en_positivo": true
     },
     {
@@ -687,8 +687,8 @@
       "riesgo_pct": 1.8000000000000054,
       "ts_entrada": 1798443985297,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.06,
-      "en_positivo": false
+      "max_favor_pct": 0.1,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -894,6 +894,54 @@
       "sl": 0.01036700528386374,
       "riesgo_pct": 2.2387108862301814,
       "ts_entrada": 1798459369918,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.59,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCOGOLD2USD/USDT:USDT",
+      "par": "NCCOGOLD2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 3600.28,
+      "tp": 3528.2744000000002,
+      "sl": 3665.0850400000004,
+      "riesgo_pct": 1.8000000000000052,
+      "ts_entrada": 1798460189905,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.03,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "XAUT/USDT:USDT",
+      "par": "XAUT/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 3580.79,
+      "tp": 3509.1742,
+      "sl": 3645.24422,
+      "riesgo_pct": 1.8000000000000023,
+      "ts_entrada": 1798460227043,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.03,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKSPY2USD/USDT:USDT",
+      "par": "NCSKSPY2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 736.33,
+      "tp": 721.6034000000001,
+      "sl": 749.5839400000001,
+      "riesgo_pct": 1.8000000000000076,
+      "ts_entrada": 1798460250506,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

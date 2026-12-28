@@ -608,7 +608,7 @@
       "ts_entrada": 1798442198844,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.98,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -880,7 +880,7 @@
       "ts_entrada": 1798458416230,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.8,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -991,7 +991,7 @@
       "riesgo_pct": 1.800000000000009,
       "ts_entrada": 1798462974918,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.83,
+      "max_favor_pct": 0.92,
       "en_positivo": true
     },
     {
@@ -1007,7 +1007,7 @@
       "riesgo_pct": 1.8000000000000047,
       "ts_entrada": 1798466546998,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.01,
+      "max_favor_pct": 0.04,
       "en_positivo": true
     },
     {
@@ -1023,7 +1023,7 @@
       "riesgo_pct": 1.8000000000000123,
       "ts_entrada": 1798466549071,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.16,
       "en_positivo": false
     },
     {
@@ -1073,6 +1073,22 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "RUNE/USDT:USDT",
+      "par": "RUNE/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1h",
+      "entrada": 0.4696,
+      "tp": 0.460208,
+      "sl": 0.48274880000000003,
+      "riesgo_pct": 2.8000000000000034,
+      "ts_entrada": 1798467471546,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.15,
+      "en_positivo": true
     }
   ]
 }

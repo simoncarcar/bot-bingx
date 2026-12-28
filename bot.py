@@ -518,6 +518,8 @@ def escanear_futuros(nombre_real, timeframe, stats):
             par_limpio = symbol.replace(":USDT", "")
             base = par_limpio.split("/")[0].upper()
             es_fav = base in MIS_MONEDAS
+            cooldown_par = (45 if timeframe == "15m" else 55) if es_fav else cooldown_min
+
             prefijo_comm = etiqueta_commodity(par_limpio)
             if not prefijo_comm and not es_fav and es_grafico_electrocardiograma(df):
                 continue
@@ -575,12 +577,16 @@ def escanear_futuros(nombre_real, timeframe, stats):
                 if es_fav
                 else precio > v["ema200"] and precio > v["ema10"] and v["ema10"] > v["ema30"]
             )
-            sqz_bull = v["sqz_val"] > prev["sqz_val"] and prev["sqz_val"] <= prev2["sqz_val"]
+            sqz_bull = (
+                v["sqz_val"] > prev["sqz_val"]
+                if es_fav
+                else v["sqz_val"] > prev["sqz_val"] and prev["sqz_val"] <= prev2["sqz_val"]
+            )
             rsi_bull = 45 <= v["rsi"] <= 72
 
             if emas_bull and sqz_bull and adx_ok and vol_ok and rsi_bull and no_extendida:
                 clave = f"futuros_{timeframe}_{par_limpio}_LONG"
-                if not ya_alertado(historial, clave, cooldown_min) and posicionamiento_ok(exchange, symbol, "LONG"):
+                if not ya_alertado(historial, clave, cooldown_par) and posicionamiento_ok(exchange, symbol, "LONG"):
                     sl_dist_pct = min(max((v["atr"] * 1.5) / precio, 0.018), 0.028)
                     sl = precio * (1 - sl_dist_pct)
                     tp = precio * (1 + 0.020)
@@ -603,12 +609,16 @@ def escanear_futuros(nombre_real, timeframe, stats):
                 if es_fav
                 else precio < v["ema200"] and precio < v["ema10"] and v["ema10"] < v["ema30"]
             )
-            sqz_bear = v["sqz_val"] < prev["sqz_val"] and prev["sqz_val"] >= prev2["sqz_val"]
+            sqz_bear = (
+                v["sqz_val"] < prev["sqz_val"]
+                if es_fav
+                else v["sqz_val"] < prev["sqz_val"] and prev["sqz_val"] >= prev2["sqz_val"]
+            )
             rsi_bear = 28 <= v["rsi"] <= 55
 
             if emas_bear and sqz_bear and adx_ok and vol_ok and rsi_bear and no_extendida:
                 clave = f"futuros_{timeframe}_{par_limpio}_SHORT"
-                if not ya_alertado(historial, clave, cooldown_min) and posicionamiento_ok(exchange, symbol, "SHORT"):
+                if not ya_alertado(historial, clave, cooldown_par) and posicionamiento_ok(exchange, symbol, "SHORT"):
                     sl_dist_pct = min(max((v["atr"] * 1.5) / precio, 0.018), 0.028)
                     sl = precio * (1 + sl_dist_pct)
                     tp = precio * (1 - 0.020)
@@ -633,6 +643,7 @@ def escanear_futuros(nombre_real, timeframe, stats):
     guardar_json(HISTORIAL_FILE, historial)
     print(f"[{nombre_real}] Escaneo FUTUROS ({timeframe}) finalizado. Alertas: {len(alertas_bloque)}")
     return alertas_bloque
+
 
 def escanear_giro_btc(nombre_real, timeframe):
     symbol = "BTC/USDT:USDT"

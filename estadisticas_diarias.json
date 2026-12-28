@@ -704,7 +704,7 @@
       "ts_entrada": 1798443989675,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.91,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -752,7 +752,7 @@
       "ts_entrada": 1798445812987,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.7,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -830,6 +830,22 @@
       "sl": 388.96761999999995,
       "riesgo_pct": 1.7999999999999947,
       "ts_entrada": 1798450351474,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.11,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKMU2USD/USDT:USDT",
+      "par": "NCSKMU2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 733.03,
+      "tp": 718.3693999999999,
+      "sl": 746.2245399999999,
+      "riesgo_pct": 1.7999999999999947,
+      "ts_entrada": 1798451236126,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

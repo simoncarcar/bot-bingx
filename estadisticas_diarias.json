@@ -127,7 +127,7 @@
       "riesgo_pct": 1.8000000000000012,
       "ts_entrada": 1798515153442,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.03,
+      "max_favor_pct": 0.23,
       "en_positivo": true
     },
     {
@@ -495,7 +495,7 @@
       "riesgo_pct": 1.8000000000000043,
       "ts_entrada": 1798524134720,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.03,
       "en_positivo": false
     },
     {
@@ -511,8 +511,40 @@
       "riesgo_pct": 1.799999999999999,
       "ts_entrada": 1798527874262,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.38,
+      "max_favor_pct": 0.67,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKIVV2USD/USDT:USDT",
+      "par": "NCSKIVV2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 743.59,
+      "tp": 758.4618,
+      "sl": 730.20538,
+      "riesgo_pct": 1.8000000000000054,
+      "ts_entrada": 1798529568030,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.01,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT:USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.04936,
+      "tp": 0.0503472,
+      "sl": 0.048310000000000006,
+      "riesgo_pct": 2.1272285251215464,
+      "ts_entrada": 1798529674492,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

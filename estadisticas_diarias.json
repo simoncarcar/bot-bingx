@@ -335,8 +335,8 @@
       "riesgo_pct": 1.80000000000001,
       "ts_entrada": 1798518722726,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.05,
-      "en_positivo": false
+      "max_favor_pct": 0.13,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -398,7 +398,7 @@
       "sl": 0.48324219999999996,
       "riesgo_pct": 1.8000000000000054,
       "ts_entrada": 1798519609400,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.55,
       "en_positivo": false
     },
@@ -542,7 +542,7 @@
       "sl": 7.34996,
       "riesgo_pct": 1.8000000000000071,
       "ts_entrada": 1798526847401,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.76,
       "en_positivo": false
     },
@@ -783,7 +783,7 @@
       "riesgo_pct": 2.878190851464795,
       "ts_entrada": 1798534502321,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.24,
+      "max_favor_pct": 0.55,
       "en_positivo": false
     },
     {
@@ -815,8 +815,8 @@
       "riesgo_pct": 1.8000000000000023,
       "ts_entrada": 1798535000211,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.02,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -831,7 +831,7 @@
       "riesgo_pct": 1.8000000000000012,
       "ts_entrada": 1798535002787,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.11,
+      "max_favor_pct": 0.17,
       "en_positivo": true
     },
     {
@@ -863,8 +863,8 @@
       "riesgo_pct": 1.7999999999999967,
       "ts_entrada": 1798536736454,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.15,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -880,7 +880,39 @@
       "ts_entrada": 1798536816991,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.4,
-      "en_positivo": true
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "SOL/USDT:USDT",
+      "par": "SOL/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 59.752,
+      "tp": 58.556960000000004,
+      "sl": 60.827536,
+      "riesgo_pct": 1.7999999999999992,
+      "ts_entrada": 1798537590257,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "DOGE/USDT:USDT",
+      "par": "DOGE/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.04685,
+      "tp": 0.045913,
+      "sl": 0.0476933,
+      "riesgo_pct": 1.799999999999996,
+      "ts_entrada": 1798537608508,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

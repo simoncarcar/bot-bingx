@@ -335,7 +335,7 @@
       "riesgo_pct": 1.80000000000001,
       "ts_entrada": 1798518722726,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.05,
       "en_positivo": false
     },
     {
@@ -849,6 +849,38 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "DYM/USDT:USDT",
+      "par": "DYM/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.00823,
+      "tp": 0.008065399999999999,
+      "sl": 0.00837814,
+      "riesgo_pct": 1.7999999999999967,
+      "ts_entrada": 1798536736454,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "SKYAI/USDT:USDT",
+      "par": "SKYAI/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.04793,
+      "tp": 0.048888600000000004,
+      "sl": 0.0464921,
+      "riesgo_pct": 2.999999999999998,
+      "ts_entrada": 1798536816991,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.4,
+      "en_positivo": true
     }
   ]
 }

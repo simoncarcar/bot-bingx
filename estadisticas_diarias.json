@@ -335,7 +335,7 @@
       "riesgo_pct": 1.80000000000001,
       "ts_entrada": 1798518722726,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.13,
+      "max_favor_pct": 0.3,
       "en_positivo": true
     },
     {
@@ -1055,7 +1055,7 @@
       "riesgo_pct": 1.8000000000000027,
       "ts_entrada": 1798542205387,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.16,
+      "max_favor_pct": 0.17,
       "en_positivo": false
     },
     {
@@ -1087,7 +1087,7 @@
       "riesgo_pct": 1.8000000000000052,
       "ts_entrada": 1798543055195,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.15,
+      "max_favor_pct": 1.59,
       "en_positivo": true
     },
     {
@@ -1152,7 +1152,7 @@
       "ts_entrada": 1798545810642,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.16,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1167,7 +1167,7 @@
       "riesgo_pct": 1.80000000000001,
       "ts_entrada": 1798545820116,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.45,
+      "max_favor_pct": 0.54,
       "en_positivo": true
     },
     {
@@ -1183,8 +1183,24 @@
       "riesgo_pct": 2.800000000000004,
       "ts_entrada": 1798545875949,
       "estado": "EN_CURSO",
-      "max_favor_pct": 2.71,
+      "max_favor_pct": 4.83,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT:USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.05191,
+      "tp": 0.0529482,
+      "sl": 0.050714999999999996,
+      "riesgo_pct": 2.3020612598728603,
+      "ts_entrada": 1798548559603,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

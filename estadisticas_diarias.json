@@ -1,5 +1,54 @@
 {
   "fecha_activa": "2026-12-28",
   "ultimo_reporte": "2026-12-28",
-  "operaciones": []
+  "operaciones": [
+    {
+      "exchange": "bingx",
+      "symbol": "ADA/USDT:USDT",
+      "par": "ADA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.1241,
+      "tp": 0.126582,
+      "sl": 0.1218662,
+      "riesgo_pct": 1.8000000000000065,
+      "ts_entrada": 1798512400965,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "INIT/USDT:USDT",
+      "par": "INIT/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.1629,
+      "tp": 0.15964199999999998,
+      "sl": 0.1661242518141046,
+      "riesgo_pct": 1.9792828815866181,
+      "ts_entrada": 1798512427512,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "AXIS/USDT:USDT",
+      "par": "AXIS/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.08068,
+      "tp": 0.08229360000000001,
+      "sl": 0.079045,
+      "riesgo_pct": 2.0265245413981128,
+      "ts_entrada": 1798512504944,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    }
+  ]
 }

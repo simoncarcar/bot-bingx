@@ -255,8 +255,8 @@
       "riesgo_pct": 1.8000000000000078,
       "ts_entrada": 1798516999376,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.03,
-      "en_positivo": false
+      "max_favor_pct": 0.07,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -303,8 +303,8 @@
       "riesgo_pct": 1.800000000000004,
       "ts_entrada": 1798518707397,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.1,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -350,6 +350,70 @@
       "sl": 0.0002643544,
       "riesgo_pct": 1.8000000000000003,
       "ts_entrada": 1798518735348,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ZEC/USDT:USDT",
+      "par": "ZEC/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 828.76,
+      "tp": 845.3352,
+      "sl": 813.84232,
+      "riesgo_pct": 1.8000000000000023,
+      "ts_entrada": 1798519592253,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ADA/USDT:USDT",
+      "par": "ADA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.1252,
+      "tp": 0.127704,
+      "sl": 0.1229464,
+      "riesgo_pct": 1.8000000000000065,
+      "ts_entrada": 1798519603934,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.16,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "RUNE/USDT:USDT",
+      "par": "RUNE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.4921,
+      "tp": 0.501942,
+      "sl": 0.48324219999999996,
+      "riesgo_pct": 1.8000000000000054,
+      "ts_entrada": 1798519609400,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "APT/USDT:USDT",
+      "par": "APT/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.3343,
+      "tp": 0.340986,
+      "sl": 0.3282826,
+      "riesgo_pct": 1.800000000000002,
+      "ts_entrada": 1798519619207,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

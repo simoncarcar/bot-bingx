@@ -48,7 +48,7 @@
       "ts_entrada": 1798514199735,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.76,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -336,7 +336,7 @@
       "ts_entrada": 1798518722726,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.13,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -960,7 +960,7 @@
       "ts_entrada": 1798541196682,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.41,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -992,7 +992,7 @@
       "ts_entrada": 1798542128837,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.24,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1056,7 +1056,7 @@
       "ts_entrada": 1798542205387,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.16,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1072,7 +1072,7 @@
       "ts_entrada": 1798542207224,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.21,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1087,7 +1087,7 @@
       "riesgo_pct": 1.8000000000000052,
       "ts_entrada": 1798543055195,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.21,
+      "max_favor_pct": 1.15,
       "en_positivo": true
     },
     {
@@ -1152,7 +1152,7 @@
       "ts_entrada": 1798545810642,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.16,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1167,7 +1167,7 @@
       "riesgo_pct": 1.80000000000001,
       "ts_entrada": 1798545820116,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.31,
+      "max_favor_pct": 0.45,
       "en_positivo": true
     },
     {
@@ -1183,7 +1183,7 @@
       "riesgo_pct": 2.800000000000004,
       "ts_entrada": 1798545875949,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.47,
+      "max_favor_pct": 2.71,
       "en_positivo": true
     }
   ]

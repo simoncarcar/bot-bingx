@@ -943,7 +943,7 @@
       "riesgo_pct": 1.8000000000000058,
       "ts_entrada": 1798539449757,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.05,
+      "max_favor_pct": 1.1,
       "en_positivo": true
     },
     {
@@ -1008,7 +1008,7 @@
       "ts_entrada": 1798542129672,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.19,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1104,7 +1104,7 @@
       "ts_entrada": 1798545779729,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.29,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1215,7 +1215,7 @@
       "riesgo_pct": 1.7999999999999985,
       "ts_entrada": 1798549411500,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.35,
+      "max_favor_pct": 0.39,
       "en_positivo": true
     },
     {
@@ -1232,7 +1232,7 @@
       "ts_entrada": 1798549479842,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.05,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1263,7 +1263,7 @@
       "riesgo_pct": 1.800000000000003,
       "ts_entrada": 1798552000491,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.05,
       "en_positivo": false
     },
     {
@@ -1294,8 +1294,88 @@
       "sl": 1.8536991,
       "riesgo_pct": 2.9999999999999982,
       "ts_entrada": 1798552079007,
+      "estado": "TP",
+      "max_favor_pct": 33.51,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "WLD/USDT:USDT",
+      "par": "WLD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.2391,
+      "tp": 0.234318,
+      "sl": 0.2434038,
+      "riesgo_pct": 1.7999999999999985,
+      "ts_entrada": 1798552949978,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.52,
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "FET/USDT:USDT",
+      "par": "FET/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.07306,
+      "tp": 0.0715988,
+      "sl": 0.07437508,
+      "riesgo_pct": 1.799999999999995,
+      "ts_entrada": 1798552989189,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.26,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "BTC/USDT:USDT",
+      "par": "BTC/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1h",
+      "entrada": 48240.6,
+      "tp": 47275.788,
+      "sl": 49108.9308,
+      "riesgo_pct": 1.8000000000000071,
+      "ts_entrada": 1798553022735,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ETH/USDT:USDT",
+      "par": "ETH/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1h",
+      "entrada": 1546.39,
+      "tp": 1515.4622000000002,
+      "sl": 1574.22502,
+      "riesgo_pct": 1.799999999999999,
+      "ts_entrada": 1798553023704,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "XMR/USDT:USDT",
+      "par": "XMR/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 395.72,
+      "tp": 403.6344,
+      "sl": 388.59704,
+      "riesgo_pct": 1.8000000000000085,
+      "ts_entrada": 1798553086582,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.3,
       "en_positivo": true
     }
   ]

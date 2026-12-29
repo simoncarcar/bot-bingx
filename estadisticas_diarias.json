@@ -733,7 +733,7 @@
       "tp": 3699.7338,
       "sl": 3561.90058,
       "riesgo_pct": 1.8000000000000016,
-      "ts_entrada": 1798533992122,
+      "ts_entrada": 1798534461741,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
@@ -749,7 +749,7 @@
       "tp": 43.8192,
       "sl": 42.18672,
       "riesgo_pct": 1.7999999999999996,
-      "ts_entrada": 1798533995842,
+      "ts_entrada": 1798534465090,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
@@ -765,7 +765,23 @@
       "tp": 3680.6394,
       "sl": 3543.51754,
       "riesgo_pct": 1.7999999999999996,
-      "ts_entrada": 1798534032137,
+      "ts_entrada": 1798534497307,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "AIOT/USDT:USDT",
+      "par": "AIOT/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.05837,
+      "tp": 0.0595374,
+      "sl": 0.05669,
+      "riesgo_pct": 2.878190851464795,
+      "ts_entrada": 1798534502321,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

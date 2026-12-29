@@ -62,7 +62,7 @@
       "sl": 0.234698,
       "riesgo_pct": 1.8000000000000003,
       "ts_entrada": 1798514209617,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.71,
       "en_positivo": false
     },
@@ -495,7 +495,7 @@
       "riesgo_pct": 1.8000000000000043,
       "ts_entrada": 1798524134720,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.28,
+      "max_favor_pct": 0.43,
       "en_positivo": true
     },
     {
@@ -558,7 +558,7 @@
       "sl": 730.20538,
       "riesgo_pct": 1.8000000000000054,
       "ts_entrada": 1798529568030,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.4,
       "en_positivo": true
     },
@@ -591,7 +591,7 @@
       "riesgo_pct": 1.8000000000000067,
       "ts_entrada": 1798530061969,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.54,
+      "max_favor_pct": 0.63,
       "en_positivo": true
     },
     {
@@ -625,6 +625,54 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "BTC/USDT:USDT",
+      "par": "BTC/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 48600.3,
+      "tp": 47628.294,
+      "sl": 49475.1054,
+      "riesgo_pct": 1.7999999999999947,
+      "ts_entrada": 1798530388834,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ETH/USDT:USDT",
+      "par": "ETH/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 1558.6,
+      "tp": 1527.4279999999999,
+      "sl": 1586.6548,
+      "riesgo_pct": 1.8000000000000076,
+      "ts_entrada": 1798530389577,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKBE2USD/USDT:USDT",
+      "par": "NCSKBE2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 217.22,
+      "tp": 221.5644,
+      "sl": 213.31004,
+      "riesgo_pct": 1.8000000000000058,
+      "ts_entrada": 1798530440476,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.12,
+      "en_positivo": true
     }
   ]
 }

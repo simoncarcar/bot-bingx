@@ -336,7 +336,7 @@
       "ts_entrada": 1798518722726,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.83,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -927,7 +927,7 @@
       "riesgo_pct": 1.8000000000000003,
       "ts_entrada": 1798538580067,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.9,
+      "max_favor_pct": 0.91,
       "en_positivo": true
     },
     {
@@ -943,7 +943,7 @@
       "riesgo_pct": 1.8000000000000058,
       "ts_entrada": 1798539449757,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.4,
+      "max_favor_pct": 1.48,
       "en_positivo": true
     },
     {
@@ -1168,7 +1168,7 @@
       "ts_entrada": 1798545820116,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.68,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1263,7 +1263,7 @@
       "riesgo_pct": 1.800000000000003,
       "ts_entrada": 1798552000491,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.08,
+      "max_favor_pct": 0.13,
       "en_positivo": false
     },
     {
@@ -1279,7 +1279,7 @@
       "riesgo_pct": 1.8000000000000016,
       "ts_entrada": 1798552036916,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.14,
+      "max_favor_pct": 1.2,
       "en_positivo": true
     },
     {
@@ -1343,7 +1343,7 @@
       "riesgo_pct": 1.8000000000000071,
       "ts_entrada": 1798553022735,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.17,
       "en_positivo": false
     },
     {
@@ -1359,7 +1359,7 @@
       "riesgo_pct": 1.799999999999999,
       "ts_entrada": 1798553023704,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.01,
+      "max_favor_pct": 0.25,
       "en_positivo": false
     },
     {
@@ -1391,8 +1391,8 @@
       "riesgo_pct": 1.7999999999999992,
       "ts_entrada": 1798554723445,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.01,
-      "en_positivo": false
+      "max_favor_pct": 0.08,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1455,8 +1455,8 @@
       "riesgo_pct": 1.800000000000006,
       "ts_entrada": 1798555602614,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.14,
-      "en_positivo": false
+      "max_favor_pct": 0.19,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1486,8 +1486,8 @@
       "sl": 0.05256576,
       "riesgo_pct": 2.8000000000000003,
       "ts_entrada": 1798555663893,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 0.06,
+      "estado": "TP",
+      "max_favor_pct": 2.14,
       "en_positivo": false
     },
     {
@@ -1503,8 +1503,8 @@
       "riesgo_pct": 1.8000000000000016,
       "ts_entrada": 1798556581383,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.03,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1535,7 +1535,7 @@
       "riesgo_pct": 1.799999999999998,
       "ts_entrada": 1798556620165,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.07,
+      "max_favor_pct": 0.44,
       "en_positivo": true
     },
     {
@@ -1569,6 +1569,38 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.38,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "RUNE/USDT:USDT",
+      "par": "RUNE/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.4775,
+      "tp": 0.46795,
+      "sl": 0.486095,
+      "riesgo_pct": 1.800000000000004,
+      "ts_entrada": 1798557434448,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ENSO/USDT:USDT",
+      "par": "ENSO/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.3089,
+      "tp": 0.302722,
+      "sl": 0.3144602,
+      "riesgo_pct": 1.8000000000000047,
+      "ts_entrada": 1798557468462,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

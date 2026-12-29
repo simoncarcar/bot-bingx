@@ -96,7 +96,7 @@
       "ts_entrada": 1798515121505,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.26,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -128,7 +128,7 @@
       "ts_entrada": 1798515153442,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.03,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -494,6 +494,22 @@
       "sl": 40.32298,
       "riesgo_pct": 1.8000000000000043,
       "ts_entrada": 1798524134720,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT:USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.0473,
+      "tp": 0.048246000000000004,
+      "sl": 0.04641144967130055,
+      "riesgo_pct": 1.878541921140489,
+      "ts_entrada": 1798525977930,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

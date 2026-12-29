@@ -496,7 +496,7 @@
       "ts_entrada": 1798524134720,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.5,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -607,7 +607,7 @@
       "riesgo_pct": 1.8000000000000054,
       "ts_entrada": 1798530106165,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.08,
       "en_positivo": false
     },
     {
@@ -640,7 +640,7 @@
       "ts_entrada": 1798530388834,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.68,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -656,7 +656,7 @@
       "ts_entrada": 1798530389577,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.87,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -688,7 +688,7 @@
       "ts_entrada": 1798531329385,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.18,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -704,7 +704,7 @@
       "ts_entrada": 1798531408819,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.17,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -719,8 +719,56 @@
       "riesgo_pct": 1.799999999999996,
       "ts_entrada": 1798532236244,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.04,
-      "en_positivo": true
+      "max_favor_pct": 0.11,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCOGOLD2USD/USDT:USDT",
+      "par": "NCCOGOLD2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 3627.19,
+      "tp": 3699.7338,
+      "sl": 3561.90058,
+      "riesgo_pct": 1.8000000000000016,
+      "ts_entrada": 1798533992122,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCOXAG2USD/USDT:USDT",
+      "par": "NCCOXAG2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 42.96,
+      "tp": 43.8192,
+      "sl": 42.18672,
+      "riesgo_pct": 1.7999999999999996,
+      "ts_entrada": 1798533995842,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "XAUT/USDT:USDT",
+      "par": "XAUT/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 3608.47,
+      "tp": 3680.6394,
+      "sl": 3543.51754,
+      "riesgo_pct": 1.7999999999999996,
+      "ts_entrada": 1798534032137,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

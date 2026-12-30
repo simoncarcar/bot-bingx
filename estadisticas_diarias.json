@@ -15,7 +15,7 @@
       "riesgo_pct": 1.7999999999999932,
       "ts_entrada": 1798601553941,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.6,
+      "max_favor_pct": 1.89,
       "en_positivo": true
     },
     {
@@ -207,7 +207,7 @@
       "riesgo_pct": 1.800000000000002,
       "ts_entrada": 1798607804717,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.83,
+      "max_favor_pct": 1.15,
       "en_positivo": true
     },
     {
@@ -272,7 +272,7 @@
       "ts_entrada": 1798607862098,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.22,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -287,7 +287,7 @@
       "riesgo_pct": 1.8000000000000005,
       "ts_entrada": 1798607866873,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.03,
+      "max_favor_pct": 0.04,
       "en_positivo": true
     },
     {
@@ -303,7 +303,7 @@
       "riesgo_pct": 2.7534120947294705,
       "ts_entrada": 1798607883509,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.51,
+      "max_favor_pct": 1.3,
       "en_positivo": true
     },
     {
@@ -319,7 +319,7 @@
       "riesgo_pct": 1.8000000000000065,
       "ts_entrada": 1798608709612,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.22,
       "en_positivo": false
     },
     {
@@ -351,7 +351,7 @@
       "riesgo_pct": 1.800000000000002,
       "ts_entrada": 1798608725692,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.13,
       "en_positivo": false
     },
     {
@@ -366,6 +366,70 @@
       "sl": 0.1220626,
       "riesgo_pct": 1.8000000000000005,
       "ts_entrada": 1798608743191,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.4,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "BTC/USDT:USDT",
+      "par": "BTC/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 48663.3,
+      "tp": 49636.566000000006,
+      "sl": 47787.3606,
+      "riesgo_pct": 1.8000000000000058,
+      "ts_entrada": 1798609594163,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCO7241NATGAS2USD/USDT:USDT",
+      "par": "NCCO7241NATGAS2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 2.778,
+      "tp": 2.72244,
+      "sl": 2.828004,
+      "riesgo_pct": 1.7999999999999978,
+      "ts_entrada": 1798609641187,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.18,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCFXEUR2PLN/USDT:USDT",
+      "par": "NCFXEUR2PLN/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 4.43029,
+      "tp": 4.3416842,
+      "sl": 4.510035220000001,
+      "riesgo_pct": 1.800000000000009,
+      "ts_entrada": 1798609642898,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "STRK/USDT:USDT",
+      "par": "STRK/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.06534,
+      "tp": 0.06664679999999999,
+      "sl": 0.063445,
+      "riesgo_pct": 2.9002142638506183,
+      "ts_entrada": 1798609672323,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

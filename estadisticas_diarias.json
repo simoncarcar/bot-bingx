@@ -142,9 +142,25 @@
       "sl": 5.66868,
       "riesgo_pct": 3.000000000000002,
       "ts_entrada": 1798606082102,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "estado": "TP",
+      "max_favor_pct": 6.96,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKNTSK2USD/USDT:USDT",
+      "par": "NCSKNTSK2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 41.48,
+      "tp": 42.309599999999996,
+      "sl": 40.73336,
+      "riesgo_pct": 1.7999999999999985,
+      "ts_entrada": 1798606975798,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.39,
+      "en_positivo": true
     }
   ]
 }

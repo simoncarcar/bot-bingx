@@ -2032,7 +2032,7 @@
       "ts_entrada": 1798636637868,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.1,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -3185,6 +3185,38 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "BTC/USDT:USDT",
+      "par": "BTC/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 49560.0,
+      "tp": 50551.200000000004,
+      "sl": 48667.92,
+      "riesgo_pct": 1.8000000000000036,
+      "ts_entrada": 1798669835703,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.21,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "XRP/USDT:USDT",
+      "par": "XRP/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.7535,
+      "tp": 0.76857,
+      "sl": 0.739937,
+      "riesgo_pct": 1.7999999999999992,
+      "ts_entrada": 1798669840713,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.11,
+      "en_positivo": true
     }
   ]
 }

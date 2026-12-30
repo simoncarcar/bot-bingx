@@ -159,7 +159,7 @@
       "riesgo_pct": 1.7999999999999985,
       "ts_entrada": 1798606975798,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.87,
+      "max_favor_pct": 1.01,
       "en_positivo": true
     },
     {
@@ -575,7 +575,7 @@
       "riesgo_pct": 1.80000000000001,
       "ts_entrada": 1798612344631,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.03,
+      "max_favor_pct": 0.08,
       "en_positivo": true
     },
     {
@@ -686,6 +686,54 @@
       "sl": 0.5182013999999999,
       "riesgo_pct": 1.8000000000000047,
       "ts_entrada": 1798614262796,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.13,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "RUNE/USDT:USDT",
+      "par": "RUNE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.4895,
+      "tp": 0.49929,
+      "sl": 0.480689,
+      "riesgo_pct": 1.8000000000000027,
+      "ts_entrada": 1798615016968,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "JOE/USDT:USDT",
+      "par": "JOE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.01732,
+      "tp": 0.0176664,
+      "sl": 0.017008239999999997,
+      "riesgo_pct": 1.8000000000000071,
+      "ts_entrada": 1798615028670,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "KERNEL/USDT:USDT",
+      "par": "KERNEL/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.04318,
+      "tp": 0.042316400000000004,
+      "sl": 0.04395724,
+      "riesgo_pct": 1.7999999999999965,
+      "ts_entrada": 1798615054276,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

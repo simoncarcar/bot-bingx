@@ -334,7 +334,7 @@
       "sl": 0.7461236,
       "riesgo_pct": 1.8000000000000043,
       "ts_entrada": 1798608712193,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.0,
       "en_positivo": false
     },
@@ -368,7 +368,7 @@
       "ts_entrada": 1798608743191,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.93,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -384,7 +384,7 @@
       "ts_entrada": 1798609594163,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.15,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -608,7 +608,7 @@
       "ts_entrada": 1798613193127,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.67,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -656,7 +656,7 @@
       "ts_entrada": 1798614222891,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.71,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -752,7 +752,7 @@
       "ts_entrada": 1798616792854,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.17,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -816,7 +816,7 @@
       "ts_entrada": 1798616807177,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.7,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -912,7 +912,7 @@
       "ts_entrada": 1798616826103,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.85,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -974,7 +974,7 @@
       "sl": 0.0004432748,
       "riesgo_pct": 1.8000000000000016,
       "ts_entrada": 1798616849519,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.95,
       "en_positivo": false
     },
@@ -1056,7 +1056,7 @@
       "ts_entrada": 1798617850059,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.51,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1168,7 +1168,7 @@
       "ts_entrada": 1798620413854,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.77,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1344,7 +1344,7 @@
       "ts_entrada": 1798625005867,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.58,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1376,7 +1376,7 @@
       "ts_entrada": 1798625021098,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.85,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1808,7 +1808,7 @@
       "ts_entrada": 1798632217275,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.17,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1968,7 +1968,7 @@
       "ts_entrada": 1798635815185,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.16,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -2031,7 +2031,7 @@
       "riesgo_pct": 1.7999999999999972,
       "ts_entrada": 1798636637868,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.02,
+      "max_favor_pct": 0.05,
       "en_positivo": true
     },
     {
@@ -2222,7 +2222,7 @@
       "sl": 7.4288300000000005,
       "riesgo_pct": 1.7999999999999985,
       "ts_entrada": 1798641148312,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.2,
       "en_positivo": false
     },
@@ -2334,8 +2334,8 @@
       "sl": 98.09448,
       "riesgo_pct": 1.8000000000000052,
       "ts_entrada": 1798642069229,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.85,
+      "estado": "TP",
+      "max_favor_pct": 2.22,
       "en_positivo": true
     },
     {
@@ -2416,7 +2416,7 @@
       "ts_entrada": 1798642999853,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.17,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -2447,7 +2447,7 @@
       "riesgo_pct": 1.8000000000000047,
       "ts_entrada": 1798643002438,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.57,
+      "max_favor_pct": 0.6,
       "en_positivo": true
     },
     {
@@ -2527,7 +2527,7 @@
       "riesgo_pct": 1.8000000000000058,
       "ts_entrada": 1798643052405,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.26,
+      "max_favor_pct": 1.4,
       "en_positivo": true
     },
     {
@@ -2591,7 +2591,7 @@
       "riesgo_pct": 1.8000000000000012,
       "ts_entrada": 1798646544531,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.72,
+      "max_favor_pct": 0.85,
       "en_positivo": true
     },
     {
@@ -2607,7 +2607,7 @@
       "riesgo_pct": 1.799999999999998,
       "ts_entrada": 1798646548352,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.36,
+      "max_favor_pct": 0.43,
       "en_positivo": true
     },
     {
@@ -2639,7 +2639,7 @@
       "riesgo_pct": 1.8000000000000067,
       "ts_entrada": 1798646684332,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.16,
+      "max_favor_pct": 0.21,
       "en_positivo": true
     },
     {
@@ -2655,7 +2655,7 @@
       "riesgo_pct": 1.8000000000000027,
       "ts_entrada": 1798646686384,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.34,
+      "max_favor_pct": 0.59,
       "en_positivo": true
     },
     {
@@ -2687,7 +2687,7 @@
       "riesgo_pct": 1.8000000000000016,
       "ts_entrada": 1798647416830,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.04,
+      "max_favor_pct": 0.07,
       "en_positivo": true
     },
     {
@@ -2703,7 +2703,39 @@
       "riesgo_pct": 1.800000000000004,
       "ts_entrada": 1798647428259,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.01,
+      "max_favor_pct": 0.04,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCO1OILWTI2USD/USDT:USDT",
+      "par": "NCCO1OILWTI2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 76.84,
+      "tp": 75.3032,
+      "sl": 78.22312000000001,
+      "riesgo_pct": 1.8000000000000067,
+      "ts_entrada": 1798649226440,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "LTC/USDT:USDT",
+      "par": "LTC/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 39.65,
+      "tp": 38.857,
+      "sl": 40.3637,
+      "riesgo_pct": 1.8000000000000076,
+      "ts_entrada": 1798649240506,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.15,
       "en_positivo": true
     }
   ]

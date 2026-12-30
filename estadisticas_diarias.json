@@ -1,21 +1,21 @@
 {
-  "fecha_activa": "2026-12-29",
+  "fecha_activa": "2026-12-30",
   "ultimo_reporte": "2026-12-29",
   "operaciones": [
     {
       "exchange": "bingx",
-      "symbol": "BNB/USDT:USDT",
-      "par": "BNB/USDT",
-      "tipo": "SHORT",
-      "lado": "SHORT",
+      "symbol": "JOE/USDT:USDT",
+      "par": "JOE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
       "timeframe": "15m",
-      "entrada": 455.61,
-      "tp": 446.4978,
-      "sl": 463.81098000000003,
-      "riesgo_pct": 1.8000000000000034,
-      "ts_entrada": 1798598791449,
+      "entrada": 0.01692,
+      "tp": 0.0172584,
+      "sl": 0.016615440000000002,
+      "riesgo_pct": 1.7999999999999932,
+      "ts_entrada": 1798601553941,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.27,
+      "max_favor_pct": 0.0,
       "en_positivo": false
     }
   ]

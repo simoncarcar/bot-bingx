@@ -448,7 +448,7 @@
       "ts_entrada": 1798700669222,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.69,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -479,7 +479,7 @@
       "riesgo_pct": 1.7999999999999972,
       "ts_entrada": 1798704127257,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.13,
+      "max_favor_pct": 0.22,
       "en_positivo": false
     },
     {
@@ -592,7 +592,7 @@
       "ts_entrada": 1798705970396,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.68,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -879,7 +879,7 @@
       "riesgo_pct": 1.7999999999999985,
       "ts_entrada": 1798711346483,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.16,
       "en_positivo": false
     },
     {
@@ -894,6 +894,22 @@
       "sl": 0.1269726,
       "riesgo_pct": 1.8000000000000058,
       "ts_entrada": 1798711425393,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.31,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCFXUSD2CHF/USDT:USDT",
+      "par": "NCFXUSD2CHF/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.8722,
+      "tp": 0.889644,
+      "sl": 0.8565003999999999,
+      "riesgo_pct": 1.800000000000004,
+      "ts_entrada": 1798712252755,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

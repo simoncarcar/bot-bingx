@@ -1905,6 +1905,38 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCO1OILBRENT2USD/USDT:USDT",
+      "par": "NCCO1OILBRENT2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 90.55,
+      "tp": 92.361,
+      "sl": 88.92009999999999,
+      "riesgo_pct": 1.8000000000000071,
+      "ts_entrada": 1798759023805,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "BANANA/USDT:USDT",
+      "par": "BANANA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 4.542,
+      "tp": 4.63284,
+      "sl": 4.414823999999999,
+      "riesgo_pct": 2.800000000000009,
+      "ts_entrada": 1798759030015,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.35,
+      "en_positivo": true
     }
   ]
 }

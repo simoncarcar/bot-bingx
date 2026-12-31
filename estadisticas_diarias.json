@@ -16,7 +16,7 @@
       "ts_entrada": 1798686163249,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.51,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -63,7 +63,7 @@
       "riesgo_pct": 1.8000000000000071,
       "ts_entrada": 1798686226452,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.69,
+      "max_favor_pct": 0.73,
       "en_positivo": true
     },
     {
@@ -143,8 +143,8 @@
       "riesgo_pct": 2.081010881231256,
       "ts_entrada": 1798689830715,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.15,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -158,6 +158,22 @@
       "sl": 0.6946668,
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798690649607,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.04,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "DYDX/USDT:USDT",
+      "par": "DYDX/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.05596,
+      "tp": 0.057079200000000004,
+      "sl": 0.054952720000000004,
+      "riesgo_pct": 1.7999999999999985,
+      "ts_entrada": 1798692412212,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

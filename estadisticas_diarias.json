@@ -2032,7 +2032,7 @@
       "ts_entrada": 1798636637868,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.1,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -2366,7 +2366,7 @@
       "sl": 86.57072000000001,
       "riesgo_pct": 1.8000000000000027,
       "ts_entrada": 1798642964354,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.96,
       "en_positivo": false
     },
@@ -2718,7 +2718,7 @@
       "sl": 78.22312000000001,
       "riesgo_pct": 1.8000000000000067,
       "ts_entrada": 1798649226440,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.68,
       "en_positivo": false
     },
@@ -3360,7 +3360,7 @@
       "ts_entrada": 1798672646095,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.05,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -3599,7 +3599,7 @@
       "riesgo_pct": 1.800000000000004,
       "ts_entrada": 1798677129646,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.77,
+      "max_favor_pct": 1.87,
       "en_positivo": true
     },
     {
@@ -3679,7 +3679,7 @@
       "riesgo_pct": 1.8000000000000023,
       "ts_entrada": 1798679043312,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.03,
+      "max_favor_pct": 1.05,
       "en_positivo": true
     },
     {
@@ -3695,7 +3695,39 @@
       "riesgo_pct": 1.8257928622897008,
       "ts_entrada": 1798679072683,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.6,
+      "max_favor_pct": 1.11,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKANTHROPIC2USD/USDT:USDT",
+      "par": "NCSKANTHROPIC2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 155.69,
+      "tp": 158.8038,
+      "sl": 152.88757999999999,
+      "riesgo_pct": 1.8000000000000078,
+      "ts_entrada": 1798679797198,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.26,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "GRAMTON/USDT:USDT",
+      "par": "GRAMTON/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.7018,
+      "tp": 0.715836,
+      "sl": 0.6891676,
+      "riesgo_pct": 1.7999999999999985,
+      "ts_entrada": 1798679843688,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.44,
       "en_positivo": true
     }
   ]

@@ -272,7 +272,7 @@
       "ts_entrada": 1798694252306,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.67,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1808,7 +1808,7 @@
       "ts_entrada": 1798743839857,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.8,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1888,6 +1888,22 @@
       "ts_entrada": 1798754627019,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.08,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "QNT/USDT:USDT",
+      "par": "QNT/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 115.06,
+      "tp": 117.36120000000001,
+      "sl": 112.98892000000001,
+      "riesgo_pct": 1.7999999999999956,
+      "ts_entrada": 1798758203588,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
       "en_positivo": false
     }
   ]

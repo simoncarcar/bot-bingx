@@ -272,7 +272,7 @@
       "ts_entrada": 1798694252306,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.67,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1872,6 +1872,22 @@
       "ts_entrada": 1798753713060,
       "estado": "EN_CURSO",
       "max_favor_pct": 3.46,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ADA/USDT:USDT",
+      "par": "ADA/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1h",
+      "entrada": 0.1238,
+      "tp": 0.12132399999999999,
+      "sl": 0.12602839999999998,
+      "riesgo_pct": 1.7999999999999932,
+      "ts_entrada": 1798754627019,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.08,
       "en_positivo": true
     }
   ]

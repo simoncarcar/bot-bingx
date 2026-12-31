@@ -16,7 +16,7 @@
       "ts_entrada": 1798686163249,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.99,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -94,8 +94,8 @@
       "sl": 0.0063427380000000005,
       "riesgo_pct": 1.7999999999999967,
       "ts_entrada": 1798688849332,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.8,
+      "estado": "TP",
+      "max_favor_pct": 2.94,
       "en_positivo": false
     },
     {
@@ -223,7 +223,7 @@
       "riesgo_pct": 1.7999999999999992,
       "ts_entrada": 1798693428201,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.48,
+      "max_favor_pct": 0.53,
       "en_positivo": true
     },
     {
@@ -271,7 +271,7 @@
       "riesgo_pct": 1.8000000000000065,
       "ts_entrada": 1798694252306,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.59,
+      "max_favor_pct": 1.1,
       "en_positivo": true
     },
     {
@@ -286,6 +286,54 @@
       "sl": 0.0170377,
       "riesgo_pct": 1.8000000000000083,
       "ts_entrada": 1798695164806,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.75,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "SOL/USDT:USDT",
+      "par": "SOL/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 61.313,
+      "tp": 62.539260000000006,
+      "sl": 60.209366,
+      "riesgo_pct": 1.7999999999999992,
+      "ts_entrada": 1798697007827,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.09,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "XRP/USDT:USDT",
+      "par": "XRP/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.7684,
+      "tp": 0.783768,
+      "sl": 0.7545687999999999,
+      "riesgo_pct": 1.8000000000000058,
+      "ts_entrada": 1798697011232,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.03,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "LTC/USDT:USDT",
+      "par": "LTC/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 41.43,
+      "tp": 42.2586,
+      "sl": 40.68426,
+      "riesgo_pct": 1.7999999999999947,
+      "ts_entrada": 1798697020731,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

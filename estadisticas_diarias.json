@@ -2032,7 +2032,7 @@
       "ts_entrada": 1798636637868,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.1,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -3680,7 +3680,7 @@
       "ts_entrada": 1798679043312,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.05,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -3696,7 +3696,7 @@
       "ts_entrada": 1798679072683,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.11,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -3728,6 +3728,38 @@
       "ts_entrada": 1798679843688,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.44,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ETH/USDT:USDT",
+      "par": "ETH/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 1635.16,
+      "tp": 1667.8632,
+      "sl": 1605.72712,
+      "riesgo_pct": 1.800000000000004,
+      "ts_entrada": 1798681597901,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.06,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "LTC/USDT:USDT",
+      "par": "LTC/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 40.97,
+      "tp": 41.7894,
+      "sl": 40.23254,
+      "riesgo_pct": 1.7999999999999967,
+      "ts_entrada": 1798681614226,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
       "en_positivo": false
     }
   ]

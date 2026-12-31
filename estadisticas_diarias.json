@@ -448,7 +448,7 @@
       "ts_entrada": 1798700669222,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.69,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -592,7 +592,7 @@
       "ts_entrada": 1798705970396,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.68,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -638,7 +638,7 @@
       "sl": 35.029379999999996,
       "riesgo_pct": 1.7999999999999992,
       "ts_entrada": 1798706801372,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.87,
       "en_positivo": false
     },
@@ -862,6 +862,38 @@
       "sl": 837.54932,
       "riesgo_pct": 1.7999999999999947,
       "ts_entrada": 1798709580862,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "TIA/USDT:USDT",
+      "par": "TIA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.2539,
+      "tp": 0.25897800000000004,
+      "sl": 0.24932980000000002,
+      "riesgo_pct": 1.7999999999999985,
+      "ts_entrada": 1798711346483,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ADA/USDT:USDT",
+      "par": "ADA/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.1293,
+      "tp": 0.131886,
+      "sl": 0.1269726,
+      "riesgo_pct": 1.8000000000000058,
+      "ts_entrada": 1798711425393,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

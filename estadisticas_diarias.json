@@ -15,7 +15,7 @@
       "riesgo_pct": 1.7999999999999943,
       "ts_entrada": 1798686163249,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.13,
+      "max_favor_pct": 0.26,
       "en_positivo": true
     },
     {
@@ -47,8 +47,8 @@
       "riesgo_pct": 1.8441046903703886,
       "ts_entrada": 1798686221317,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.31,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -63,8 +63,8 @@
       "riesgo_pct": 1.8000000000000071,
       "ts_entrada": 1798686226452,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.07,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -79,8 +79,24 @@
       "riesgo_pct": 2.090882560956271,
       "ts_entrada": 1798686237187,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.07,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ZK/USDT:USDT",
+      "par": "ZK/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.006459,
+      "tp": 0.006588180000000001,
+      "sl": 0.0063427380000000005,
+      "riesgo_pct": 1.7999999999999967,
+      "ts_entrada": 1798688849332,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.23,
+      "en_positivo": true
     }
   ]
 }

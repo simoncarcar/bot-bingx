@@ -31,8 +31,24 @@
       "riesgo_pct": 1.800000000000001,
       "ts_entrada": 1798773419153,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.07,
-      "en_positivo": false
+      "max_favor_pct": 0.19,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "PEOPLE/USDT:USDT",
+      "par": "PEOPLE/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 0.004427,
+      "tp": 0.00451554,
+      "sl": 0.00434703138830144,
+      "riesgo_pct": 1.8063838197099713,
+      "ts_entrada": 1798776230021,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.09,
+      "en_positivo": true
     }
   ]
 }

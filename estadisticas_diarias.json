@@ -271,7 +271,7 @@
       "riesgo_pct": 1.8000000000000023,
       "ts_entrada": 1798791440500,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.68,
+      "max_favor_pct": 0.86,
       "en_positivo": true
     },
     {
@@ -464,7 +464,7 @@
       "ts_entrada": 1798799512778,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.99,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -720,7 +720,7 @@
       "ts_entrada": 1798808608956,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.63,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -991,8 +991,8 @@
       "riesgo_pct": 1.799999999999998,
       "ts_entrada": 1798814810314,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.22,
-      "en_positivo": false
+      "max_favor_pct": 0.36,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1007,8 +1007,8 @@
       "riesgo_pct": 1.7999999999999956,
       "ts_entrada": 1798815803970,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.11,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1023,8 +1023,8 @@
       "riesgo_pct": 1.7999999999999965,
       "ts_entrada": 1798815810430,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.3,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1072,6 +1072,22 @@
       "ts_entrada": 1798816613846,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.18,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "BTC/USDT:USDT",
+      "par": "BTC/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 48901.0,
+      "tp": 47922.979999999996,
+      "sl": 49781.218,
+      "riesgo_pct": 1.8000000000000016,
+      "ts_entrada": 1798817522499,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.05,
       "en_positivo": true
     }
   ]

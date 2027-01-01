@@ -1,21 +1,37 @@
 {
-  "fecha_activa": "2026-12-31",
+  "fecha_activa": "2027-01-01",
   "ultimo_reporte": "2026-12-31",
   "operaciones": [
     {
       "exchange": "bingx",
-      "symbol": "NCCO7241NATGAS2USD/USDT:USDT",
-      "par": "NCCO7241NATGAS2USD/USDT",
-      "tipo": "SHORT",
-      "lado": "SHORT",
+      "symbol": "SOL/USDT:USDT",
+      "par": "SOL/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
       "timeframe": "15m",
-      "entrada": 2.682,
-      "tp": 2.62836,
-      "sl": 2.730276,
-      "riesgo_pct": 1.7999999999999996,
-      "ts_entrada": 1798771639844,
+      "entrada": 60.07,
+      "tp": 61.2714,
+      "sl": 58.98874,
+      "riesgo_pct": 1.8000000000000005,
+      "ts_entrada": 1798773384967,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.07,
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "MEW/USDT:USDT",
+      "par": "MEW/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.0002686,
+      "tp": 0.00027397200000000004,
+      "sl": 0.0002637652,
+      "riesgo_pct": 1.800000000000001,
+      "ts_entrada": 1798773419153,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
       "en_positivo": false
     }
   ]

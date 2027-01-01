@@ -1808,7 +1808,7 @@
       "ts_entrada": 1798743839857,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.8,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1856,7 +1856,7 @@
       "ts_entrada": 1798752755452,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.55,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -1969,6 +1969,22 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.12,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "BANANA/USDT:USDT",
+      "par": "BANANA/USDT",
+      "tipo": "VELA EXPLOSIVA",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 4.908,
+      "tp": 5.00616,
+      "sl": 4.819656,
+      "riesgo_pct": 1.800000000000004,
+      "ts_entrada": 1798765350128,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 1.71,
+      "en_positivo": true
     }
   ]
 }

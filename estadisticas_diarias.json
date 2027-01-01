@@ -97,6 +97,22 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "COMP/USDT:USDT",
+      "par": "COMP/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 10.03,
+      "tp": 9.8294,
+      "sl": 10.21054,
+      "riesgo_pct": 1.800000000000006,
+      "ts_entrada": 1798781535448,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

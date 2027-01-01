@@ -1,5 +1,22 @@
 {
   "fecha_activa": "2026-12-31",
   "ultimo_reporte": "2026-12-31",
-  "operaciones": []
+  "operaciones": [
+    {
+      "exchange": "bingx",
+      "symbol": "NCCO7241NATGAS2USD/USDT:USDT",
+      "par": "NCCO7241NATGAS2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 2.682,
+      "tp": 2.62836,
+      "sl": 2.730276,
+      "riesgo_pct": 1.7999999999999996,
+      "ts_entrada": 1798771639844,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    }
+  ]
 }

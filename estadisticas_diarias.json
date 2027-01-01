@@ -15,7 +15,7 @@
       "riesgo_pct": 1.8000000000000005,
       "ts_entrada": 1798773384967,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.01,
+      "max_favor_pct": 0.07,
       "en_positivo": false
     },
     {
@@ -32,7 +32,7 @@
       "ts_entrada": 1798773419153,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.19,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -47,8 +47,8 @@
       "riesgo_pct": 1.8063838197099713,
       "ts_entrada": 1798776321010,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.07,
-      "en_positivo": false
+      "max_favor_pct": 0.41,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -145,6 +145,38 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "DOT/USDT:USDT",
+      "par": "DOT/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.5293,
+      "tp": 0.539886,
+      "sl": 0.5197726,
+      "riesgo_pct": 1.7999999999999932,
+      "ts_entrada": 1798785121563,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.19,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "WLFI/USDT:USDT",
+      "par": "WLFI/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 0.006468,
+      "tp": 0.00659736,
+      "sl": 0.006351575999999999,
+      "riesgo_pct": 1.800000000000006,
+      "ts_entrada": 1798785150019,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.11,
+      "en_positivo": true
     }
   ]
 }

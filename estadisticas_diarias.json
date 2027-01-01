@@ -671,7 +671,7 @@
       "riesgo_pct": 1.7999999999999967,
       "ts_entrada": 1798805833998,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.21,
+      "max_favor_pct": 1.49,
       "en_positivo": true
     },
     {
@@ -688,7 +688,7 @@
       "ts_entrada": 1798808570387,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.35,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -703,7 +703,7 @@
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798808576403,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.27,
+      "max_favor_pct": 0.28,
       "en_positivo": true
     },
     {
@@ -976,7 +976,7 @@
       "ts_entrada": 1798814808240,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.38,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1056,7 +1056,7 @@
       "ts_entrada": 1798815837833,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.27,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -1167,7 +1167,7 @@
       "riesgo_pct": 1.9630396441990696,
       "ts_entrada": 1798821247549,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.68,
+      "max_favor_pct": 1.72,
       "en_positivo": true
     },
     {
@@ -1310,7 +1310,7 @@
       "sl": 0.3327998,
       "riesgo_pct": 1.8000000000000003,
       "ts_entrada": 1798823865565,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.5,
       "en_positivo": false
     },
@@ -1391,7 +1391,7 @@
       "riesgo_pct": 1.7999999999999943,
       "ts_entrada": 1798830202709,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.15,
+      "max_favor_pct": 0.32,
       "en_positivo": true
     },
     {
@@ -1438,6 +1438,22 @@
       "sl": 0.0037240476,
       "riesgo_pct": 1.8000000000000043,
       "ts_entrada": 1798831069450,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "LTC/USDT:USDT",
+      "par": "LTC/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "1h",
+      "entrada": 40.57,
+      "tp": 41.3814,
+      "sl": 39.83974,
+      "riesgo_pct": 1.800000000000003,
+      "ts_entrada": 1798833800909,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

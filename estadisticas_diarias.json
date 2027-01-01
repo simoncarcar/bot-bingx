@@ -32,7 +32,7 @@
       "ts_entrada": 1798773419153,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.19,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -48,6 +48,22 @@
       "ts_entrada": 1798776321010,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.07,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "NCCOGOLD2USD/USDT:USDT",
+      "par": "NCCOGOLD2USD/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 3585.21,
+      "tp": 3656.9142,
+      "sl": 3520.67622,
+      "riesgo_pct": 1.8000000000000058,
+      "ts_entrada": 1798777916892,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
       "en_positivo": true
     }
   ]

@@ -192,7 +192,7 @@
       "ts_entrada": 1798785982881,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.09,
-      "en_positivo": true
+      "en_positivo": false
     }
   ]
 }

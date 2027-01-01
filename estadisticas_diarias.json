@@ -46,7 +46,7 @@
       "sl": 0.00434703138830144,
       "riesgo_pct": 1.8063838197099713,
       "ts_entrada": 1798776321010,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.72,
       "en_positivo": false
     },
@@ -272,7 +272,7 @@
       "ts_entrada": 1798791440500,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.68,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -399,7 +399,7 @@
       "riesgo_pct": 1.8000000000000034,
       "ts_entrada": 1798796794449,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.28,
+      "max_favor_pct": 0.69,
       "en_positivo": true
     },
     {
@@ -559,7 +559,7 @@
       "riesgo_pct": 1.7999999999999932,
       "ts_entrada": 1798803150174,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.17,
+      "max_favor_pct": 0.27,
       "en_positivo": true
     },
     {
@@ -862,7 +862,7 @@
       "sl": 60.030642,
       "riesgo_pct": 1.7999999999999998,
       "ts_entrada": 1798811189297,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.0,
       "en_positivo": false
     },
@@ -943,8 +943,8 @@
       "riesgo_pct": 1.799999999999998,
       "ts_entrada": 1798813027752,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.09,
-      "en_positivo": false
+      "max_favor_pct": 0.33,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -959,8 +959,40 @@
       "riesgo_pct": 1.8000000000000054,
       "ts_entrada": 1798813910663,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.51,
+      "max_favor_pct": 0.63,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "TAO/USDT:USDT",
+      "par": "TAO/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 153.61,
+      "tp": 150.5378,
+      "sl": 156.37498000000002,
+      "riesgo_pct": 1.8000000000000054,
+      "ts_entrada": 1798814808240,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "1000PEPE/USDT:USDT",
+      "par": "1000PEPE/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.0036665,
+      "tp": 0.00359317,
+      "sl": 0.003732497,
+      "riesgo_pct": 1.799999999999998,
+      "ts_entrada": 1798814810314,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

@@ -975,7 +975,7 @@
       "riesgo_pct": 1.8000000000000054,
       "ts_entrada": 1798814808240,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.36,
+      "max_favor_pct": 0.4,
       "en_positivo": true
     },
     {
@@ -1359,8 +1359,24 @@
       "riesgo_pct": 1.8000000000000071,
       "ts_entrada": 1798827435603,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.17,
-      "en_positivo": true
+      "max_favor_pct": 0.23,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "BLUR/USDT:USDT",
+      "par": "BLUR/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.00279,
+      "tp": 0.0027342,
+      "sl": 0.00284022,
+      "riesgo_pct": 1.8000000000000043,
+      "ts_entrada": 1798829208183,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

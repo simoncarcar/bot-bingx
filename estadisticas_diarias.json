@@ -113,6 +113,22 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "LTC/USDT:USDT",
+      "par": "LTC/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 39.54,
+      "tp": 38.7492,
+      "sl": 40.25172,
+      "riesgo_pct": 1.7999999999999992,
+      "ts_entrada": 1798782390404,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.03,
+      "en_positivo": true
     }
   ]
 }

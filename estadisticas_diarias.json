@@ -1839,7 +1839,7 @@
       "riesgo_pct": 1.8908061838784513,
       "ts_entrada": 1798751019956,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.04,
       "en_positivo": false
     },
     {
@@ -1887,7 +1887,7 @@
       "riesgo_pct": 1.7999999999999932,
       "ts_entrada": 1798754627019,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.24,
+      "max_favor_pct": 0.32,
       "en_positivo": true
     },
     {
@@ -1966,7 +1966,7 @@
       "sl": 0.07677014152104883,
       "riesgo_pct": 1.903729208984369,
       "ts_entrada": 1798762612009,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.12,
       "en_positivo": false
     },
@@ -2014,6 +2014,38 @@
       "sl": 0.008198718,
       "riesgo_pct": 1.799999999999998,
       "ts_entrada": 1798766220230,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.3,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ETH/USDT:USDT",
+      "par": "ETH/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 1589.94,
+      "tp": 1558.1412,
+      "sl": 1618.5589200000002,
+      "riesgo_pct": 1.8000000000000071,
+      "ts_entrada": 1798767104767,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.01,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "XRP/USDT:USDT",
+      "par": "XRP/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 0.7383,
+      "tp": 0.7235339999999999,
+      "sl": 0.7515894,
+      "riesgo_pct": 1.800000000000001,
+      "ts_entrada": 1798767108673,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.0,
       "en_positivo": false

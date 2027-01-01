@@ -31,7 +31,7 @@
       "riesgo_pct": 1.800000000000001,
       "ts_entrada": 1798773419153,
       "estado": "EN_CURSO",
-      "max_favor_pct": 1.64,
+      "max_favor_pct": 1.71,
       "en_positivo": true
     },
     {
@@ -623,7 +623,7 @@
       "riesgo_pct": 1.8000000000000071,
       "ts_entrada": 1798805000478,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.12,
+      "max_favor_pct": 0.07,
       "en_positivo": false
     },
     {

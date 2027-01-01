@@ -79,7 +79,7 @@
       "riesgo_pct": 1.799999999999995,
       "ts_entrada": 1798778790505,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
+      "max_favor_pct": 0.03,
       "en_positivo": false
     },
     {
@@ -127,8 +127,24 @@
       "riesgo_pct": 1.7999999999999992,
       "ts_entrada": 1798782390404,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.03,
-      "en_positivo": true
+      "max_favor_pct": 0.1,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "TAO/USDT:USDT",
+      "par": "TAO/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 152.98,
+      "tp": 149.9204,
+      "sl": 155.73363999999998,
+      "riesgo_pct": 1.7999999999999936,
+      "ts_entrada": 1798783336996,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

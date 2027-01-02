@@ -1,5 +1,22 @@
 {
   "fecha_activa": "2027-01-01",
   "ultimo_reporte": "2027-01-01",
-  "operaciones": []
+  "operaciones": [
+    {
+      "exchange": "bingx",
+      "symbol": "NCSKVT2USD/USDT:USDT",
+      "par": "NCSKVT2USD/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "15m",
+      "entrada": 147.96,
+      "tp": 145.0008,
+      "sl": 150.62328000000002,
+      "riesgo_pct": 1.8000000000000096,
+      "ts_entrada": 1798858015389,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.04,
+      "en_positivo": true
+    }
+  ]
 }

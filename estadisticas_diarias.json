@@ -63,7 +63,7 @@
       "riesgo_pct": 1.7999999999999925,
       "ts_entrada": 1798862526823,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.89,
+      "max_favor_pct": 1.0,
       "en_positivo": true
     },
     {
@@ -208,7 +208,7 @@
       "ts_entrada": 1798867938962,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.22,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -240,7 +240,7 @@
       "ts_entrada": 1798867947109,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.23,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -256,7 +256,7 @@
       "ts_entrada": 1798867949661,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.32,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -270,8 +270,8 @@
       "sl": 0.11902456,
       "riesgo_pct": 1.8000000000000047,
       "ts_entrada": 1798867951550,
-      "estado": "EN_CURSO",
-      "max_favor_pct": 1.87,
+      "estado": "TP",
+      "max_favor_pct": 2.08,
       "en_positivo": true
     },
     {
@@ -304,7 +304,7 @@
       "ts_entrada": 1798868799515,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.5,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -384,7 +384,7 @@
       "ts_entrada": 1798869721559,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.27,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -463,8 +463,8 @@
       "riesgo_pct": 1.7999999999999992,
       "ts_entrada": 1798873399006,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.1,
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -479,8 +479,8 @@
       "riesgo_pct": 1.906454479799979,
       "ts_entrada": 1798873405634,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.0,
-      "en_positivo": false
+      "max_favor_pct": 0.17,
+      "en_positivo": true
     }
   ]
 }

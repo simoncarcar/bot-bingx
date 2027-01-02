@@ -1937,6 +1937,38 @@
       "estado": "SL",
       "max_favor_pct": 0.98,
       "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "ETH/USDT:USDT",
+      "par": "ETH/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1h",
+      "entrada": 1547.81,
+      "tp": 1516.8537999999999,
+      "sl": 1575.67058,
+      "riesgo_pct": 1.800000000000002,
+      "ts_entrada": 1798855388057,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "SOL/USDT:USDT",
+      "par": "SOL/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1h",
+      "entrada": 58.136,
+      "tp": 56.97328,
+      "sl": 59.182448,
+      "riesgo_pct": 1.7999999999999965,
+      "ts_entrada": 1798855389018,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

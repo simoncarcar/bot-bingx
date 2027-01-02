@@ -48,7 +48,7 @@
       "ts_entrada": 1798858990715,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.84,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -352,7 +352,7 @@
       "ts_entrada": 1798868840100,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.83,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -512,7 +512,7 @@
       "ts_entrada": 1798875993597,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.14,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -528,7 +528,7 @@
       "ts_entrada": 1798875995977,
       "estado": "EN_CURSO",
       "max_favor_pct": 1.79,
-      "en_positivo": false
+      "en_positivo": true
     },
     {
       "exchange": "bingx",
@@ -543,7 +543,7 @@
       "riesgo_pct": 1.7999999999999972,
       "ts_entrada": 1798876053688,
       "estado": "EN_CURSO",
-      "max_favor_pct": 0.93,
+      "max_favor_pct": 1.31,
       "en_positivo": true
     },
     {
@@ -606,7 +606,7 @@
       "sl": 116.78496,
       "riesgo_pct": 1.7999999999999996,
       "ts_entrada": 1798876967915,
-      "estado": "EN_CURSO",
+      "estado": "SL",
       "max_favor_pct": 0.66,
       "en_positivo": false
     },
@@ -640,7 +640,7 @@
       "ts_entrada": 1798879647190,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.23,
-      "en_positivo": true
+      "en_positivo": false
     },
     {
       "exchange": "bingx",
@@ -784,7 +784,23 @@
       "ts_entrada": 1798887854306,
       "estado": "EN_CURSO",
       "max_favor_pct": 0.01,
-      "en_positivo": true
+      "en_positivo": false
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "LTC/USDT:USDT",
+      "par": "LTC/USDT",
+      "tipo": "LONG",
+      "lado": "LONG",
+      "timeframe": "15m",
+      "entrada": 38.68,
+      "tp": 39.4536,
+      "sl": 37.98376,
+      "riesgo_pct": 1.8000000000000078,
+      "ts_entrada": 1798893122136,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.0,
+      "en_positivo": false
     }
   ]
 }

@@ -1889,6 +1889,38 @@
       "estado": "EN_CURSO",
       "max_favor_pct": 0.42,
       "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "SOL/USDT:USDT",
+      "par": "SOL/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1h",
+      "entrada": 58.588,
+      "tp": 57.41624,
+      "sl": 59.642584,
+      "riesgo_pct": 1.7999999999999972,
+      "ts_entrada": 1798848190137,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.16,
+      "en_positivo": true
+    },
+    {
+      "exchange": "bingx",
+      "symbol": "XRP/USDT:USDT",
+      "par": "XRP/USDT",
+      "tipo": "SHORT",
+      "lado": "SHORT",
+      "timeframe": "1h",
+      "entrada": 0.7295,
+      "tp": 0.71491,
+      "sl": 0.742631,
+      "riesgo_pct": 1.8000000000000005,
+      "ts_entrada": 1798848192505,
+      "estado": "EN_CURSO",
+      "max_favor_pct": 0.04,
+      "en_positivo": true
     }
   ]
 }
